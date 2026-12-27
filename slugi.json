@@ -41,7 +41,7 @@
    "3133"
   ]
  },
- "aleksandrow-lodzki-1-maja-21-mdk": {
+ "aleksandrow-lodzki-1-maja-mdk": {
   "lat": 51.822093,
   "lon": 19.298107,
   "name": "Aleksandrów Łódzki, 1 Maja-MDK",
@@ -49,34 +49,6 @@
    "3303",
    "aleksandrow-lodzki-1-maja-21-mdk3303-annwh",
    "aleksandrow-lodzki-1-maja-21-mdk3304-an0qt"
-  ]
- },
- "aleksandrow-lodzki-1-maja-21-mdk-3304": {
-  "lat": 51.82131,
-  "lon": 19.29778,
-  "name": "Aleksandrów Łódzki 1 Maja 21/MDK 3304",
-  "stop_ids": [
-   "aleksandrow-lodzki-1-maja-21-mdk3304-an0qt"
-  ],
-  "zniknal": "2026-12-23"
- },
- "aleksandrow-lodzki-1-maja-mdk": {
-  "lat": 51.82249,
-  "lon": 19.298282,
-  "name": "Aleksandrów Łódzki, 1 Maja-MDK",
-  "stop_ids": [
-   "3303"
-  ],
-  "zniknal": "2026-12-23"
- },
- "aleksandrow-lodzki-11-listopada-22": {
-  "lat": 51.817092,
-  "lon": 19.30255,
-  "name": "Aleksandrów Łódzki, 11 Listopada-Wierzbińska",
-  "stop_ids": [
-   "aleksandrow-lodzki-11-listopada-2201-at6xn",
-   "aleksandrow-lodzki-11-listopada-wierzbinska01-at6xn",
-   "aleksandrow-lodzki-11-listopada-wierzbinska02-at2az"
   ]
  },
  "aleksandrow-lodzki-11-listopada-dzialki": {
@@ -87,15 +59,6 @@
    "aleksandrow-lodzki-11-listopada-142-dzialki01-abkl5",
    "aleksandrow-lodzki-11-listopada-dzialki01-accd7"
   ]
- },
- "aleksandrow-lodzki-11-listopada-dzialki-01": {
-  "lat": 51.80595,
-  "lon": 19.289478,
-  "name": "Aleksandrów Łódzki 11 Listopada (działki) 01",
-  "stop_ids": [
-   "aleksandrow-lodzki-11-listopada-dzialki01-accd7"
-  ],
-  "zniknal": "2026-12-23"
  },
  "aleksandrow-lodzki-11-listopada-franciszkanska": {
   "lat": 51.810383,
@@ -114,22 +77,14 @@
   ]
  },
  "aleksandrow-lodzki-11-listopada-wierzbinska": {
-  "lat": 51.817055,
-  "lon": 19.302599,
-  "name": "Aleksandrów Łódzki 11 Listopada/Wierzbińska 01",
+  "lat": 51.817092,
+  "lon": 19.30255,
+  "name": "Aleksandrów Łódzki, 11 Listopada-Wierzbińska",
   "stop_ids": [
-   "aleksandrow-lodzki-11-listopada-wierzbinska01-at6xn"
-  ],
-  "zniknal": "2026-12-23"
- },
- "aleksandrow-lodzki-11-listopada-wierzbinska-02": {
-  "lat": 51.817135,
-  "lon": 19.302465,
-  "name": "Aleksandrów Łódzki 11 Listopada/Wierzbińska 02",
-  "stop_ids": [
+   "aleksandrow-lodzki-11-listopada-2201-at6xn",
+   "aleksandrow-lodzki-11-listopada-wierzbinska01-at6xn",
    "aleksandrow-lodzki-11-listopada-wierzbinska02-at2az"
-  ],
-  "zniknal": "2026-12-23"
+  ]
  },
  "aleksandrow-lodzki-bruzyca-54": {
   "lat": 51.836016,
@@ -140,15 +95,6 @@
    "aleksandrow-lodzki-bruzyca-5402-bj69j"
   ]
  },
- "aleksandrow-lodzki-bruzyca-54-02": {
-  "lat": 51.835938,
-  "lon": 19.322826,
-  "name": "Aleksandrów Łódzki Brużyca 54 02",
-  "stop_ids": [
-   "aleksandrow-lodzki-bruzyca-5402-bj69j"
-  ],
-  "zniknal": "2026-12-23"
- },
  "aleksandrow-lodzki-daszynskiego-11": {
   "lat": 51.823792,
   "lon": 19.30309,
@@ -158,16 +104,7 @@
    "aleksandrow-lodzki-daszynskiego-113306-at2cv"
   ]
  },
- "aleksandrow-lodzki-daszynskiego-11-3306": {
-  "lat": 51.823864,
-  "lon": 19.30254,
-  "name": "Aleksandrów Łódzki Daszyńskiego 11 3306",
-  "stop_ids": [
-   "aleksandrow-lodzki-daszynskiego-113306-at2cv"
-  ],
-  "zniknal": "2026-12-23"
- },
- "aleksandrow-lodzki-daszynskiego-na-wys-dz-nr-318-1": {
+ "aleksandrow-lodzki-daszynskiego-121": {
   "lat": 51.826905,
   "lon": 19.288218,
   "name": "Aleksandrów Łódzki, Daszyńskiego 121",
@@ -175,15 +112,6 @@
    "aleksandrow-lodzki-daszynskiego-na-wys-dz-nr-318-101-aaxlp",
    "aleksandrow-lodzki-daszynskiego-na-wys-dz-nr-318-102-aajpq"
   ]
- },
- "aleksandrow-lodzki-daszynskiego-na-wys-dz-nr-318-1-02": {
-  "lat": 51.82696,
-  "lon": 19.288082,
-  "name": "Aleksandrów Łódzki Daszyńskiego na wys. dz. Nr 318/1 02",
-  "stop_ids": [
-   "aleksandrow-lodzki-daszynskiego-na-wys-dz-nr-318-102-aajpq"
-  ],
-  "zniknal": "2026-12-23"
  },
  "aleksandrow-lodzki-daszynskiego-sienkiewicza": {
   "lat": 51.823727,
@@ -202,16 +130,7 @@
    "aleksandrow-lodzki-glowackiego02-bi0jg"
   ]
  },
- "aleksandrow-lodzki-glowackiego-02": {
-  "lat": 51.828396,
-  "lon": 19.321945,
-  "name": "Aleksandrów Łódzki Głowackiego 02",
-  "stop_ids": [
-   "aleksandrow-lodzki-glowackiego02-bi0jg"
-  ],
-  "zniknal": "2026-12-23"
- },
- "aleksandrow-lodzki-konstantynowska": {
+ "aleksandrow-lodzki-konstantynowska-dmowskiego": {
   "lat": 51.810534,
   "lon": 19.319361,
   "name": "Aleksandrów Łódzki, Konstantynowska-Dmowskiego",
@@ -219,15 +138,6 @@
    "aleksandrow-lodzki-konstantynowska-dmowskiego3475-beo19",
    "aleksandrow-lodzki-konstantynowska3476-bexae"
   ]
- },
- "aleksandrow-lodzki-konstantynowska-dmowskiego": {
-  "lat": 51.81089,
-  "lon": 19.319267,
-  "name": "Aleksandrów Łódzki Konstantynowska/Dmowskiego 3475",
-  "stop_ids": [
-   "aleksandrow-lodzki-konstantynowska-dmowskiego3475-beo19"
-  ],
-  "zniknal": "2026-12-23"
  },
  "aleksandrow-lodzki-pabianicka-mickiewicza": {
   "lat": 51.815535,
@@ -238,15 +148,6 @@
    "aleksandrow-lodzki-pabianicka-mickiewicza02-awnx7"
   ]
  },
- "aleksandrow-lodzki-pabianicka-mickiewicza-02": {
-  "lat": 51.8155,
-  "lon": 19.30527,
-  "name": "Aleksandrów Łódzki Pabianicka/Mickiewicza 02",
-  "stop_ids": [
-   "aleksandrow-lodzki-pabianicka-mickiewicza02-awnx7"
-  ],
-  "zniknal": "2026-12-23"
- },
  "aleksandrow-lodzki-pabianicka-pilsudskiego": {
   "lat": 51.813367,
   "lon": 19.315644,
@@ -255,15 +156,6 @@
    "aleksandrow-lodzki-pabianicka-pilsudskiego01-b9iva",
    "aleksandrow-lodzki-pabianicka-pilsudskiego3315-baf9x"
   ]
- },
- "aleksandrow-lodzki-pabianicka-pilsudskiego-3315": {
-  "lat": 51.81333,
-  "lon": 19.316017,
-  "name": "Aleksandrów Łódzki Pabianicka/Piłsudskiego 3315",
-  "stop_ids": [
-   "aleksandrow-lodzki-pabianicka-pilsudskiego3315-baf9x"
-  ],
-  "zniknal": "2026-12-23"
  },
  "aleksandrow-lodzki-targowy-rynek": {
   "lat": 51.826726,
@@ -274,16 +166,16 @@
    "aleksandrow-lodzki-targowy-rynek3319-az8lr"
   ]
  },
- "aleksandrow-lodzki-targowy-rynek-dla-wysiadajacych": {
-  "lat": 51.826313,
-  "lon": 19.307194,
-  "name": "Aleksandrów Łódzki - Targowy Rynek (dla wysiadających) 01",
+ "aleksandrow-lodzki-warszawska-78d-87": {
+  "lat": 51.831536,
+  "lon": 19.310427,
+  "name": "Aleksandrów Łódzki, Warszawska 78d/87",
   "stop_ids": [
-   "aleksandrow-lodzki-targowy-rynek-dla-wysiadajacych01-az3yv"
-  ],
-  "zniknal": "2026-12-23"
+   "aleksandrow-lodzki-warszawska-78d01-b33iy",
+   "aleksandrow-lodzki-warszawska-8701-b3hf1"
+  ]
  },
- "aleksandrow-lodzki-warszawska-16": {
+ "aleksandrow-lodzki-warszawska-konopnickiej": {
   "lat": 51.821693,
   "lon": 19.305127,
   "name": "Aleksandrów Łódzki, Warszawska-Konopnickiej",
@@ -293,49 +185,13 @@
    "aleksandrow-lodzki-warszawska-5-konopnicka3301-awa2u"
   ]
  },
- "aleksandrow-lodzki-warszawska-5-konopnicka": {
-  "lat": 51.82141,
-  "lon": 19.30503,
-  "name": "Aleksandrów Łódzki Warszawska 5/Konopnicka 3301",
-  "stop_ids": [
-   "aleksandrow-lodzki-warszawska-5-konopnicka3301-awa2u"
-  ],
-  "zniknal": "2026-12-23"
- },
- "aleksandrow-lodzki-warszawska-50-targowy-rynek": {
+ "aleksandrow-lodzki-warszawska-targowy-rynek": {
   "lat": 51.826027,
   "lon": 19.3074,
   "name": "Aleksandrów Łódzki, Warszawska-Targowy Rynek",
   "stop_ids": [
    "aleksandrow-lodzki-warszawska-50-targowy-rynek01-azd84"
   ]
- },
- "aleksandrow-lodzki-warszawska-78d": {
-  "lat": 51.831536,
-  "lon": 19.310427,
-  "name": "Aleksandrów Łódzki, Warszawska 78d/87",
-  "stop_ids": [
-   "aleksandrow-lodzki-warszawska-78d01-b33iy",
-   "aleksandrow-lodzki-warszawska-8701-b3hf1"
-  ]
- },
- "aleksandrow-lodzki-warszawska-87": {
-  "lat": 51.831684,
-  "lon": 19.310564,
-  "name": "Aleksandrów Łódzki, Warszawska 87",
-  "stop_ids": [
-   "aleksandrow-lodzki-warszawska-8701-b3hf1"
-  ],
-  "zniknal": "2026-12-23"
- },
- "aleksandrow-lodzki-warszawska-konopnickiej": {
-  "lat": 51.8215,
-  "lon": 19.305118,
-  "name": "Aleksandrów Łódzki, Warszawska-Konopnickiej",
-  "stop_ids": [
-   "3301"
-  ],
-  "zniknal": "2026-12-23"
  },
  "aleksandrow-lodzki-wierzbinska": {
   "lat": 51.820411,
@@ -347,24 +203,6 @@
    "aleksandrow-lodzki-wierzbinska-9301-a3ux7",
    "aleksandrow-lodzki-wierzbinska-9302-a2yil"
   ]
- },
- "aleksandrow-lodzki-wierzbinska-93": {
-  "lat": 51.82031,
-  "lon": 19.282902,
-  "name": "Aleksandrów Łódzki Wierzbińska 93 01",
-  "stop_ids": [
-   "aleksandrow-lodzki-wierzbinska-9301-a3ux7"
-  ],
-  "zniknal": "2026-12-23"
- },
- "aleksandrow-lodzki-wierzbinska-93-02": {
-  "lat": 51.820496,
-  "lon": 19.28223,
-  "name": "Aleksandrów Łódzki Wierzbińska 93 02",
-  "stop_ids": [
-   "aleksandrow-lodzki-wierzbinska-9302-a2yil"
-  ],
-  "zniknal": "2026-12-23"
  },
  "aleksandrow-lodzki-wojska-polskiego-bratoszewskiego": {
   "lat": 51.81633,
@@ -392,7 +230,7 @@
    "3203"
   ]
  },
- "aleksandrow-lodzki-zgierska-5-martis": {
+ "aleksandrow-lodzki-zgierska-martis": {
   "lat": 51.826855,
   "lon": 19.309996,
   "name": "Aleksandrów Łódzki, Zgierska-Martis",
@@ -760,25 +598,7 @@
    "MB-007-01"
   ]
  },
- "beldow-40-szkola": {
-  "lat": 51.826952,
-  "lon": 19.186716,
-  "name": "Bełdów, szkoła",
-  "stop_ids": [
-   "beldow-40-szkola01-6nrdm",
-   "beldow-40-szkola02-6oj5t"
-  ]
- },
- "beldow-40-szkola-02": {
-  "lat": 51.827347,
-  "lon": 19.187006,
-  "name": "Bełdów 40/szkoła 02",
-  "stop_ids": [
-   "beldow-40-szkola02-6oj5t"
-  ],
-  "zniknal": "2026-12-23"
- },
- "beldow-dz-nr-288": {
+ "beldow-11c": {
   "lat": 51.819941,
   "lon": 19.193409,
   "name": "Bełdów 11C",
@@ -787,52 +607,7 @@
    "beldow-dz-nr-28802-6wmrt"
   ]
  },
- "beldow-dz-nr-288-02": {
-  "lat": 51.820084,
-  "lon": 19.193302,
-  "name": "Bełdów, dz. Nr 288 02",
-  "stop_ids": [
-   "beldow-dz-nr-28802-6wmrt"
-  ],
-  "zniknal": "2026-12-23"
- },
- "beldow-kw-1a": {
-  "lat": 51.836444,
-  "lon": 19.191826,
-  "name": "Bełdów-Krzywa Wieś 1a",
-  "stop_ids": [
-   "beldow-kw-1a01-6uu30",
-   "beldow-kw-1a02-6upgd"
-  ]
- },
- "beldow-kw-1a-02": {
-  "lat": 51.836475,
-  "lon": 19.191786,
-  "name": "Bełdów KW 1a 02",
-  "stop_ids": [
-   "beldow-kw-1a02-6upgd"
-  ],
-  "zniknal": "2026-12-23"
- },
- "beldow-kw-kowalowka": {
-  "lat": 51.842835,
-  "lon": 19.19457,
-  "name": "Bełdów-Krzywa Wieś-Kowalówka",
-  "stop_ids": [
-   "beldow-kw-kowalowka01-6yfri",
-   "beldow-kw-kowalowka02-6y6i3"
-  ]
- },
- "beldow-kw-kowalowka-02": {
-  "lat": 51.84267,
-  "lon": 19.194483,
-  "name": "Bełdów KW/Kowalówka 02",
-  "stop_ids": [
-   "beldow-kw-kowalowka02-6y6i3"
-  ],
-  "zniknal": "2026-12-23"
- },
- "beldow-na-wysokosci-dz-nr-221-6": {
+ "beldow-61-62": {
   "lat": 51.829485,
   "lon": 19.188767,
   "name": "Bełdów 61/62",
@@ -841,14 +616,32 @@
    "beldow-na-wysokosci-dz-nr-42801-6qz54"
   ]
  },
- "beldow-na-wysokosci-dz-nr-428": {
-  "lat": 51.829594,
-  "lon": 19.188864,
-  "name": "Bełdów na wysokości dz. nr 428 01",
+ "beldow-krzywa-wies-1a": {
+  "lat": 51.836444,
+  "lon": 19.191826,
+  "name": "Bełdów-Krzywa Wieś 1a",
   "stop_ids": [
-   "beldow-na-wysokosci-dz-nr-42801-6qz54"
-  ],
-  "zniknal": "2026-12-23"
+   "beldow-kw-1a01-6uu30",
+   "beldow-kw-1a02-6upgd"
+  ]
+ },
+ "beldow-krzywa-wies-kowalowka": {
+  "lat": 51.842835,
+  "lon": 19.19457,
+  "name": "Bełdów-Krzywa Wieś-Kowalówka",
+  "stop_ids": [
+   "beldow-kw-kowalowka01-6yfri",
+   "beldow-kw-kowalowka02-6y6i3"
+  ]
+ },
+ "beldow-szkola": {
+  "lat": 51.826952,
+  "lon": 19.186716,
+  "name": "Bełdów, szkoła",
+  "stop_ids": [
+   "beldow-40-szkola01-6nrdm",
+   "beldow-40-szkola02-6oj5t"
+  ]
  },
  "besiekierz-nawojowy-11b": {
   "lat": 51.966415,
@@ -893,7 +686,7 @@
    "ZGR-543"
   ]
  },
- "biala-k-zgierza-n-z": {
+ "biala-k-zgierza": {
   "lat": 51.93768,
   "lon": 19.448174,
   "name": "Biała k/Zgierza",
@@ -947,7 +740,7 @@
    "DW742-15"
   ]
  },
- "biskupia-wola-128": {
+ "biskupia-wola-128-128a": {
   "lat": 51.559069,
   "lon": 19.710768,
   "name": "Biskupia Wola 128/128A",
@@ -956,25 +749,7 @@
    "CZRN-52-N"
   ]
  },
- "biskupia-wola-128-2": {
-  "lat": 51.55906,
-  "lon": 19.710698,
-  "name": "Biskupia Wola 128",
-  "stop_ids": [
-   "CZRN-52-N"
-  ],
-  "zniknal": "2026-12-23"
- },
- "biskupia-wola-128a": {
-  "lat": 51.559079,
-  "lon": 19.710837,
-  "name": "Biskupia Wola 128A",
-  "stop_ids": [
-   "CZRN-51-S"
-  ],
-  "zniknal": "2026-12-06"
- },
- "biskupia-wola-69a": {
+ "biskupia-wola-69a-70": {
   "lat": 51.565914,
   "lon": 19.686899,
   "name": "Biskupia Wola 69A/70",
@@ -982,15 +757,6 @@
    "CZRN-54-S",
    "CZRN-55-N"
   ]
- },
- "biskupia-wola-70": {
-  "lat": 51.565944,
-  "lon": 19.686639,
-  "name": "Biskupia Wola 70",
-  "stop_ids": [
-   "CZRN-55-N"
-  ],
-  "zniknal": "2026-12-23"
  },
  "bogdanka": {
   "lat": 51.76916,
@@ -1205,15 +971,6 @@
    "bruzyczka-mala-skrzyzowanie02-bkbzx"
   ]
  },
- "bruzyczka-mala-skrzyzowanie-02": {
-  "lat": 51.844536,
-  "lon": 19.323694,
-  "name": "Brużyczka Mała (Skrzyżowanie) 02",
-  "stop_ids": [
-   "bruzyczka-mala-skrzyzowanie02-bkbzx"
-  ],
-  "zniknal": "2026-12-23"
- },
  "brzedza": {
   "lat": 51.919079,
   "lon": 19.633795,
@@ -1378,15 +1135,6 @@
    "budy-wolskie-1202-919vv"
   ]
  },
- "budy-wolskie-12-02": {
-  "lat": 51.801086,
-  "lon": 19.252949,
-  "name": "Budy Wolskie 12 02",
-  "stop_ids": [
-   "budy-wolskie-1202-919vv"
-  ],
-  "zniknal": "2026-12-23"
- },
  "bukow": {
   "lat": 51.614056,
   "lon": 19.86087,
@@ -1439,15 +1187,6 @@
    "2923E-14-S"
   ]
  },
- "bychlew-16": {
-  "lat": 51.640377,
-  "lon": 19.360473,
-  "name": "Bychlew 16",
-  "stop_ids": [
-   "PAB-274"
-  ],
-  "zniknal": "2026-12-23"
- },
  "bychlew-sklep": {
   "lat": 51.634039,
   "lon": 19.360916,
@@ -1467,15 +1206,6 @@
    "PAB-265",
    "PAB-274"
   ]
- },
- "bychlew-szkola-2": {
-  "lat": 51.63971,
-  "lon": 19.3602,
-  "name": "Bychlew-Szkoła",
-  "stop_ids": [
-   "PAB-265"
-  ],
-  "zniknal": "2026-12-23"
  },
  "byczki-osp": {
   "lat": 51.87459,
@@ -1539,51 +1269,30 @@
   ]
  },
  "czarnocin-glowna-134": {
-  "lat": 51.590412,
-  "lon": 19.68181,
+  "lat": 51.590492,
+  "lon": 19.681695,
   "name": "Czarnocin, Główna 134",
   "stop_ids": [
-   "CZRN-03-E"
-  ]
- },
- "czarnocin-glowna-135a": {
-  "lat": 51.590572,
-  "lon": 19.68158,
-  "name": "Czarnocin, Główna 135A",
-  "stop_ids": [
+   "CZRN-03-E",
    "CZRN-04-W"
   ]
  },
  "czarnocin-glowna-158": {
-  "lat": 51.600939,
-  "lon": 19.683554,
+  "lat": 51.601013,
+  "lon": 19.68347,
   "name": "Czarnocin, Główna 158",
   "stop_ids": [
-   "CZRN-01-E"
-  ]
- },
- "czarnocin-glowna-215": {
-  "lat": 51.601087,
-  "lon": 19.683386,
-  "name": "Czarnocin, Główna 215",
-  "stop_ids": [
+   "CZRN-01-E",
    "CZRN-02-W"
   ]
  },
- "czarnocin-glowna-35": {
-  "lat": 51.578161,
-  "lon": 19.682741,
-  "name": "Czarnocin, Główna 35",
-  "stop_ids": [
-   "CZRN-06-W"
-  ]
- },
  "czarnocin-glowna-42": {
-  "lat": 51.577857,
-  "lon": 19.68289,
+  "lat": 51.578009,
+  "lon": 19.682816,
   "name": "Czarnocin, Główna 42",
   "stop_ids": [
-   "CZRN-05-E"
+   "CZRN-05-E",
+   "CZRN-06-W"
   ]
  },
  "czarny-las": {
@@ -1656,7 +1365,7 @@
    "DW708-10"
   ]
  },
- "dabrowka-duza-pos-nr-102": {
+ "dabrowka-duza-pos-nr-90-102": {
   "lat": 51.858539,
   "lon": 19.719579,
   "name": "Dąbrówka Duża, pos. nr 90/102",
@@ -1664,24 +1373,6 @@
    "DW708-12",
    "DW708-13"
   ]
- },
- "dabrowka-duza-pos-nr-102-2": {
-  "lat": 51.857763,
-  "lon": 19.720354,
-  "name": "Dąbrówka Duża, pos. nr 102",
-  "stop_ids": [
-   "DW708-13"
-  ],
-  "zniknal": "2026-12-23"
- },
- "dabrowka-duza-pos-nr-90": {
-  "lat": 51.859316,
-  "lon": 19.718803,
-  "name": "Dąbrówka Duża, pos. nr 90",
-  "stop_ids": [
-   "DW708-12"
-  ],
-  "zniknal": "2026-12-06"
  },
  "dabrowka-duza-szkola": {
   "lat": 51.850928,
@@ -1706,16 +1397,6 @@
   "stop_ids": [
    "DW702-03"
   ]
- },
- "dabrowka-spoldzielcza-wymokle": {
-  "lat": 51.900419,
-  "lon": 19.407567,
-  "name": "Dąbrówka, Spółdzielcza-Wymokłe",
-  "stop_ids": [
-   "ZGR-511",
-   "ZGR-512"
-  ],
-  "zniknal": "2026-12-23"
  },
  "dabrowka-strumiany-petla": {
   "lat": 51.900108,
@@ -1808,7 +1489,7 @@
    "DLK-001"
   ]
  },
- "dalkow-142": {
+ "dalkow-142-146": {
   "lat": 51.634628,
   "lon": 19.666748,
   "name": "Dalków 142/146",
@@ -1816,15 +1497,6 @@
    "CZRN-14-E",
    "CZRN-15-W"
   ]
- },
- "dalkow-146": {
-  "lat": 51.634637,
-  "lon": 19.666641,
-  "name": "Dalków 146",
-  "stop_ids": [
-   "CZRN-15-W"
-  ],
-  "zniknal": "2026-12-23"
  },
  "deba-pos-nr-14": {
   "lat": 51.120175,
@@ -1896,13 +1568,6 @@
    "3256"
   ]
  },
- "dobra-nowiny-2": {
-  "name": "Dobra Nowiny",
-  "stop_ids": [
-   "3256"
-  ],
-  "zniknal": "2026-12-04"
- },
  "dobrenice-nr-14": {
   "lat": 51.153627,
   "lon": 19.814049,
@@ -1962,60 +1627,6 @@
    "DW742-12",
    "DW742-13"
   ]
- },
- "dr-krajowa-nr-72-adamow-stary": {
-  "lat": 51.83907,
-  "lon": 19.2252,
-  "name": "Dr. Krajowa Nr 72/Adamów Stary 01",
-  "stop_ids": [
-   "dr-krajowa-nr-72-adamow-stary01-81nrr"
-  ],
-  "zniknal": "2026-12-23"
- },
- "dr-krajowa-nr-72-adamow-stary-02": {
-  "lat": 51.83954,
-  "lon": 19.22389,
-  "name": "Dr. Krajowa Nr 72/Adamów Stary 02",
-  "stop_ids": [
-   "dr-krajowa-nr-72-adamow-stary02-7zzl7"
-  ],
-  "zniknal": "2026-12-23"
- },
- "dr-krajowa-nr-72-dzialkowa": {
-  "lat": 51.83714,
-  "lon": 19.231808,
-  "name": "Dr. Krajowa Nr 72/Działkowa 01",
-  "stop_ids": [
-   "dr-krajowa-nr-72-dzialkowa01-8a5b7"
-  ],
-  "zniknal": "2026-12-23"
- },
- "dr-krajowa-nr-72-dzialkowa-02": {
-  "lat": 51.837444,
-  "lon": 19.23094,
-  "name": "Dr. Krajowa Nr 72/Działkowa 02",
-  "stop_ids": [
-   "dr-krajowa-nr-72-dzialkowa02-88zna"
-  ],
-  "zniknal": "2026-12-23"
- },
- "dr-krajowa-nr-72-promyka": {
-  "lat": 51.84285,
-  "lon": 19.21341,
-  "name": "Dr. Krajowa Nr 72/Promyka 01",
-  "stop_ids": [
-   "dr-krajowa-nr-72-promyka01-7mhi5"
-  ],
-  "zniknal": "2026-12-23"
- },
- "dr-krajowa-nr-72-promyka-02": {
-  "lat": 51.84331,
-  "lon": 19.212183,
-  "name": "Dr. Krajowa Nr 72/Promyka 02",
-  "stop_ids": [
-   "dr-krajowa-nr-72-promyka02-7kxy9"
-  ],
-  "zniknal": "2026-12-23"
  },
  "druzbice": {
   "lat": 51.463651,
@@ -2087,15 +1698,6 @@
    "2911E-8-E",
    "2911E-9-W"
   ]
- },
- "galkow-duzy-dzieci-polskich-glowna-przedszkole": {
-  "lat": 51.734966,
-  "lon": 19.724652,
-  "name": "Gałków Duży, Dzieci Polskich-Główna (przedszkole)",
-  "stop_ids": [
-   "2911E-9-W"
-  ],
-  "zniknal": "2026-12-23"
  },
  "galkow-duzy-glowna-24": {
   "lat": 51.734972,
@@ -2229,13 +1831,6 @@
   ]
  },
  "glowno-plac-wolnosci-rynek": {
-  "name": "Głowno, Plac Wolności-Rynek",
-  "stop_ids": [
-   "G-2"
-  ],
-  "zniknal": "2026-12-05"
- },
- "glowno-plac-wolnosci-rynek-2": {
   "lat": 51.965,
   "lon": 19.720664,
   "name": "Głowno, Plac Wolności-Rynek",
@@ -2243,7 +1838,7 @@
    "GLW-01"
   ]
  },
- "glowno-rynkowskiego-sosnowa-cmentarz": {
+ "glowno-rynkowskiego-cmentarz": {
   "lat": 51.961426,
   "lon": 19.727586,
   "name": "Głowno, Rynkowskiego (cmentarz)",
@@ -2260,15 +1855,6 @@
    "DK14-006-N",
    "DK14-006-S"
   ]
- },
- "glowno-sosnowa-rynkowskiego-cmentarz": {
-  "lat": 51.961211,
-  "lon": 19.727142,
-  "name": "Głowno, Sosnowa-Rynkowskiego (cmentarz)",
-  "stop_ids": [
-   "DK14-007-N"
-  ],
-  "zniknal": "2026-12-23"
  },
  "gluchow": {
   "lat": 51.568277,
@@ -2295,13 +1881,6 @@
    "DK72-021",
    "DK72-022"
   ]
- },
- "gluchow-starowiejska-2": {
-  "name": "Głuchów, Starowiejska",
-  "stop_ids": [
-   "DK72-022"
-  ],
-  "zniknal": "2026-12-05"
  },
  "godzianow": {
   "lat": 51.895969,
@@ -2338,7 +1917,7 @@
    "LKSZ-08"
   ]
  },
- "gorka-pabianicka-pos-nr-40": {
+ "gorka-pabianicka-pos-nr-40-42": {
   "lat": 51.692402,
   "lon": 19.32582,
   "name": "Górka Pabianicka, pos. nr 40/42",
@@ -2346,24 +1925,6 @@
    "DW475-11",
    "DW475-12"
   ]
- },
- "gorka-pabianicka-pos-nr-40-2": {
-  "lat": 51.692703,
-  "lon": 19.325669,
-  "name": "Górka Pabianicka, pos. nr 40",
-  "stop_ids": [
-   "DW475-12"
-  ],
-  "zniknal": "2026-12-23"
- },
- "gorka-pabianicka-pos-nr-42": {
-  "lat": 51.692101,
-  "lon": 19.325971,
-  "name": "Górka Pabianicka, pos. nr 42",
-  "stop_ids": [
-   "DW475-11"
-  ],
-  "zniknal": "2026-12-06"
  },
  "gorki-peclawskie": {
   "lat": 52.113016,
@@ -2731,24 +2292,6 @@
    "jastrzebie-gorne04-bija6"
   ]
  },
- "jastrzebie-gorne-01": {
-  "lat": 51.856976,
-  "lon": 19.322157,
-  "name": "Jastrzębie Górne 01",
-  "stop_ids": [
-   "jastrzebie-gorne01-biene"
-  ],
-  "zniknal": "2026-12-23"
- },
- "jastrzebie-gorne-04": {
-  "lat": 51.85742,
-  "lon": 19.322342,
-  "name": "Jastrzębie Górne 04",
-  "stop_ids": [
-   "jastrzebie-gorne04-bija6"
-  ],
-  "zniknal": "2026-12-23"
- },
  "jastrzebiec": {
   "lat": 51.847485,
   "lon": 19.19563,
@@ -2766,15 +2309,6 @@
    "jastrzebiec-sklep01-70r4e",
    "jastrzebiec-sklep02-710dt"
   ]
- },
- "jastrzebiec-sklep-02": {
-  "lat": 51.84645,
-  "lon": 19.196743,
-  "name": "Jastrzębiec/sklep 02",
-  "stop_ids": [
-   "jastrzebiec-sklep02-710dt"
-  ],
-  "zniknal": "2026-12-23"
  },
  "jedlicze-a-dluga-przy-sklepie": {
   "lat": 51.868044,
@@ -2827,15 +2361,6 @@
    "ZGR-585"
   ]
  },
- "jedlicze-k-zgierza-stacja-pkp": {
-  "lat": 51.868053,
-  "lon": 19.321777,
-  "name": "Jedlicze k. Zgierza, stacja PKP 01",
-  "stop_ids": [
-   "jedlicze-k-zgierza-stacja-pkp01-bhw7t"
-  ],
-  "zniknal": "2026-12-23"
- },
  "jerwonice-krancowka": {
   "lat": 51.77804,
   "lon": 19.118334,
@@ -2844,13 +2369,6 @@
    "LUT-23",
    "LUT-24"
   ]
- },
- "jerwonice-krancowka-2": {
-  "name": "Jerwonice-krańcówka",
-  "stop_ids": [
-   "LUT-24"
-  ],
-  "zniknal": "2026-12-04"
  },
  "jerwonice-wies": {
   "lat": 51.777175,
@@ -3071,19 +2589,12 @@
    "2922E-2W"
   ]
  },
- "kalinow-pos-nr-22": {
-  "lat": 51.580823,
-  "lon": 19.73302,
-  "name": "Kalinów, pos. nr 22",
+ "kalinow-pos-nr-22-23": {
+  "lat": 51.580641,
+  "lon": 19.732921,
+  "name": "Kalinów, pos. nr 22/23",
   "stop_ids": [
-   "DW716-27"
-  ]
- },
- "kalinow-pos-nr-23": {
-  "lat": 51.580459,
-  "lon": 19.732822,
-  "name": "Kalinów, pos. nr 23",
-  "stop_ids": [
+   "DW716-27",
    "DW716-28"
   ]
  },
@@ -3284,13 +2795,6 @@
    "DW702-05",
    "DW702-06"
   ]
- },
- "kolonia-glowa-leonow-las": {
-  "name": "Kolonia Głowa, Leonów/las",
-  "stop_ids": [
-   "DW702-06"
-  ],
-  "zniknal": "2026-12-05"
  },
  "kolonia-glowa-zajazd-las": {
   "lat": 51.918312,
@@ -3674,15 +3178,6 @@
    "DW713-03"
   ]
  },
- "kraszew-rokicinska-mleczarnia": {
-  "lat": 51.71098,
-  "lon": 19.65302,
-  "name": "Kraszew, Rokicińska-Mleczarnia",
-  "stop_ids": [
-   "3579"
-  ],
-  "zniknal": "2026-12-26"
- },
  "kruszow": {
   "lat": 51.582839,
   "lon": 19.568587,
@@ -3710,7 +3205,7 @@
    "DW702-24"
   ]
  },
- "krzywiec-okolowicza-62-swietlica-wiejska": {
+ "krzywiec-okolowicza-swietlica-wiejska": {
   "lat": 51.77883,
   "lon": 19.297846,
   "name": "Krzywiec, Okołowicza-świetlica wiejska",
@@ -3743,15 +3238,6 @@
    "ksiestwo-1102-ajxtf"
   ]
  },
- "ksiestwo-11-02": {
-  "lat": 51.845123,
-  "lon": 19.295437,
-  "name": "Księstwo 11 02",
-  "stop_ids": [
-   "ksiestwo-1102-ajxtf"
-  ],
-  "zniknal": "2026-12-23"
- },
  "ksiestwo-28": {
   "lat": 51.844577,
   "lon": 19.30871,
@@ -3760,15 +3246,6 @@
    "ksiestwo-2801-b1ata",
    "ksiestwo-2802-b0sam"
   ]
- },
- "ksiestwo-28-02": {
-  "lat": 51.844574,
-  "lon": 19.308487,
-  "name": "Księstwo 28 02",
-  "stop_ids": [
-   "ksiestwo-2802-b0sam"
-  ],
-  "zniknal": "2026-12-23"
  },
  "ksiestwo-50": {
   "lat": 51.841458,
@@ -3779,16 +3256,7 @@
    "ksiestwo-5002-bkpv3"
   ]
  },
- "ksiestwo-50-02": {
-  "lat": 51.841465,
-  "lon": 19.324013,
-  "name": "Księstwo 50 02",
-  "stop_ids": [
-   "ksiestwo-5002-bkpv3"
-  ],
-  "zniknal": "2026-12-23"
- },
- "ksiestwo-na-wys-dz-nr-132-7": {
+ "ksiestwo-5p": {
   "lat": 51.842885,
   "lon": 19.28858,
   "name": "Księstwo 5P",
@@ -3796,15 +3264,6 @@
    "ksiestwo-na-wys-dz-nr-132-701-aat3g",
    "ksiestwo-na-wys-dz-nr-132-702-abkvh"
   ]
- },
- "ksiestwo-na-wys-dz-nr-132-7-02": {
-  "lat": 51.84295,
-  "lon": 19.288881,
-  "name": "Księstwo na wys. dz. nr 132/7 02",
-  "stop_ids": [
-   "ksiestwo-na-wys-dz-nr-132-702-abkvh"
-  ],
-  "zniknal": "2026-12-23"
  },
  "kuciny": {
   "lat": 51.863963,
@@ -3999,15 +3458,6 @@
    "DW713-18"
   ]
  },
- "laznowska-wola-2": {
-  "lat": 51.667948,
-  "lon": 19.744238,
-  "name": "Łaznowska Wola",
-  "stop_ids": [
-   "DW713-18"
-  ],
-  "zniknal": "2026-12-23"
- },
  "leczno-skrzyzowanie-na-podlubien": {
   "lat": 51.322826,
   "lon": 19.835259,
@@ -4161,7 +3611,7 @@
    "lobodz-wierzbinska02-9dvrr"
   ]
  },
- "lobodz-na-wys-dz-nr-28-2": {
+ "lobodz-4-4a": {
   "lat": 51.832251,
   "lon": 19.259092,
   "name": "Łobódź 4/4A",
@@ -4170,16 +3620,7 @@
    "lobodz-na-wys-dz-nr-28-202-99dsh"
   ]
  },
- "lobodz-na-wys-dz-nr-28-2-02": {
-  "lat": 51.83209,
-  "lon": 19.25917,
-  "name": "Łobódź na wys. dz. nr 28/2 02",
-  "stop_ids": [
-   "lobodz-na-wys-dz-nr-28-202-99dsh"
-  ],
-  "zniknal": "2026-12-23"
- },
- "lobodz-podlesna-na-wys-dz-nr-105-8": {
+ "lobodz-podlesna": {
   "lat": 51.831678,
   "lon": 19.266025,
   "name": "Łobódź, Podleśna",
@@ -4187,25 +3628,6 @@
    "lobodz-podlesna-na-wys-dz-nr-105-801-9idv1",
    "lobodz-podlesna-na-wys-dz-nr-105-802-9hvcd"
   ]
- },
- "lobodz-podlesna-na-wys-dz-nr-105-8-02": {
-  "lat": 51.83168,
-  "lon": 19.265821,
-  "name": "Łobódź Podleśna na wys. dz. nr 105/8 02",
-  "stop_ids": [
-   "lobodz-podlesna-na-wys-dz-nr-105-802-9hvcd"
-  ],
-  "zniknal": "2026-12-23"
- },
- "lobodz-wierzbinska": {
-  "lat": 51.824547,
-  "lon": 19.263342,
-  "name": "Łobódź, Wierzbińska",
-  "stop_ids": [
-   "lobodz-wierzbinska01-9fjyc",
-   "lobodz-wierzbinska02-9dvrr"
-  ],
-  "zniknal": "2026-12-23"
  },
  "lodz-11-listopada-dw-lodz-radogoszcz-zachod": {
   "lat": 51.820602,
@@ -5186,13 +4608,6 @@
    "DK74-210"
   ]
  },
- "mzurki-2": {
-  "name": "Mzurki",
-  "stop_ids": [
-   "DK74-210"
-  ],
-  "zniknal": "2026-12-05"
- },
  "nagawki": {
   "lat": 51.904758,
   "lon": 19.777606,
@@ -5202,7 +4617,7 @@
    "BRZ-028"
   ]
  },
- "nakielnica-36-sklep": {
+ "nakielnica-sklep": {
   "lat": 51.847246,
   "lon": 19.268954,
   "name": "Nakielnica, sklep",
@@ -5210,15 +4625,6 @@
    "nakielnica-36-sklep01-9luzd",
    "nakielnica-36-sklep02-9m48o"
   ]
- },
- "nakielnica-36-sklep-02": {
-  "lat": 51.84716,
-  "lon": 19.269054,
-  "name": "Nakielnica 36/sklep 02",
-  "stop_ids": [
-   "nakielnica-36-sklep02-9m48o"
-  ],
-  "zniknal": "2026-12-23"
  },
  "natolin": {
   "lat": 51.79476,
@@ -5263,13 +4669,6 @@
    "DK72-247",
    "DK72-248"
   ]
- },
- "niewiesz-skrzyzowanie-2": {
-  "name": "Niewiesz skrzyżowanie",
-  "stop_ids": [
-   "DK72-248"
-  ],
-  "zniknal": "2026-12-05"
  },
  "niwna-pos-nr-64": {
   "lat": 51.80652,
@@ -5359,15 +4758,6 @@
    "nowy-adamow-na-wys-dz-nr-3202-8lgoy"
   ]
  },
- "nowy-adamow-na-wys-dz-nr-32-02": {
-  "lat": 51.833836,
-  "lon": 19.24064,
-  "name": "Nowy Adamów na wys. dz. nr 32 02",
-  "stop_ids": [
-   "nowy-adamow-na-wys-dz-nr-3202-8lgoy"
-  ],
-  "zniknal": "2026-12-23"
- },
  "nowy-adamow-na-wys-dz-nr-45": {
   "lat": 51.826633,
   "lon": 19.237554,
@@ -5376,15 +4766,6 @@
    "nowy-adamow-na-wys-dznr-4501-8hchl",
    "nowy-adamow-na-wys-dznr-4502-8hqdo"
   ]
- },
- "nowy-adamow-na-wys-dz-nr-45-02": {
-  "lat": 51.8268,
-  "lon": 19.237665,
-  "name": "Nowy Adamów na wys. dz.nr 45 02",
-  "stop_ids": [
-   "nowy-adamow-na-wys-dznr-4502-8hqdo"
-  ],
-  "zniknal": "2026-12-23"
  },
  "nowy-dwor-kompania-lesna": {
   "lat": 51.867007,
@@ -5541,7 +4922,7 @@
    "PAB-458"
   ]
  },
- "pabianice-partyzancka-konstantynowska-nz": {
+ "pabianice-partyzancka-konstantynowska": {
   "lat": 51.668982,
   "lon": 19.367878,
   "name": "Pabianice, Partyzancka-Konstantynowska",
@@ -5549,7 +4930,7 @@
    "PAB-282"
   ]
  },
- "pabianice-partyzancka-lumileds-nz": {
+ "pabianice-partyzancka-lumileds": {
   "lat": 51.669191,
   "lon": 19.36667,
   "name": "Pabianice, Partyzancka-Lumileds",
@@ -5691,7 +5072,7 @@
    "DW742-23"
   ]
  },
- "pawlikowice-cmentarz-nz": {
+ "pawlikowice-cmentarz": {
   "lat": 51.61414,
   "lon": 19.36094,
   "name": "Pawlikowice-cmentarz",
@@ -5830,10 +5211,10 @@
    "PT-12"
   ]
  },
- "piotrkow-trybunalski-kopernika-pl-niepodleglosci": {
+ "piotrkow-trybunalski-kopernika-plac-niepodleglosci": {
   "lat": 51.406706,
   "lon": 19.694398,
-  "name": "Piotrków Trybunalski, Kopernika-Pl. Niepodległości",
+  "name": "Piotrków Trybunalski, Kopernika-Plac Niepodległości",
   "stop_ids": [
    "PT-15",
    "PT-16"
@@ -5857,7 +5238,7 @@
    "PT-74"
   ]
  },
- "piotrkow-trybunalski-pl-litewski": {
+ "piotrkow-trybunalski-plac-litewski": {
   "lat": 51.410219,
   "lon": 19.704456,
   "name": "Piotrków Trybunalski, Plac Litewski",
@@ -5992,15 +5373,6 @@
    "DK72-232"
   ]
  },
- "poddebice-lesna-2": {
-  "lat": 51.890161,
-  "lon": 18.977335,
-  "name": "Poddębice, Leśna",
-  "stop_ids": [
-   "DK72-232"
-  ],
-  "zniknal": "2026-12-23"
- },
  "poddebice-ul-leczycka-rondo-sklep-mrowka": {
   "lat": 51.898259,
   "lon": 18.960971,
@@ -6086,24 +5458,6 @@
    "DW475-06"
   ]
  },
- "porszewice-pos-nr-10": {
-  "lat": 51.714411,
-  "lon": 19.291441,
-  "name": "Porszewice, pos. nr 9/10",
-  "stop_ids": [
-   "DW475-07",
-   "DW475-08"
-  ]
- },
- "porszewice-pos-nr-10-2": {
-  "lat": 51.714548,
-  "lon": 19.291667,
-  "name": "Porszewice, pos. nr 10",
-  "stop_ids": [
-   "DW475-08"
-  ],
-  "zniknal": "2026-12-23"
- },
  "porszewice-pos-nr-23": {
   "lat": 51.719826,
   "lon": 19.296941,
@@ -6112,16 +5466,16 @@
    "DW475-05"
   ]
  },
- "porszewice-pos-nr-9": {
-  "lat": 51.714274,
-  "lon": 19.291215,
-  "name": "Porszewice, pos. nr 9",
+ "porszewice-pos-nr-9-10": {
+  "lat": 51.714411,
+  "lon": 19.291441,
+  "name": "Porszewice, pos. nr 9/10",
   "stop_ids": [
-   "DW475-07"
-  ],
-  "zniknal": "2026-12-06"
+   "DW475-07",
+   "DW475-08"
+  ]
  },
- "posada-pos-nr-2": {
+ "posada": {
   "lat": 51.695618,
   "lon": 19.564445,
   "name": "Posada",
@@ -6129,24 +5483,6 @@
    "DW714-01",
    "DW714-02"
   ]
- },
- "posada-pos-nr-2-2": {
-  "lat": 51.69527,
-  "lon": 19.564932,
-  "name": "Posada, pos. nr 2",
-  "stop_ids": [
-   "DW714-02"
-  ],
-  "zniknal": "2026-12-23"
- },
- "posada-skrzyzowanie": {
-  "lat": 51.695966,
-  "lon": 19.563957,
-  "name": "Posada-skrzyżowanie",
-  "stop_ids": [
-   "DW714-01"
-  ],
-  "zniknal": "2026-12-06"
  },
  "praga": {
   "lat": 51.887335,
@@ -6301,13 +5637,6 @@
    "DK72-226"
   ]
  },
- "przekora-2": {
-  "name": "Przekora",
-  "stop_ids": [
-   "DK72-226"
-  ],
-  "zniknal": "2026-12-05"
- },
  "przyglow-centrum": {
   "lat": 51.375773,
   "lon": 19.821005,
@@ -6434,25 +5763,7 @@
    "rabien-ab-wolska-przyrodnicza01-b3zm9"
   ]
  },
- "rabien-slowianska-101": {
-  "lat": 51.790532,
-  "lon": 19.342914,
-  "name": "Rąbień, Słowiańska-Wysoka",
-  "stop_ids": [
-   "rabien-slowianska-1013490-c9ecy",
-   "rabien-slowianska-973491-c8mkx"
-  ]
- },
- "rabien-slowianska-154-156-szczecinska": {
-  "lat": 51.789989,
-  "lon": 19.353133,
-  "name": "Rąbień, Słowiańska-Szczecińska",
-  "stop_ids": [
-   "rabien-slowianska-154-156-szczecinska3492-cmiks",
-   "rabien-slowianska-sloneczna3493-clqss"
-  ]
- },
- "rabien-slowianska-50": {
+ "rabien-slowianska-szaraka": {
   "lat": 51.790059,
   "lon": 19.33193,
   "name": "Rąbień, Słowiańska-Szaraka",
@@ -6461,25 +5772,16 @@
    "rabien-slowianska-533488-buhbh"
   ]
  },
- "rabien-slowianska-53": {
-  "lat": 51.790077,
-  "lon": 19.331598,
-  "name": "Rąbień Słowiańska 53 3488",
+ "rabien-slowianska-szczecinska": {
+  "lat": 51.789989,
+  "lon": 19.353133,
+  "name": "Rąbień, Słowiańska-Szczecińska",
   "stop_ids": [
-   "rabien-slowianska-533488-buhbh"
-  ],
-  "zniknal": "2026-12-23"
+   "rabien-slowianska-154-156-szczecinska3492-cmiks",
+   "rabien-slowianska-sloneczna3493-clqss"
+  ]
  },
- "rabien-slowianska-97-3491": {
-  "lat": 51.790504,
-  "lon": 19.342638,
-  "name": "Rąbień Słowiańska 97 3491",
-  "stop_ids": [
-   "rabien-slowianska-973491-c8mkx"
-  ],
-  "zniknal": "2026-12-23"
- },
- "rabien-slowianska-rondo-dk-71": {
+ "rabien-slowianska-szkola": {
   "lat": 51.789595,
   "lon": 19.322181,
   "name": "Rąbień, Słowiańska-szkoła",
@@ -6488,23 +5790,14 @@
    "rabien-slowianska-szkola3486-biwnd"
   ]
  },
- "rabien-slowianska-sloneczna": {
-  "lat": 51.789978,
-  "lon": 19.352821,
-  "name": "Rąbień Słowiańska/Słoneczna 3493",
+ "rabien-slowianska-wysoka": {
+  "lat": 51.790532,
+  "lon": 19.342914,
+  "name": "Rąbień, Słowiańska-Wysoka",
   "stop_ids": [
-   "rabien-slowianska-sloneczna3493-clqss"
-  ],
-  "zniknal": "2026-12-23"
- },
- "rabien-slowianska-szkola": {
-  "lat": 51.78966,
-  "lon": 19.322582,
-  "name": "Rąbień Słowiańska (szkoła) 3486",
-  "stop_ids": [
-   "rabien-slowianska-szkola3486-biwnd"
-  ],
-  "zniknal": "2026-12-23"
+   "rabien-slowianska-1013490-c9ecy",
+   "rabien-slowianska-973491-c8mkx"
+  ]
  },
  "rabien-wolska-55": {
   "lat": 51.795288,
@@ -6724,42 +6017,6 @@
    "ZGR-607"
   ]
  },
- "rojna-kaczencowa-0959": {
-  "lat": 51.793625,
-  "lon": 19.385931,
-  "name": "Rojna/Kaczeńcowa 0959",
-  "stop_ids": [
-   "rojna-kaczencowa0959-dsb8h"
-  ],
-  "zniknal": "2026-12-23"
- },
- "rojna-rydzowa-0960": {
-  "lat": 51.794662,
-  "lon": 19.375109,
-  "name": "Rojna/Rydzowa 0960",
-  "stop_ids": [
-   "rojna-rydzowa0960-def8q"
-  ],
-  "zniknal": "2026-12-23"
- },
- "rojna-wici-0961": {
-  "lat": 51.79495,
-  "lon": 19.37156,
-  "name": "Rojna/Wici 0961",
-  "stop_ids": [
-   "rojna-wici0961-d9x7i"
-  ],
-  "zniknal": "2026-12-23"
- },
- "rojna-wiernej-rzeki-1311": {
-  "lat": 51.7938,
-  "lon": 19.37997,
-  "name": "Rojna/Wiernej Rzeki 1311",
-  "stop_ids": [
-   "rojna-wiernej-rzeki1311-dkq36"
-  ],
-  "zniknal": "2026-12-23"
- },
  "rokiciny-kolonia-lodzka-brzezinska": {
   "lat": 51.666229,
   "lon": 19.775036,
@@ -6793,15 +6050,6 @@
    "DK74-201",
    "DK74-202"
   ]
- },
- "rokszyce-2": {
-  "lat": 51.413771,
-  "lon": 19.602535,
-  "name": "Rokszyce",
-  "stop_ids": [
-   "DK74-202"
-  ],
-  "zniknal": "2026-12-23"
  },
  "romanow-p-o-d": {
   "lat": 51.653334,
@@ -6922,15 +6170,6 @@
    "ruda-bugaj-4802-9xy24"
   ]
  },
- "ruda-bugaj-48-02": {
-  "lat": 51.833183,
-  "lon": 19.27827,
-  "name": "Ruda Bugaj 48 02",
-  "stop_ids": [
-   "ruda-bugaj-4802-9xy24"
-  ],
-  "zniknal": "2026-12-23"
- },
  "ruda-bugaj-na-wys-dz-nr-8-3": {
   "lat": 51.845693,
   "lon": 19.26119,
@@ -6940,15 +6179,6 @@
    "ruda-bugaj-na-wys-dz-nr-8-302-9c7qy"
   ]
  },
- "ruda-bugaj-na-wys-dz-nr-8-3-02": {
-  "lat": 51.845753,
-  "lon": 19.261374,
-  "name": "Ruda Bugaj na wys. dz. nr 8/3 02",
-  "stop_ids": [
-   "ruda-bugaj-na-wys-dz-nr-8-302-9c7qy"
-  ],
-  "zniknal": "2026-12-23"
- },
  "rybie": {
   "lat": 52.156201,
   "lon": 19.454516,
@@ -6957,15 +6187,6 @@
    "DW702-39",
    "DW702-40"
   ]
- },
- "rydzowa-lniana-0995": {
-  "lat": 51.79705,
-  "lon": 19.37519,
-  "name": "Rydzowa/Lniana 0995",
-  "stop_ids": [
-   "rydzowa-lniana0995-dejw3"
-  ],
-  "zniknal": "2026-12-23"
  },
  "rydzyny-biesaga": {
   "lat": 51.610078,
@@ -7036,14 +6257,7 @@
    "3421"
   ]
  },
- "rzgow-katowicka-lodzka-2": {
-  "name": "Rzgów, Katowicka-Łódzka",
-  "stop_ids": [
-   "DW488-02"
-  ],
-  "zniknal": "2026-12-05"
- },
- "rzgow-pabianicka-51": {
+ "rzgow-pabianicka-51-68": {
   "lat": 51.660753,
   "lon": 19.479676,
   "name": "Rzgów, Pabianicka 51/68",
@@ -7051,15 +6265,6 @@
    "2906E-01",
    "2906E-02"
   ]
- },
- "rzgow-pabianicka-68": {
-  "lat": 51.660692,
-  "lon": 19.478954,
-  "name": "Rzgów, Pabianicka 68",
-  "stop_ids": [
-   "2906E-02"
-  ],
-  "zniknal": "2026-12-23"
  },
  "rzgow-pabianicka-78": {
   "lat": 51.661029,
@@ -7161,15 +6366,6 @@
    "sanie-2802-8m3p5"
   ]
  },
- "sanie-28-02": {
-  "lat": 51.815285,
-  "lon": 19.24108,
-  "name": "Sanie 28 02",
-  "stop_ids": [
-   "sanie-2802-8m3p5"
-  ],
-  "zniknal": "2026-12-23"
- },
  "sanie-38": {
   "lat": 51.820009,
   "lon": 19.234718,
@@ -7179,15 +6375,6 @@
    "sanie-3802-8e02h"
   ]
  },
- "sanie-38-02": {
-  "lat": 51.820118,
-  "lon": 19.234816,
-  "name": "Sanie 38 02",
-  "stop_ids": [
-   "sanie-3802-8e02h"
-  ],
-  "zniknal": "2026-12-23"
- },
  "sanie-7": {
   "lat": 51.81873,
   "lon": 19.253365,
@@ -7196,15 +6383,6 @@
    "sanie-701-91sjf",
    "sanie-702-921ss"
   ]
- },
- "sanie-7-02": {
-  "lat": 51.8188,
-  "lon": 19.253468,
-  "name": "Sanie 7 02",
-  "stop_ids": [
-   "sanie-702-921ss"
-  ],
-  "zniknal": "2026-12-23"
  },
  "sarnowek": {
   "lat": 51.859236,
@@ -7224,13 +6402,6 @@
    "DK72-030"
   ]
  },
- "scieki-2": {
-  "name": "Ścieki",
-  "stop_ids": [
-   "DK72-030"
-  ],
-  "zniknal": "2026-12-05"
- },
  "sierpow": {
   "lat": 52.019685,
   "lon": 19.230758,
@@ -7239,15 +6410,6 @@
    "DK91-203",
    "DK91-204"
   ]
- },
- "sierpow-2": {
-  "lat": 52.02089,
-  "lon": 19.228481,
-  "name": "Sierpów",
-  "stop_ids": [
-   "DK91-204"
-  ],
-  "zniknal": "2026-12-23"
  },
  "skierniewice-dworcowa": {
   "lat": 51.966361,
@@ -7339,15 +6501,6 @@
    "slowak-kapliczka02-7lyp0"
   ]
  },
- "slowak-kapliczka-02": {
-  "lat": 51.80521,
-  "lon": 19.212963,
-  "name": "Słowak/kapliczka 02",
-  "stop_ids": [
-   "slowak-kapliczka02-7lyp0"
-  ],
-  "zniknal": "2026-12-23"
- },
  "slowak-na-wys-dz-nr-320-1": {
   "lat": 51.803536,
   "lon": 19.220802,
@@ -7356,15 +6509,6 @@
    "slowak-na-wys-dz-nr-320-101-7vlwk",
    "slowak-na-wys-dz-nr-320-102-7wdoi"
   ]
- },
- "slowak-na-wys-dz-nr-320-1-02": {
-  "lat": 51.803448,
-  "lon": 19.221079,
-  "name": "Słowak na wys. dz. nr 320/1 02",
-  "stop_ids": [
-   "slowak-na-wys-dz-nr-320-102-7wdoi"
-  ],
-  "zniknal": "2026-12-23"
  },
  "slowik": {
   "lat": 51.936694,
@@ -7523,7 +6667,7 @@
    "3484"
   ]
  },
- "stefanow-osp-stefanow": {
+ "stefanow": {
   "lat": 51.692492,
   "lon": 19.570841,
   "name": "Stefanów",
@@ -7531,15 +6675,6 @@
    "DW714-03",
    "DW714-04"
   ]
- },
- "stefanow-pos-nr-1": {
-  "lat": 51.692107,
-  "lon": 19.57143,
-  "name": "Stefanów, pos. nr 1",
-  "stop_ids": [
-   "DW714-04"
-  ],
-  "zniknal": "2026-12-23"
  },
  "stobnica-pila": {
   "lat": 51.246145,
@@ -7680,18 +6815,18 @@
    "0553-T"
   ]
  },
- "sulejow-targowa-przy-placu-targowym": {
+ "sulejow-targowa-plac-targowy": {
   "lat": 51.354806,
   "lon": 19.886549,
-  "name": "Sulejów, Targowa przy placu targowym",
+  "name": "Sulejów, Targowa-Plac Targowy",
   "stop_ids": [
    "0558-T"
   ]
  },
- "sulejow-ustronna-skrzyzowanie-z-k-jagiellonczyka": {
+ "sulejow-ustronna-jagiellonczyka": {
   "lat": 51.369552,
   "lon": 19.885231,
-  "name": "Sulejów, Ustronna skrzyżowanie z K. Jagiellończyka",
+  "name": "Sulejów, Ustronna-Jagiellończyka",
   "stop_ids": [
    "0560-P",
    "0560-T"
@@ -7713,7 +6848,7 @@
    "0562-P"
   ]
  },
- "swiatniki-pos-nr-23": {
+ "swiatniki-pos-nr-23-25": {
   "lat": 51.707634,
   "lon": 19.301071,
   "name": "Świątniki, pos. nr 23/25",
@@ -7721,24 +6856,6 @@
    "DW475-09",
    "DW475-10"
   ]
- },
- "swiatniki-pos-nr-23-2": {
-  "lat": 51.707958,
-  "lon": 19.300673,
-  "name": "Świątniki, pos. nr 23",
-  "stop_ids": [
-   "DW475-10"
-  ],
-  "zniknal": "2026-12-23"
- },
- "swiatniki-pos-nr-25": {
-  "lat": 51.707311,
-  "lon": 19.30147,
-  "name": "Świątniki, pos. nr 25",
-  "stop_ids": [
-   "DW475-09"
-  ],
-  "zniknal": "2026-12-06"
  },
  "swierczyna": {
   "lat": 51.53403,
@@ -8017,15 +7134,6 @@
    "TM-197"
   ]
  },
- "tomaszow-mazowiecki-warszawska-mzk": {
-  "lat": 51.5505,
-  "lon": 20.016087,
-  "name": "Tomaszów Mazowiecki, Warszawska-Wspólna-MZK",
-  "stop_ids": [
-   "TM-201",
-   "TM-207"
-  ]
- },
  "tomaszow-mazowiecki-warszawska-starzyce": {
   "lat": 51.552831,
   "lon": 20.01719,
@@ -8044,13 +7152,13 @@
   ]
  },
  "tomaszow-mazowiecki-warszawska-wspolna-mzk": {
-  "lat": 51.550438,
-  "lon": 20.016179,
-  "name": "Tomaszów Mazowiecki, Warszawska-Wspólna",
+  "lat": 51.5505,
+  "lon": 20.016087,
+  "name": "Tomaszów Mazowiecki, Warszawska-Wspólna-MZK",
   "stop_ids": [
-   "TM-201"
-  ],
-  "zniknal": "2026-12-23"
+   "TM-201",
+   "TM-207"
+  ]
  },
  "trojanowice-skrzyzowanie": {
   "lat": 51.259877,
@@ -8130,7 +7238,7 @@
    "TUSZ-14"
   ]
  },
- "tuszyn-poprzeczna-kocha": {
+ "tuszyn-poprzeczna": {
   "lat": 51.600377,
   "lon": 19.529663,
   "name": "Tuszyn, Poprzeczna",
@@ -8139,16 +7247,7 @@
    "TUSZ-10"
   ]
  },
- "tuszyn-poprzeczna-sciegiennego": {
-  "lat": 51.600389,
-  "lon": 19.529776,
-  "name": "Tuszyn, Poprzeczna-Ściegiennego",
-  "stop_ids": [
-   "TUSZ-10"
-  ],
-  "zniknal": "2026-12-23"
- },
- "tuszyn-rzgowska-25a": {
+ "tuszyn-rzgowska": {
   "lat": 51.606009,
   "lon": 19.535053,
   "name": "Tuszyn, Rzgowska",
@@ -8156,24 +7255,6 @@
    "TUSZ-02",
    "TUSZ-03"
   ]
- },
- "tuszyn-rzgowska-25a-2": {
-  "lat": 51.605835,
-  "lon": 19.53569,
-  "name": "Tuszyn, Rzgowska 25a",
-  "stop_ids": [
-   "TUSZ-03"
-  ],
-  "zniknal": "2026-12-23"
- },
- "tuszyn-rzgowska-cpn": {
-  "lat": 51.606183,
-  "lon": 19.534416,
-  "name": "Tuszyn, Rzgowska-CPN",
-  "stop_ids": [
-   "TUSZ-02"
-  ],
-  "zniknal": "2026-12-06"
  },
  "tuszyn-sciegiennego-szpitalna": {
   "lat": 51.594673,
@@ -8540,7 +7621,7 @@
    "BRZ-016"
   ]
  },
- "wola-grzymkowa-1-a": {
+ "wola-grzymkowa-1a": {
   "lat": 51.800043,
   "lon": 19.276319,
   "name": "Wola Grzymkowa 1A",
@@ -8558,16 +7639,7 @@
    "wola-grzymkowa-3502-9imvr"
   ]
  },
- "wola-grzymkowa-35-02": {
-  "lat": 51.800716,
-  "lon": 19.266397,
-  "name": "Wola Grzymkowa 35 02",
-  "stop_ids": [
-   "wola-grzymkowa-3502-9imvr"
-  ],
-  "zniknal": "2026-12-23"
- },
- "wola-grzymkowa-na-wysokosci-ul-makowej": {
+ "wola-grzymkowa-makowa": {
   "lat": 51.803688,
   "lon": 19.284388,
   "name": "Wola Grzymkowa, Makowa",
@@ -8575,7 +7647,7 @@
    "wola-grzymkowa-na-wysokosci-ul-makowej01-a5s8l"
   ]
  },
- "wola-grzymkowa-na-wysokosci-ul-mietowej": {
+ "wola-grzymkowa-mietowa": {
   "lat": 51.8034,
   "lon": 19.28389,
   "name": "Wola Grzymkowa, Miętowa",
@@ -8583,16 +7655,7 @@
    "wola-grzymkowa-na-wysokosci-ul-mietowej01-a5536"
   ]
  },
- "wola-grzymkowa-naprzeciwko-pos-1a": {
-  "lat": 51.800022,
-  "lon": 19.276352,
-  "name": "Wola Grzymkowa (naprzeciwko pos. 1A) 01",
-  "stop_ids": [
-   "wola-grzymkowa-naprzeciwko-pos-1a01-9vhu8"
-  ],
-  "zniknal": "2026-12-23"
- },
- "wola-grzymkowa-naprzeciwko-pos-25a": {
+ "wola-grzymkowa-wolska-106": {
   "lat": 51.798002,
   "lon": 19.274449,
   "name": "Wola Grzymkowa, Wolska 106",
@@ -8600,15 +7663,6 @@
    "wola-grzymkowa-naprzeciwko-pos-25a01-9sepq",
    "wola-grzymkowa-wolska-10601-9tkdm"
   ]
- },
- "wola-grzymkowa-wolska-106": {
-  "lat": 51.79781,
-  "lon": 19.274921,
-  "name": "Wola Grzymkowa Wolska 106 01",
-  "stop_ids": [
-   "wola-grzymkowa-wolska-10601-9tkdm"
-  ],
-  "zniknal": "2026-12-23"
  },
  "wola-pacynska": {
   "lat": 52.329172,
@@ -8669,19 +7723,12 @@
   ]
  },
  "wola-rakowa-pos-nr-69": {
-  "lat": 51.678341,
-  "lon": 19.599351,
+  "lat": 51.678629,
+  "lon": 19.598954,
   "name": "Wola Rakowa, pos. nr 69",
   "stop_ids": [
+   "DW714-07",
    "DW714-08"
-  ]
- },
- "wola-rakowa-pos-nr-80": {
-  "lat": 51.678917,
-  "lon": 19.598557,
-  "name": "Wola Rakowa, pos. nr 80",
-  "stop_ids": [
-   "DW714-07"
   ]
  },
  "wola-rakowa-stacja-paliw-moya": {
@@ -8917,7 +7964,7 @@
    "DW485-43"
   ]
  },
- "zawodzie-5": {
+ "zawodzie-5-7": {
   "lat": 51.612451,
   "lon": 19.685999,
   "name": "Zawodzie 5/7",
@@ -8925,15 +7972,6 @@
    "CZRN-12-E",
    "CZRN-13-W"
   ]
- },
- "zawodzie-7": {
-  "lat": 51.612587,
-  "lon": 19.685961,
-  "name": "Zawodzie 7",
-  "stop_ids": [
-   "CZRN-13-W"
-  ],
-  "zniknal": "2026-12-23"
  },
  "zbylowice": {
   "lat": 51.158112,
@@ -9006,15 +8044,6 @@
    "zgierz-3-maja-1-maja01-ertgy"
   ]
  },
- "zgierz-3-maja-1-maja-01": {
-  "lat": 51.85297,
-  "lon": 19.41352,
-  "name": "Zgierz 3 Maja/1 Maja 01",
-  "stop_ids": [
-   "zgierz-3-maja-1-maja01-ertgy"
-  ],
-  "zniknal": "2026-12-23"
- },
  "zgierz-3-maja-armii-krajowej": {
   "lat": 51.854719,
   "lon": 19.407236,
@@ -9033,16 +8062,7 @@
    "zgierz-3-maja-lodzka02-ejgk4"
   ]
  },
- "zgierz-3-maja-lodzka-02": {
-  "lat": 51.854828,
-  "lon": 19.407019,
-  "name": "Zgierz 3 Maja/Łódzka 02",
-  "stop_ids": [
-   "zgierz-3-maja-lodzka02-ejgk4"
-  ],
-  "zniknal": "2026-12-23"
- },
- "zgierz-aleksandrowska-126": {
+ "zgierz-aleksandrowska-126-129": {
   "lat": 51.846581,
   "lon": 19.371761,
   "name": "Zgierz, Aleksandrowska 126/129",
@@ -9050,15 +8070,6 @@
    "zgierz-aleksandrowska-12602-d9sz5",
    "zgierz-aleksandrowska-12901-dakr7"
   ]
- },
- "zgierz-aleksandrowska-129": {
-  "lat": 51.846672,
-  "lon": 19.372065,
-  "name": "Zgierz Aleksandrowska 129 01",
-  "stop_ids": [
-   "zgierz-aleksandrowska-12901-dakr7"
-  ],
-  "zniknal": "2026-12-23"
  },
  "zgierz-aleksandrowska-skosna": {
   "lat": 51.843828,
@@ -9068,15 +8079,6 @@
    "zgierz-aleksandrowska-skosna01-d16rs",
    "zgierz-aleksandrowska-skosna02-cz9bo"
   ]
- },
- "zgierz-aleksandrowska-skosna-02": {
-  "lat": 51.843605,
-  "lon": 19.363316,
-  "name": "Zgierz Aleksandrowska/Skośna 02",
-  "stop_ids": [
-   "zgierz-aleksandrowska-skosna02-cz9bo"
-  ],
-  "zniknal": "2026-12-23"
  },
  "zgierz-dluga-lagiewnicka": {
   "lat": 51.850864,
@@ -9123,30 +8125,21 @@
    "3027"
   ]
  },
- "zgierz-galczynskiego": {
-  "lat": 51.861086,
-  "lon": 19.393923,
-  "name": "Zgierz, Gałczyńskiego-Parzęczewska",
-  "stop_ids": [
-   "zgierz-galczynskiego-delikatesty-centrum3043-e2qr6",
-   "zgierz-galczynskiego3042-e2m4j"
-  ]
- },
- "zgierz-galczynskiego-3042": {
-  "lat": 51.861137,
-  "lon": 19.393856,
-  "name": "Zgierz Gałczyńskiego 3042",
-  "stop_ids": [
-   "zgierz-galczynskiego3042-e2m4j"
-  ],
-  "zniknal": "2026-12-23"
- },
  "zgierz-galczynskiego-aleksandrowska": {
   "lat": 51.853643,
   "lon": 19.389844,
   "name": "Zgierz, Gałczyńskiego-Aleksandrowska",
   "stop_ids": [
    "ZGR-035"
+  ]
+ },
+ "zgierz-galczynskiego-parzeczewska": {
+  "lat": 51.861086,
+  "lon": 19.393923,
+  "name": "Zgierz, Gałczyńskiego-Parzęczewska",
+  "stop_ids": [
+   "zgierz-galczynskiego-delikatesty-centrum3043-e2qr6",
+   "zgierz-galczynskiego3042-e2m4j"
   ]
  },
  "zgierz-galczynskiego-tuwima": {
@@ -9158,24 +8151,6 @@
    "zgierz-galczynskiego-tuwima3044-dyhyb",
    "zgierz-galczynskiego-tuwima3045-dz53u"
   ]
- },
- "zgierz-galczynskiego-tuwima-3044": {
-  "lat": 51.85791,
-  "lon": 19.390697,
-  "name": "Zgierz Gałczyńskiego/Tuwima 3044",
-  "stop_ids": [
-   "zgierz-galczynskiego-tuwima3044-dyhyb"
-  ],
-  "zniknal": "2026-12-23"
- },
- "zgierz-galczynskiego-tuwima-3045": {
-  "lat": 51.858604,
-  "lon": 19.391197,
-  "name": "Zgierz Gałczyńskiego/Tuwima 3045",
-  "stop_ids": [
-   "zgierz-galczynskiego-tuwima3045-dz53u"
-  ],
-  "zniknal": "2026-12-23"
  },
  "zgierz-galczynskiego-tuwima-policja": {
   "lat": 51.858577,
@@ -9251,13 +8226,6 @@
    "ZGR-023",
    "ZGR-024"
   ]
- },
- "zgierz-piatkowska-kasprowicza-rondo-2": {
-  "name": "Zgierz, Piątkowska-Kasprowicza (rondo)",
-  "stop_ids": [
-   "ZGR-024"
-  ],
-  "zniknal": "2026-12-05"
  },
  "zgierz-piatkowska-park": {
   "lat": 51.859859,
@@ -9347,15 +8315,6 @@
    "zgnile-bloto-30b02-871yr"
   ]
  },
- "zgnile-bloto-30b-02": {
-  "lat": 51.80668,
-  "lon": 19.229382,
-  "name": "Zgniłe Błoto 30B 02",
-  "stop_ids": [
-   "zgnile-bloto-30b02-871yr"
-  ],
-  "zniknal": "2026-12-23"
- },
  "zgnile-bloto-5": {
   "lat": 51.804886,
   "lon": 19.240467,
@@ -9365,15 +8324,6 @@
    "zgnile-bloto-502-8k1jm"
   ]
  },
- "zgnile-bloto-5-02": {
-  "lat": 51.80502,
-  "lon": 19.239466,
-  "name": "Zgniłe Błoto 5 02",
-  "stop_ids": [
-   "zgnile-bloto-502-8k1jm"
-  ],
-  "zniknal": "2026-12-23"
- },
  "zgnile-bloto-na-wys-dz-nr-61": {
   "lat": 51.81335,
   "lon": 19.200308,
@@ -9382,15 +8332,6 @@
    "zgnile-bloto-na-wys-dz-nr-6101-75w1w",
    "zgnile-bloto-na-wys-dz-nr-6102-75djb"
   ]
- },
- "zgnile-bloto-na-wys-dz-nr-61-02": {
-  "lat": 51.81352,
-  "lon": 19.200096,
-  "name": "Zgniłe Błoto na wys. Dz. nr 61 02",
-  "stop_ids": [
-   "zgnile-bloto-na-wys-dz-nr-6102-75djb"
-  ],
-  "zniknal": "2026-12-23"
  },
  "zlota-i": {
   "lat": 51.771345,
@@ -9410,13 +8351,6 @@
    "DK72-024"
   ]
  },
- "zlota-ii-2": {
-  "name": "Złota II",
-  "stop_ids": [
-   "DK72-024"
-  ],
-  "zniknal": "2026-12-05"
- },
  "zlotniki": {
   "lat": 51.872631,
   "lon": 19.073131,
@@ -9425,13 +8359,6 @@
    "DK72-221",
    "DK72-222"
   ]
- },
- "zlotniki-2": {
-  "name": "Złotniki",
-  "stop_ids": [
-   "DK72-222"
-  ],
-  "zniknal": "2026-12-05"
  },
  "zlotniki-kolonia": {
   "lat": 51.875713,
@@ -9517,7 +8444,7 @@
    "LUT-08"
   ]
  },
- "zytowice-20": {
+ "zytowice-20-20a": {
   "lat": 51.697202,
   "lon": 19.247214,
   "name": "Żytowice 20/20A",
@@ -9525,24 +8452,6 @@
    "PAB-909",
    "PAB-910"
   ]
- },
- "zytowice-20-2": {
-  "lat": 51.697101,
-  "lon": 19.247306,
-  "name": "Żytowice 20",
-  "stop_ids": [
-   "PAB-910"
-  ],
-  "zniknal": "2026-12-23"
- },
- "zytowice-20a": {
-  "lat": 51.697303,
-  "lon": 19.247123,
-  "name": "Żytowice 20A",
-  "stop_ids": [
-   "PAB-909"
-  ],
-  "zniknal": "2026-12-06"
  },
  "zytowice-kapliczka": {
   "lat": 51.699182,

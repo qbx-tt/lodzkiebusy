@@ -71,12 +71,24 @@ def page(title, desc, body, root, active="", noindex=False):
 </html>
 '''
 
+def _lbl(url):
+    return "profil na Facebooku" if "facebook.com" in url else re.sub(r"^https?://(www\.)?", "", url).rstrip("/")
+
 def source_html(b):
+    """Źródło danych pod rozkładem. W kolumnie timetable_source można użyć:
+       - "tekst – LINK: {https://adres}"  -> sam "tekst" staje się linkiem do wskazanego adresu,
+       - "[tekst](https://adres)"          -> link w środku zdania,
+       - "{agency_name}", "LINK: {agency_url}", "{agency_url}" -> dane przewoźnika z agency.txt."""
     s, url = b["source"].strip(), b["agencyUrl"]
     if not s: return ""
-    label = "profil na Facebooku" if "facebook.com" in url else re.sub(r"^https?://(www\.)?", "", url).rstrip("/")
-    link = f'<a href="{e(url)}" rel="noopener" target="_blank">{e(label)}</a>'
-    return "Źródło danych: " + e(s).replace("LINK: {agency_url}", link).replace("{agency_url}", link)
+    m = re.match(r"^(.*?)\s*[–—-]\s*LINK:\s*\{(https?://[^}\s]+)\}\s*$", s)
+    if m and m.group(1):
+        return f'Źródło danych: <a href="{e(m.group(2))}" rel="noopener" target="_blank">{e(m.group(1))}</a>'
+    link = f'<a href="{e(url)}" rel="noopener" target="_blank">{e(_lbl(url))}</a>' if url else ""
+    out = e(s)
+    out = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", lambda x: f'<a href="{x.group(2)}" rel="noopener" target="_blank">{x.group(1)}</a>', out)
+    out = re.sub(r"LINK:\s*\{(https?://[^}\s]+)\}", lambda x: f'<a href="{x.group(1)}" rel="noopener" target="_blank">{e(_lbl(html.unescape(x.group(1))))}</a>', out)
+    return "Źródło danych: " + out.replace("LINK: {agency_url}", link).replace("{agency_url}", link)
 
 def minutes(deps, hmin, hmax):
     by = {}
@@ -228,29 +240,48 @@ for li in lines_idx:
     line_page(json.load(open(os.path.join(OUT, "dane", "linie", li["route"] + ".json"), encoding="utf-8")))
 
 # ---------- rozkłady (lista linii), start, FAQ, 404 ----------
-by_ag = {}
-for li in lines_idx: by_ag.setdefault(li["agency"], []).append(li)
-sec = "".join(f'<h2 data-ag="{e(ag)}">{e(ag)}</h2><ul class="lista-linii">' + "".join(
-    f'<li data-ag="{e(ag)}"><a class="lin" href="../linia/{e(l["slug"])}/"><span class="pill">{e(l["name"])}</span><span class="kier">{" · ".join("→ " + e(h) for h in l["heads"])}</span></a></li>' for l in ls) + "</ul>" for ag, ls in sorted(by_ag.items()))
-write("rozklady/index.html", page(f"Linie i rozkłady jazdy – {NAME}", "Wykaz linii autobusowych podmiejskich wokół Łodzi według przewoźników.", f"<h1>Linie i rozkłady jazdy</h1><p class=\"sub\">Wybierz linię, aby zobaczyć jej przebieg i mapę. Rozkład na przystanku znajdziesz przez wyszukiwarkę na stronie głównej.</p><input id=\"szukaj-linii\" class=\"szukaj\" type=\"search\" autocomplete=\"off\" placeholder=\"Szukaj linii, kierunku lub przewoźnika, np. Łęczyca\"><p id=\"brak-linii\" class=\"small\" hidden>Brak linii pasujących do wyszukiwania.</p>{sec}", "../", "rozklady"))
+_ABC = "aąbcćdeęfghijklłmnńoóprqsśtuvwxyzźż"
+def _sortkey(n): return [(_ABC.index(c) if c in _ABC else -1, c) for c in n.casefold()]
+OBSZAR_ETYKIETY = {"Łódź": "do Łodzi"}     # własne nazwy filtrów obszarów (domyślnie nazwa miejscowości)
+def _places(name):
+    n = re.sub(r"\([^)]*\)", "", name)
+    out = []
+    for part in re.split(r"\s+[-–]\s+|\s+przez\s+|,\s*", n):
+        p = part.strip()
+        if p and p not in out: out.append(p)
+    return out
+_cnt = {}
+for l in lines_idx:
+    l["_p"] = _places(l["name"])
+    for p in l["_p"]: _cnt[p] = _cnt.get(p, 0) + 1
+_chips = sorted([p for p, c in _cnt.items() if c >= 2], key=lambda p: (p != "Łódź", -_cnt[p], _sortkey(p)))
+chips_html = ('<div id="obszary" class="filtry"><span class="grp"><button type="button" class="chip on" data-v="">Wszystkie</button>' +
+              "".join(f'<button type="button" class="chip" data-v="{e(p)}">{e(OBSZAR_ETYKIETY.get(p, p))}</button>' for p in _chips) + "</span></div>")
+sec = '<ul class="lista-linii" id="linie">' + "".join(
+    f'<li data-ag="{e(l["agency"])}" data-p="{e("|".join(l["_p"]))}"><a class="lin" href="../linia/{e(l["slug"])}/"><span class="pill">{e(l["name"])}</span>' + (f'<span class="przew">{e(l["agency"])}</span>' if l["agency"] else "") +
+    f'<span class="kier">{" · ".join("→ " + e(h) for h in l["heads"])}</span></a></li>' for l in sorted(lines_idx, key=lambda x: (_sortkey(x["name"]), x["agency"]))) + "</ul>"
+write("rozklady/index.html", page(f"Linie i rozkłady jazdy – {NAME}", "Wykaz linii autobusowych podmiejskich wokół Łodzi, posortowany alfabetycznie.",
+  "<h1>Linie i rozkłady jazdy</h1><p class=\"sub\">Linie posortowane alfabetycznie według nazwy. Wybierz linię, aby zobaczyć jej przebieg i mapę. Rozkład na przystanku znajdziesz przez wyszukiwarkę na stronie głównej.</p>"
+  "<p class=\"sub\">Skorzystaj z wyszukiwarki. Wpisując nazwę linii, kierunku lub przewoźnika zawęzisz listę. Możesz też skorzystać z domyślnych filtrów.</p>"
+  "<input id=\"szukaj-linii\" class=\"szukaj\" type=\"search\" autocomplete=\"off\" placeholder=\"Szukaj linii, kierunku lub przewoźnika, np. Łęczyca\">" + chips_html +
+  f"<p id=\"brak-linii\" class=\"small\" hidden>Brak linii pasujących do wyszukiwania.</p>{sec}", "../", "rozklady"))
 urls.append("rozklady/")
 
-write("komunikaty/index.html", page(f"Komunikaty – {NAME}", "Komunikaty o zmianach w rozkładach, objazdach i utrudnieniach.", '''<h1>Komunikaty</h1>
+write("komunikaty/index.html", page(f"Komunikaty o zmianach rozkładów – {NAME}", "Komunikaty o zmianach w rozkładach, objazdach i utrudnieniach.", '''<h1>Komunikaty o zmianach rozkładów</h1>
 <p class="small">Komunikaty mają charakter informacyjny. Wiążące są komunikaty przewoźników i organizatorów przewozów.</p>
-<input id="kom-szukaj" class="szukaj" type="search" autocomplete="off" placeholder="Szukaj w komunikatach (linia, przystanek, słowo)">
-<div id="kom-lista"><noscript><p class="small">Komunikaty wymagają włączonego JavaScriptu.</p></noscript></div>''', "../", "komunikaty"))
+<div class="kom-kafle" role="group" aria-label="Rodzaj komunikatów"><button type="button" class="kom-kafel on" data-v="akt">Aktualne <b id="kom-n-akt"></b></button><button type="button" class="kom-kafel" data-v="nad">Nadchodzące <b id="kom-n-nad"></b></button></div>
+<div id="kom-lista"><noscript><p class="small">Komunikaty wymagają włączonego JavaScriptu.</p></noscript></div>
+<p class="centr"><button type="button" class="btn" id="kom-arch">Archiwum komunikatów</button></p>''', "../", "komunikaty"))
 urls.append("komunikaty/")
 write("ulubione/index.html", page(f"Ulubione – {NAME}", "Ulubione przystanki, tabliczki i linie zapisane w Twojej przeglądarce.", '''<h1>Ulubione</h1>
 <p class="small">Ulubione są zapisane tylko w tej przeglądarce (nie wymagają konta) i pokazują najbliższe odjazdy.</p>
 <div id="ulub"><noscript><p class="small">Ulubione wymagają włączonego JavaScriptu.</p></noscript></div>''', "../", "wiecej"))
 urls.append("ulubione/")
 write("wiecej/index.html", page(f"Więcej – {NAME}", "Ulubione, informacje o stronie i pomoc.", '''<h1>Więcej</h1>
-<ul class="lista-linii"><li><a class="lin" href="../faq/"><span class="pill">O stronie i FAQ</span><span class="kier">Skąd pochodzą dane, nieoficjalny charakter projektu, kontakt</span></a></li></ul>
+<ul class="lista-linii"><li><a class="lin" href="../faq/"><span class="pill">O stronie i FAQ</span><span class="kier">Informacje na temat strony, charakteru projektu, skąd pochodzą dane i jak je odczytywać oraz kontakt.</span></a></li></ul>
 <h2 class="sekcja">Ustawienia</h2>
 <ul class="lista-linii"><li><a class="lin" href="../ulubione/"><span class="pill">★ Ulubione</span><span class="kier">Zapisane przystanki, tabliczki i linie z najbliższymi odjazdami</span></a></li>
-<li id="pwa" hidden><button type="button" class="lin" id="pwa-btn" style="width:100%;text-align:left;font:inherit"><span class="pill">⬇ Zainstaluj aplikację</span><span class="kier">Dodaj stronę do ekranu głównego – działa jak aplikacja</span></button></li></ul>
-<p id="pwa-ios" class="small" hidden>Na iPhonie i iPadzie: w Safari kliknij „Udostępnij”, a potem „Do ekranu początkowego”, aby dodać stronę jak aplikację.</p>
-<p id="pwa-ff" class="small" hidden>W Firefoksie na Androidzie: menu przeglądarki (⋮) → „Zainstaluj” lub „Dodaj do ekranu głównego”. Firefox nie pokazuje własnego przycisku instalacji.</p>''', "../", "wiecej"))
+<li id="pwa"><button type="button" class="lin" id="pwa-btn" style="width:100%;text-align:left;font:inherit;cursor:pointer;background:none;border:0;padding:.55rem 0"><span class="pill">⬇ Zainstaluj aplikację</span><span class="kier" id="pwa-opis">Dodaj stronę do ekranu głównego – działa jak aplikacja.</span></button></li></ul>''', "../", "wiecej"))
 urls.append("wiecej/")
 # ---------- PWA: manifest i service worker ----------
 write("manifest.webmanifest", json.dumps({
@@ -272,13 +303,16 @@ write("mapa/index.html", page(f"Mapa przystanków – {NAME}", "Mapa przystankó
 <div id="mapa-wsz" class="mapa mapa-duza"><p class="small">Mapa wymaga JavaScriptu i połączenia z internetem.</p></div>
 <ul id="m-blisko" class="blisko"></ul>''', "../", "mapa"))
 urls.append("mapa/")
-write("index.html", page(f"{NAME} – rozkłady jazdy autobusów podmiejskich wokół Łodzi", "Nieoficjalne rozkłady jazdy i najbliższe odjazdy autobusów podmiejskich wokół Łodzi.", '''<div id="kom-start"></div>
-<div id="w-ulub" hidden></div>
-<div id="w-blisko" hidden></div>
-<label class="etykieta" for="szukaj">Wyszukaj przystanek</label>
+WITAMY_OPIS = ("Strona prezentuje informacje o odjazdach komunikacji podmiejskiej i wybranych połączeniach autobusowych w regionie łódzkim, "
+               "na podstawie publicznie dostępnych rozkładów jazdy. Celem projektu jest zebranie danych z różnych źródeł i udostępnianie ich wspólnie, w jednym miejscu.")  # <- tu zmieniasz tekst powitalny (dozwolone <b>, <a>)
+write("index.html", page(f"{NAME} – rozkłady jazdy autobusów podmiejskich wokół Łodzi", "Nieoficjalne rozkłady jazdy i najbliższe odjazdy autobusów podmiejskich wokół Łodzi.", f'''<section class="hero"><h1>Witamy!</h1><p>{WITAMY_OPIS}</p></section>
+<section class="szuk-blok"><label class="szuk-tyt" for="szukaj">Sprawdź odjazdy – wybierz przystanek:</label>
 <input id="szukaj" class="szukaj" type="search" autocomplete="off" placeholder="np. Tuszyn Chmielna" aria-controls="wyniki">
 <ul id="wyniki" class="wyniki"></ul>
-<p class="centr"><button id="blisko" class="btn" type="button">Przystanki w pobliżu</button> <a class="btn" href="ulubione/">★ Ulubione</a></p>
+<p class="centr"><button id="blisko" class="btn" type="button">Przystanki w pobliżu</button> <a class="btn" href="ulubione/">★ Ulubione</a></p></section>
+<div id="w-ulub" hidden></div>
+<div id="w-blisko" hidden></div>
+<section id="kom-start-blok" hidden><h2 class="sekcja">Komunikaty</h2><div id="kom-start"></div></section>
 <p class="small centr">Nieoficjalny projekt. Dane mają charakter informacyjny, wiążący jest rozkład przewoźnika.</p>''', "", "start"))
 urls.insert(0, "")
 

@@ -171,15 +171,22 @@
         const rel = list.filter(k => act(k) && (k.linie.some(l => lines.includes(l)) || (g && k.przystanki.includes(g))));
         komCtx.innerHTML = rel.map(komHtml).join("") + (rel.length ? '<p class="small"><a href="' + root + 'komunikaty/">Wszystkie komunikaty</a></p>' : "");
       }
-      if (komStart) { const st = list.filter(k => act(k) && k.start).slice(0, 2); komStart.innerHTML = st.map(komHtml).join("") + (list.some(act) ? '<p class="small centr"><a href="' + root + 'komunikaty/">Wszystkie komunikaty</a></p>' : ""); }
+      if (komStart) { const st = list.filter(k => act(k) && k.start).slice(0, 2); if (st.length) { komStart.innerHTML = st.map(komHtml).join("") + '<p class="small centr"><a href="' + root + 'komunikaty/">Wszystkie komunikaty</a></p>'; $("#kom-start-blok").hidden = false; } }
       if (komPage) {
-        const lim = addDays(today, -92), q = () => norm($("#kom-szukaj").value.trim()).split(/\s+/).filter(Boolean);
+        const akt = list.filter(act), nad = list.filter(k => k.od && k.od > today).sort((x, y) => x.od < y.od ? -1 : 1),
+              arch = list.filter(k => k.do && k.do < today).sort((x, y) => x.do < y.do ? 1 : -1);
+        let v = "akt";
+        $("#kom-n-akt").textContent = "(" + akt.length + ")"; $("#kom-n-nad").textContent = "(" + nad.length + ")";
         const draw = () => {
-          const w = q(), ok = k => w.every(x => norm(k.tytul + " " + k.tresc + " " + k.linie.join(" ") + " " + k.typ).includes(x));
-          const now_ = list.filter(k => act(k) && ok(k)), arch = list.filter(k => k.do && k.do < today && k.do >= lim && ok(k)), fut = list.filter(k => k.od && k.od > today && ok(k));
-          komPage.innerHTML = (now_.length ? now_.map(komHtml).join("") : "<p>Brak aktualnych komunikatów.</p>") + (fut.length ? "<h2>Zapowiedziane</h2>" + fut.map(komHtml).join("") : "") + (arch.length ? "<h2>Archiwum (ostatnie 3 miesiące)</h2>" + arch.map(komHtml).join("") : "");
+          const src = v === "akt" ? akt : v === "nad" ? nad : arch, tyt = v === "akt" ? "Aktualne" : v === "nad" ? "Nadchodzące" : "Archiwalne",
+                brak = v === "akt" ? "Brak aktualnych komunikatów." : v === "nad" ? "Brak zapowiedzianych komunikatów." : "Brak komunikatów archiwalnych.";
+          komPage.innerHTML = "<h2>" + tyt + "</h2>" + (src.length ? src.map(komHtml).join("") : "<p>" + brak + "</p>");
+          $$(".kom-kafel").forEach(b => b.classList.toggle("on", b.dataset.v === v));
+          $("#kom-arch").textContent = v === "arch" ? "Wróć do aktualnych komunikatów" : "Archiwum komunikatów";
         };
-        $("#kom-szukaj").addEventListener("input", draw); draw();
+        $$(".kom-kafel").forEach(b => b.addEventListener("click", () => { v = b.dataset.v; draw(); }));
+        $("#kom-arch").addEventListener("click", () => { v = v === "arch" ? "akt" : "arch"; draw(); window.scrollTo({ top: 0 }); });
+        draw();
       }
     }).catch(e => { console.error(e); });
   }
@@ -255,13 +262,14 @@
   // ---------- lista linii: wyszukiwarka (nazwa linii, kierunek, przewoźnik) ----------
   const sl = $("#szukaj-linii");
   if (sl) {
-    const items = $$(".lista-linii li"), heads = $$("h2[data-ag]");
-    sl.addEventListener("input", () => {
+    const items = $$(".lista-linii li"); let obszar = "";
+    const apply = () => {
       const q = norm(sl.value.trim()).split(/\s+/).filter(Boolean);
-      items.forEach(li => { li.hidden = !q.every(w => norm(li.textContent + " " + li.dataset.ag).includes(w)); });
-      heads.forEach(h => { const ul = h.nextElementSibling; h.hidden = ul.querySelectorAll("li:not([hidden])").length === 0; });
+      items.forEach(li => { li.hidden = !(q.every(w => norm(li.textContent + " " + li.dataset.ag).includes(w)) && (!obszar || li.dataset.p.split("|").includes(obszar))); });
       $("#brak-linii").hidden = items.some(li => !li.hidden);
-    });
+    };
+    sl.addEventListener("input", apply);
+    const ob = $("#obszary"); if (ob) ob.addEventListener("click", e => { const b = e.target.closest(".chip"); if (!b) return; obszar = b.dataset.v; $$(".chip", ob).forEach(c => c.classList.toggle("on", c === b)); apply(); });
   }
 
   // ---------- zespół przystanków: filtry i odjazdy ----------
@@ -532,12 +540,17 @@
   }
   // ---------- PWA: service worker, przycisk instalacji, komunikat o braku sieci ----------
   if ("serviceWorker" in navigator && window.isSecureContext) navigator.serviceWorker.register(root + "sw.js").catch(() => {});
-  let instPrompt = null; const pwa = $("#pwa"), pwaIos = $("#pwa-ios"), standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
-  window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); instPrompt = e; if (pwa) pwa.hidden = false; });
+  let instPrompt = null; const pwa = $("#pwa"), standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+  window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); instPrompt = e; setPwaOpis(); });
   window.addEventListener("appinstalled", () => { instPrompt = null; if (pwa) pwa.hidden = true; });
-  if (pwa) $("#pwa-btn").addEventListener("click", () => { if (instPrompt) { instPrompt.prompt(); instPrompt = null; pwa.hidden = true; } });
-  if (pwaIos && !standalone && /iphone|ipad|ipod/i.test(navigator.userAgent)) pwaIos.hidden = false;
-  const pwaFf = $("#pwa-ff"); if (pwaFf && !standalone && /android/i.test(navigator.userAgent) && /firefox/i.test(navigator.userAgent)) pwaFf.hidden = false;
+  const ua = navigator.userAgent, ios = /iphone|ipad|ipod/i.test(ua) || (/macintosh/i.test(ua) && navigator.maxTouchPoints > 1), android = /android/i.test(ua), ff = /firefox|fxios/i.test(ua);
+  const opisPwa = () => instPrompt ? "Kliknij, aby dodać stronę do ekranu głównego – działa jak aplikacja."
+    : ios ? "W Safari: przycisk „Udostępnij”, potem „Do ekranu początkowego”."
+    : ff && android ? "W menu przeglądarki (⋮) wybierz „Zainstaluj” lub „Dodaj do ekranu głównego” (zależnie od wersji Firefoksa)."
+    : ff ? "Firefox na komputerze nie obsługuje instalacji aplikacji. Użyj Chrome lub Edge, albo dodaj zakładkę."
+    : "W menu przeglądarki wybierz „Zainstaluj aplikację” lub „Dodaj do ekranu głównego”.";
+  function setPwaOpis() { const o = $("#pwa-opis"); if (o) o.textContent = opisPwa(); }
+  if (pwa) { if (standalone) pwa.hidden = true; else { setPwaOpis(); $("#pwa-btn").addEventListener("click", () => { if (instPrompt) { instPrompt.prompt(); instPrompt = null; setPwaOpis(); } else { const o = $("#pwa-opis"); o.style.fontWeight = "700"; setTimeout(() => { o.style.fontWeight = ""; }, 1500); } }); } }
   let instOff = false; try { instOff = Date.now() < Number(localStorage.getItem("qbx-inst-nie") || 0); } catch (er) {}
   const showInstBar = () => {
     if (!instPrompt || instOff || standalone || $(".inst-bar")) return;

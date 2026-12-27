@@ -10,21 +10,22 @@
 <link rel="apple-touch-icon" href="zasoby/apple-touch-icon.png">
 <meta name="theme-color" content="#034F9B">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="zasoby/style.css?v=483fb5f0">
-<script defer src="zasoby/app.js?v=483fb5f0"></script>
+<link rel="stylesheet" href="zasoby/style.css?v=05ad9d38">
+<script defer src="zasoby/app.js?v=05ad9d38"></script>
 </head>
 <body>
 <header class="top"><div class="hd-in"><a class="brand" href="index.html"><img class="lg" src="zasoby/logo-znak.png" alt="" width="72" height="72"><span class="bn"><b class="bn1">Łódzkie Busy</b><small class="bn2">rozkłady jazdy · komunikacja podmiejska</small></span></a>
 <nav class="hd-nav" aria-label="Menu główne"><a href="index.html" class="on">Start</a><a href="rozklady/" class="">Rozkłady</a><a href="mapa/" class="">Mapa</a><a href="komunikaty/" class="">Komunikaty</a><a href="wiecej/" class="">Więcej</a></nav>
 <div class="hd-czas"><div id="zegar" class="zegar" aria-live="off">--:--</div><div id="data" class="data"></div></div></div></header>
 <main>
-<div id="kom-start"></div>
-<div id="w-ulub" hidden></div>
-<div id="w-blisko" hidden></div>
-<label class="etykieta" for="szukaj">Wyszukaj przystanek</label>
+<section class="hero"><h1>Witamy!</h1><p>Strona prezentuje informacje o odjazdach komunikacji podmiejskiej i wybranych połączeniach autobusowych w regionie łódzkim, na podstawie publicznie dostępnych rozkładów jazdy. Celem projektu jest zebranie danych z różnych źródeł i udostępnianie ich wspólnie, w jednym miejscu.</p></section>
+<section class="szuk-blok"><label class="szuk-tyt" for="szukaj">Sprawdź odjazdy – wybierz przystanek:</label>
 <input id="szukaj" class="szukaj" type="search" autocomplete="off" placeholder="np. Tuszyn Chmielna" aria-controls="wyniki">
 <ul id="wyniki" class="wyniki"></ul>
-<p class="centr"><button id="blisko" class="btn" type="button">Przystanki w pobliżu</button> <a class="btn" href="ulubione/">★ Ulubione</a></p>
+<p class="centr"><button id="blisko" class="btn" type="button">Przystanki w pobliżu</button> <a class="btn" href="ulubione/">★ Ulubione</a></p></section>
+<div id="w-ulub" hidden></div>
+<div id="w-blisko" hidden></div>
+<section id="kom-start-blok" hidden><h2 class="sekcja">Komunikaty</h2><div id="kom-start"></div></section>
 <p class="small centr">Nieoficjalny projekt. Dane mają charakter informacyjny, wiążący jest rozkład przewoźnika.</p>
 <dialog id="kurs" class="kurs" aria-labelledby="kurs-tyt"><div class="dh"><strong id="kurs-tyt"></strong><button type="button" class="btn" id="kurs-x">Zamknij</button></div><div id="kurs-body"></div></dialog>
 </main>

@@ -3,25 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Komunikaty – Łódzkie Busy</title>
+<title>Komunikaty o zmianach rozkładów – Łódzkie Busy</title>
 <meta name="description" content="Komunikaty o zmianach w rozkładach, objazdach i utrudnieniach.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" type="image/png" sizes="32x32" href="../zasoby/favicon-32.png">
 <link rel="apple-touch-icon" href="../zasoby/apple-touch-icon.png">
 <meta name="theme-color" content="#034F9B">
 <link rel="manifest" href="../manifest.webmanifest">
-<link rel="stylesheet" href="../zasoby/style.css?v=483fb5f0">
-<script defer src="../zasoby/app.js?v=483fb5f0"></script>
+<link rel="stylesheet" href="../zasoby/style.css?v=05ad9d38">
+<script defer src="../zasoby/app.js?v=05ad9d38"></script>
 </head>
 <body>
 <header class="top"><div class="hd-in"><a class="brand" href="../index.html"><img class="lg" src="../zasoby/logo-znak.png" alt="" width="72" height="72"><span class="bn"><b class="bn1">Łódzkie Busy</b><small class="bn2">rozkłady jazdy · komunikacja podmiejska</small></span></a>
 <nav class="hd-nav" aria-label="Menu główne"><a href="../index.html" class="">Start</a><a href="../rozklady/" class="">Rozkłady</a><a href="../mapa/" class="">Mapa</a><a href="../komunikaty/" class="on">Komunikaty</a><a href="../wiecej/" class="">Więcej</a></nav>
 <div class="hd-czas"><div id="zegar" class="zegar" aria-live="off">--:--</div><div id="data" class="data"></div></div></div></header>
 <main>
-<h1>Komunikaty</h1>
+<h1>Komunikaty o zmianach rozkładów</h1>
 <p class="small">Komunikaty mają charakter informacyjny. Wiążące są komunikaty przewoźników i organizatorów przewozów.</p>
-<input id="kom-szukaj" class="szukaj" type="search" autocomplete="off" placeholder="Szukaj w komunikatach (linia, przystanek, słowo)">
+<div class="kom-kafle" role="group" aria-label="Rodzaj komunikatów"><button type="button" class="kom-kafel on" data-v="akt">Aktualne <b id="kom-n-akt"></b></button><button type="button" class="kom-kafel" data-v="nad">Nadchodzące <b id="kom-n-nad"></b></button></div>
 <div id="kom-lista"><noscript><p class="small">Komunikaty wymagają włączonego JavaScriptu.</p></noscript></div>
+<p class="centr"><button type="button" class="btn" id="kom-arch">Archiwum komunikatów</button></p>
 
 </main>
 <nav class="bottom" aria-label="Główne"><a href="../index.html" class=""><b>⌂</b>Start</a><a href="../rozklady/" class=""><b>≡</b>Rozkłady</a><a href="../mapa/" class=""><b>◉</b>Mapa</a><a href="../komunikaty/" class="on"><b>!</b>Komunikaty</a><a href="../wiecej/" class=""><b>⋯</b>Więcej</a></nav>
