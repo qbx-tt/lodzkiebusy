@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pl" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mapa przystanków – Łódzkie Busy</title>
+<meta name="description" content="Mapa przystanków autobusowych podmiejskich wokół Łodzi z wyszukiwarką i lokalizacją.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href="../zasoby/logo-znak.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../zasoby/favicon-32.png">
+<link rel="apple-touch-icon" href="../zasoby/apple-touch-icon.png">
+<meta name="theme-color" content="#034F9B">
+<link rel="stylesheet" href="../zasoby/style.css">
+<script defer src="../zasoby/app.js"></script>
+</head>
+<body>
+<header class="top"><a href="../index.html"><img class="lg" src="../zasoby/logo-znak.png" alt="" width="120" height="120">Łódzkie Busy</a></header>
+<main>
+<h1>Mapa przystanków</h1>
+<input id="m-szukaj" class="szukaj" type="search" autocomplete="off" placeholder="Szukaj przystanku na mapie" aria-controls="m-wyniki">
+<ul id="m-wyniki" class="wyniki"></ul>
+<div class="ster"><button id="m-gdzie" class="btn" type="button">Moja lokalizacja</button></div>
+<div id="mapa-wsz" class="mapa mapa-duza"><p class="small">Mapa wymaga JavaScriptu i połączenia z internetem.</p></div>
+<ul id="m-blisko" class="blisko"></ul>
+
+</main>
+<nav class="bottom" aria-label="Główne"><a href="../index.html" class=""><b>⌂</b>Start</a><a href="../rozklady/" class=""><b>≡</b>Rozkłady</a><a href="../mapa/" class="on"><b>◉</b>Mapa</a><a href="../komunikaty/" class=""><b>!</b>Komunikaty</a><a href="../wiecej/" class=""><b>⋯</b>Więcej</a></nav>
+</body>
+</html>

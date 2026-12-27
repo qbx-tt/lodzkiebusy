@@ -1,0 +1,8 @@
+# pliki robocze, ktorych nie trzeba wysylac na GitHub
+raporty/
+__pycache__/
+inne/
+*.pyc
+*.zip
+*.xlsx
+

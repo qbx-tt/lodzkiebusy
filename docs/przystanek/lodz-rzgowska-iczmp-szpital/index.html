@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pl" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Łódź, Rzgowska-ICZMP szpital – odjazdy i rozkład jazdy</title>
+<meta name="description" content="Najbliższe odjazdy i rozkład jazdy z przystanku Łódź, Rzgowska-ICZMP szpital. Linie: Piotrków Trybunalski - Łódź, Rzgów - Łódź, Tuszyn - Łódź.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href="../../zasoby/logo-znak.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../../zasoby/favicon-32.png">
+<link rel="apple-touch-icon" href="../../zasoby/apple-touch-icon.png">
+<meta name="theme-color" content="#034F9B">
+<link rel="stylesheet" href="../../zasoby/style.css">
+<script defer src="../../zasoby/app.js"></script>
+</head>
+<body>
+<header class="top"><a href="../../index.html"><img class="lg" src="../../zasoby/logo-znak.png" alt="" width="120" height="120">Łódzkie Busy</a></header>
+<main>
+<p class="crumb"><a id="wstecz" href="../../index.html">← Strona główna</a></p>
+<h1>Łódź, Rzgowska-ICZMP szpital</h1>
+<div class="akcje"><button type="button" class="btn gw" data-fav="s" data-g="lodz-rzgowska-iczmp-szpital">☆ Dodaj do ulubionych</button><button type="button" class="btn udo">Udostępnij</button><span class="small udo-info" role="status"></span></div>
+<div id="kom" data-grupa="lodz-rzgowska-iczmp-szpital" data-lines="PTB1 RZG1 TUS1"></div>
+<div class="komunikat" id="swieta" hidden><span class="txt"></span> <button type="button" class="btn" id="swieta-ok">OK</button></div>
+<p class="small"><a href="../../mapa/#p=lodz-rzgowska-iczmp-szpital">Pokaż przystanek na mapie</a></p>
+<div id="filtry" class="filtry" hidden></div>
+<div class="tabs" role="tablist"><button id="tab-odj" class="on" type="button">Odjazdy</button><button id="tab-lin" type="button">Linie</button></div>
+<section id="p-odj" data-grupa="lodz-rzgowska-iczmp-szpital">
+<h2 id="odj-tyt" class="tyt"></h2>
+<p class="small podp">Kliknij w godzinę odjazdu, aby zobaczyć szczegóły kursu.</p>
+<div class="ster"><button id="caly" class="btn" type="button">Cały dzień</button><button id="inny" class="btn" type="button">Wybierz inny dzień</button><button id="powrot" class="btn" type="button" hidden>Najbliższe odjazdy</button></div>
+<div class="ster" id="dzien-box" hidden><label>Dzień <input type="date" id="dzien"></label> <span class="small" id="dzien-info"></span></div>
+<div class="ster"><button id="wczesniej" class="btn" type="button" hidden>Wcześniejsze</button></div>
+<div id="lista"><noscript><p class="small">Najbliższe odjazdy wymagają włączonego JavaScriptu. Zobacz zakładkę „Linie”.</p></noscript></div>
+<div class="ster"><button id="pozniej" class="btn" type="button">Późniejsze</button></div>
+<p class="small">Czasy są liczone z rozkładu jazdy, a nie z pozycji pojazdów (to nie jest śledzenie na żywo). Rzeczywisty odjazd może się różnić.</p>
+</section>
+<section id="p-lin"><h2>Linie i kierunki</h2><p class="small">Wybierz linię, aby zobaczyć pełny rozkład jazdy dla danego kierunku.</p><div class="kafel" data-tile="0"><h3>kier. Piotrków Trybunalski PCP, Rzgów, Tuszyn</h3><ul><li data-ag="Mix-Trans"><a class="lin" href="ptb1-piotrkow-trybunalski-pcp/"><span class="pill">Piotrków Trybunalski - Łódź</span><span class="przew">Mix-Trans</span><span class="kier">→ Piotrków Trybunalski PCP</span></a></li><li data-ag="MS Kris"><a class="lin" href="rzg1-rzgow/"><span class="pill">Rzgów - Łódź</span><span class="przew">MS Kris</span><span class="kier">→ Rzgów</span></a></li><li data-ag="Kasz-Bus"><a class="lin" href="tus1-tuszyn/"><span class="pill">Tuszyn - Łódź</span><span class="przew">Kasz-Bus</span><span class="kier">→ Tuszyn</span></a></li></ul></div><div class="kafel" data-tile="1"><h3>kier. Łódź, Łódź WPA Ł. Fabryczna</h3><ul><li data-ag="Mix-Trans"><a class="lin" href="ptb1-lodz-wpa-l-fabryczna/"><span class="pill">Piotrków Trybunalski - Łódź</span><span class="przew">Mix-Trans</span><span class="kier">→ Łódź WPA Ł. Fabryczna</span></a></li><li data-ag="MS Kris"><a class="lin" href="rzg1-lodz/"><span class="pill">Rzgów - Łódź</span><span class="przew">MS Kris</span><span class="kier">→ Łódź</span></a></li><li data-ag="Kasz-Bus"><a class="lin" href="tus1-lodz/"><span class="pill">Tuszyn - Łódź</span><span class="przew">Kasz-Bus</span><span class="kier">→ Łódź</span></a></li></ul></div></section>
+<section><h2>Pobliskie przystanki</h2><ul class="blisko"><li><a href="../lodz-rzgowska-paradna/">Łódź, Rzgowska-Paradna</a> <span class="small">602 m</span></li><li><a href="../lodz-rzgowska-zagloby/">Łódź, Rzgowska-Zagłoby</a> <span class="small">608 m</span></li></ul></section>
+<dialog id="kurs" class="kurs" aria-labelledby="kurs-tyt"><div class="dh"><strong id="kurs-tyt"></strong><button type="button" class="btn" id="kurs-x">Zamknij</button></div><div id="kurs-body"></div></dialog>
+</main>
+<nav class="bottom" aria-label="Główne"><a href="../../index.html" class=""><b>⌂</b>Start</a><a href="../../rozklady/" class=""><b>≡</b>Rozkłady</a><a href="../../mapa/" class=""><b>◉</b>Mapa</a><a href="../../komunikaty/" class=""><b>!</b>Komunikaty</a><a href="../../wiecej/" class=""><b>⋯</b>Więcej</a></nav>
+</body>
+</html>

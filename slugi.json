@@ -1,0 +1,9556 @@
+{
+ "adamow-stary": {
+  "lat": 51.837295,
+  "lon": 19.231379,
+  "name": "Adamów Stary",
+  "stop_ids": [
+   "DK72-205",
+   "DK72-206",
+   "dr-krajowa-nr-72-dzialkowa01-8a5b7",
+   "dr-krajowa-nr-72-dzialkowa02-88zna"
+  ]
+ },
+ "adamow-stary-ii": {
+  "lat": 51.843086,
+  "lon": 19.21279,
+  "name": "Adamów Stary II",
+  "stop_ids": [
+   "DK72-209",
+   "DK72-210",
+   "dr-krajowa-nr-72-promyka01-7mhi5",
+   "dr-krajowa-nr-72-promyka02-7kxy9"
+  ]
+ },
+ "adamow-stary-iii": {
+  "lat": 51.839301,
+  "lon": 19.224526,
+  "name": "Adamów Stary III",
+  "stop_ids": [
+   "DK72-207",
+   "DK72-208",
+   "dr-krajowa-nr-72-adamow-stary01-81nrr",
+   "dr-krajowa-nr-72-adamow-stary02-7zzl7"
+  ]
+ },
+ "aleksandria": {
+  "lat": 51.941566,
+  "lon": 19.330435,
+  "name": "Aleksandria",
+  "stop_ids": [
+   "3132",
+   "3133"
+  ]
+ },
+ "aleksandrow-lodzki-1-maja-21-mdk": {
+  "lat": 51.822093,
+  "lon": 19.298107,
+  "name": "Aleksandrów Łódzki, 1 Maja-MDK",
+  "stop_ids": [
+   "3303",
+   "aleksandrow-lodzki-1-maja-21-mdk3303-annwh",
+   "aleksandrow-lodzki-1-maja-21-mdk3304-an0qt"
+  ]
+ },
+ "aleksandrow-lodzki-1-maja-21-mdk-3304": {
+  "lat": 51.82131,
+  "lon": 19.29778,
+  "name": "Aleksandrów Łódzki 1 Maja 21/MDK 3304",
+  "stop_ids": [
+   "aleksandrow-lodzki-1-maja-21-mdk3304-an0qt"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "aleksandrow-lodzki-1-maja-mdk": {
+  "lat": 51.82249,
+  "lon": 19.298282,
+  "name": "Aleksandrów Łódzki, 1 Maja-MDK",
+  "stop_ids": [
+   "3303"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "aleksandrow-lodzki-11-listopada-22": {
+  "lat": 51.817092,
+  "lon": 19.30255,
+  "name": "Aleksandrów Łódzki, 11 Listopada-Wierzbińska",
+  "stop_ids": [
+   "aleksandrow-lodzki-11-listopada-2201-at6xn",
+   "aleksandrow-lodzki-11-listopada-wierzbinska01-at6xn",
+   "aleksandrow-lodzki-11-listopada-wierzbinska02-at2az"
+  ]
+ },
+ "aleksandrow-lodzki-11-listopada-dzialki": {
+  "lat": 51.805802,
+  "lon": 19.289213,
+  "name": "Aleksandrów Łódzki, 11 Listopada-działki",
+  "stop_ids": [
+   "aleksandrow-lodzki-11-listopada-142-dzialki01-abkl5",
+   "aleksandrow-lodzki-11-listopada-dzialki01-accd7"
+  ]
+ },
+ "aleksandrow-lodzki-11-listopada-dzialki-01": {
+  "lat": 51.80595,
+  "lon": 19.289478,
+  "name": "Aleksandrów Łódzki 11 Listopada (działki) 01",
+  "stop_ids": [
+   "aleksandrow-lodzki-11-listopada-dzialki01-accd7"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "aleksandrow-lodzki-11-listopada-franciszkanska": {
+  "lat": 51.810383,
+  "lon": 19.298666,
+  "name": "Aleksandrów Łódzki, 11 Listopada-Franciszkańska",
+  "stop_ids": [
+   "aleksandrow-lodzki-11-listopada-franciszkanska01-ao6bs"
+  ]
+ },
+ "aleksandrow-lodzki-11-listopada-twardowskiego": {
+  "lat": 51.810513,
+  "lon": 19.29885,
+  "name": "Aleksandrów Łódzki, 11 Listopada-Twardowskiego",
+  "stop_ids": [
+   "aleksandrow-lodzki-11-listopada-twardowskiego01-aoayh"
+  ]
+ },
+ "aleksandrow-lodzki-11-listopada-wierzbinska": {
+  "lat": 51.817055,
+  "lon": 19.302599,
+  "name": "Aleksandrów Łódzki 11 Listopada/Wierzbińska 01",
+  "stop_ids": [
+   "aleksandrow-lodzki-11-listopada-wierzbinska01-at6xn"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "aleksandrow-lodzki-11-listopada-wierzbinska-02": {
+  "lat": 51.817135,
+  "lon": 19.302465,
+  "name": "Aleksandrów Łódzki 11 Listopada/Wierzbińska 02",
+  "stop_ids": [
+   "aleksandrow-lodzki-11-listopada-wierzbinska02-at2az"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "aleksandrow-lodzki-bruzyca-54": {
+  "lat": 51.836016,
+  "lon": 19.323322,
+  "name": "Aleksandrów Łódzki, Brużyca 54",
+  "stop_ids": [
+   "aleksandrow-lodzki-bruzyca-5401-bkgk9",
+   "aleksandrow-lodzki-bruzyca-5402-bj69j"
+  ]
+ },
+ "aleksandrow-lodzki-bruzyca-54-02": {
+  "lat": 51.835938,
+  "lon": 19.322826,
+  "name": "Aleksandrów Łódzki Brużyca 54 02",
+  "stop_ids": [
+   "aleksandrow-lodzki-bruzyca-5402-bj69j"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "aleksandrow-lodzki-daszynskiego-11": {
+  "lat": 51.823792,
+  "lon": 19.30309,
+  "name": "Aleksandrów Łódzki, Daszyńskiego 11",
+  "stop_ids": [
+   "aleksandrow-lodzki-daszynskiego-113302-auha5",
+   "aleksandrow-lodzki-daszynskiego-113306-at2cv"
+  ]
+ },
+ "aleksandrow-lodzki-daszynskiego-11-3306": {
+  "lat": 51.823864,
+  "lon": 19.30254,
+  "name": "Aleksandrów Łódzki Daszyńskiego 11 3306",
+  "stop_ids": [
+   "aleksandrow-lodzki-daszynskiego-113306-at2cv"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "aleksandrow-lodzki-daszynskiego-na-wys-dz-nr-318-1": {
+  "lat": 51.826905,
+  "lon": 19.288218,
+  "name": "Aleksandrów Łódzki, Daszyńskiego 121",
+  "stop_ids": [
+   "aleksandrow-lodzki-daszynskiego-na-wys-dz-nr-318-101-aaxlp",
+   "aleksandrow-lodzki-daszynskiego-na-wys-dz-nr-318-102-aajpq"
+  ]
+ },
+ "aleksandrow-lodzki-daszynskiego-na-wys-dz-nr-318-1-02": {
+  "lat": 51.82696,
+  "lon": 19.288082,
+  "name": "Aleksandrów Łódzki Daszyńskiego na wys. dz. Nr 318/1 02",
+  "stop_ids": [
+   "aleksandrow-lodzki-daszynskiego-na-wys-dz-nr-318-102-aajpq"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "aleksandrow-lodzki-daszynskiego-sienkiewicza": {
+  "lat": 51.823727,
+  "lon": 19.303693,
+  "name": "Aleksandrów Łódzki, Daszyńskiego-Sienkiewicza",
+  "stop_ids": [
+   "3302"
+  ]
+ },
+ "aleksandrow-lodzki-glowackiego": {
+  "lat": 51.828329,
+  "lon": 19.322024,
+  "name": "Aleksandrów Łódzki, Głowackiego",
+  "stop_ids": [
+   "aleksandrow-lodzki-glowackiego01-bi9sr",
+   "aleksandrow-lodzki-glowackiego02-bi0jg"
+  ]
+ },
+ "aleksandrow-lodzki-glowackiego-02": {
+  "lat": 51.828396,
+  "lon": 19.321945,
+  "name": "Aleksandrów Łódzki Głowackiego 02",
+  "stop_ids": [
+   "aleksandrow-lodzki-glowackiego02-bi0jg"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "aleksandrow-lodzki-konstantynowska": {
+  "lat": 51.810534,
+  "lon": 19.319361,
+  "name": "Aleksandrów Łódzki, Konstantynowska-Dmowskiego",
+  "stop_ids": [
+   "aleksandrow-lodzki-konstantynowska-dmowskiego3475-beo19",
+   "aleksandrow-lodzki-konstantynowska3476-bexae"
+  ]
+ },
+ "aleksandrow-lodzki-konstantynowska-dmowskiego": {
+  "lat": 51.81089,
+  "lon": 19.319267,
+  "name": "Aleksandrów Łódzki Konstantynowska/Dmowskiego 3475",
+  "stop_ids": [
+   "aleksandrow-lodzki-konstantynowska-dmowskiego3475-beo19"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "aleksandrow-lodzki-pabianicka-mickiewicza": {
+  "lat": 51.815535,
+  "lon": 19.305297,
+  "name": "Aleksandrów Łódzki, Pabianicka-Mickiewicza",
+  "stop_ids": [
+   "aleksandrow-lodzki-pabianicka-mickiewicza01-awnx8",
+   "aleksandrow-lodzki-pabianicka-mickiewicza02-awnx7"
+  ]
+ },
+ "aleksandrow-lodzki-pabianicka-mickiewicza-02": {
+  "lat": 51.8155,
+  "lon": 19.30527,
+  "name": "Aleksandrów Łódzki Pabianicka/Mickiewicza 02",
+  "stop_ids": [
+   "aleksandrow-lodzki-pabianicka-mickiewicza02-awnx7"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "aleksandrow-lodzki-pabianicka-pilsudskiego": {
+  "lat": 51.813367,
+  "lon": 19.315644,
+  "name": "Aleksandrów Łódzki, Pabianicka-Piłsudskiego",
+  "stop_ids": [
+   "aleksandrow-lodzki-pabianicka-pilsudskiego01-b9iva",
+   "aleksandrow-lodzki-pabianicka-pilsudskiego3315-baf9x"
+  ]
+ },
+ "aleksandrow-lodzki-pabianicka-pilsudskiego-3315": {
+  "lat": 51.81333,
+  "lon": 19.316017,
+  "name": "Aleksandrów Łódzki Pabianicka/Piłsudskiego 3315",
+  "stop_ids": [
+   "aleksandrow-lodzki-pabianicka-pilsudskiego3315-baf9x"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "aleksandrow-lodzki-targowy-rynek": {
+  "lat": 51.826726,
+  "lon": 19.307243,
+  "name": "Aleksandrów Łódzki, Targowy Rynek",
+  "stop_ids": [
+   "aleksandrow-lodzki-targowy-rynek-dla-wysiadajacych01-az3yv",
+   "aleksandrow-lodzki-targowy-rynek3319-az8lr"
+  ]
+ },
+ "aleksandrow-lodzki-targowy-rynek-dla-wysiadajacych": {
+  "lat": 51.826313,
+  "lon": 19.307194,
+  "name": "Aleksandrów Łódzki - Targowy Rynek (dla wysiadających) 01",
+  "stop_ids": [
+   "aleksandrow-lodzki-targowy-rynek-dla-wysiadajacych01-az3yv"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "aleksandrow-lodzki-warszawska-16": {
+  "lat": 51.821693,
+  "lon": 19.305127,
+  "name": "Aleksandrów Łódzki, Warszawska-Konopnickiej",
+  "stop_ids": [
+   "3301",
+   "aleksandrow-lodzki-warszawska-163320-awjce",
+   "aleksandrow-lodzki-warszawska-5-konopnicka3301-awa2u"
+  ]
+ },
+ "aleksandrow-lodzki-warszawska-5-konopnicka": {
+  "lat": 51.82141,
+  "lon": 19.30503,
+  "name": "Aleksandrów Łódzki Warszawska 5/Konopnicka 3301",
+  "stop_ids": [
+   "aleksandrow-lodzki-warszawska-5-konopnicka3301-awa2u"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "aleksandrow-lodzki-warszawska-50-targowy-rynek": {
+  "lat": 51.826027,
+  "lon": 19.3074,
+  "name": "Aleksandrów Łódzki, Warszawska-Targowy Rynek",
+  "stop_ids": [
+   "aleksandrow-lodzki-warszawska-50-targowy-rynek01-azd84"
+  ]
+ },
+ "aleksandrow-lodzki-warszawska-78d": {
+  "lat": 51.831536,
+  "lon": 19.310427,
+  "name": "Aleksandrów Łódzki, Warszawska 78d/87",
+  "stop_ids": [
+   "aleksandrow-lodzki-warszawska-78d01-b33iy",
+   "aleksandrow-lodzki-warszawska-8701-b3hf1"
+  ]
+ },
+ "aleksandrow-lodzki-warszawska-87": {
+  "lat": 51.831684,
+  "lon": 19.310564,
+  "name": "Aleksandrów Łódzki, Warszawska 87",
+  "stop_ids": [
+   "aleksandrow-lodzki-warszawska-8701-b3hf1"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "aleksandrow-lodzki-warszawska-konopnickiej": {
+  "lat": 51.8215,
+  "lon": 19.305118,
+  "name": "Aleksandrów Łódzki, Warszawska-Konopnickiej",
+  "stop_ids": [
+   "3301"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "aleksandrow-lodzki-wierzbinska": {
+  "lat": 51.820411,
+  "lon": 19.282567,
+  "name": "Aleksandrów Łódzki, Wierzbińska",
+  "stop_ids": [
+   "DK72-201",
+   "DK72-202",
+   "aleksandrow-lodzki-wierzbinska-9301-a3ux7",
+   "aleksandrow-lodzki-wierzbinska-9302-a2yil"
+  ]
+ },
+ "aleksandrow-lodzki-wierzbinska-93": {
+  "lat": 51.82031,
+  "lon": 19.282902,
+  "name": "Aleksandrów Łódzki Wierzbińska 93 01",
+  "stop_ids": [
+   "aleksandrow-lodzki-wierzbinska-9301-a3ux7"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "aleksandrow-lodzki-wierzbinska-93-02": {
+  "lat": 51.820496,
+  "lon": 19.28223,
+  "name": "Aleksandrów Łódzki Wierzbińska 93 02",
+  "stop_ids": [
+   "aleksandrow-lodzki-wierzbinska-9302-a2yil"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "aleksandrow-lodzki-wojska-polskiego-bratoszewskiego": {
+  "lat": 51.81633,
+  "lon": 19.318621,
+  "name": "Aleksandrów Łódzki, Wojska Polskiego-Bratoszewskiego",
+  "stop_ids": [
+   "3200",
+   "3201"
+  ]
+ },
+ "aleksandrow-lodzki-wojska-polskiego-krotka": {
+  "lat": 51.8177,
+  "lon": 19.312357,
+  "name": "Aleksandrów Łódzki, Wojska Polskiego-Krótka",
+  "stop_ids": [
+   "3204"
+  ]
+ },
+ "aleksandrow-lodzki-wojska-polskiego-poludniowa": {
+  "lat": 51.818616,
+  "lon": 19.307662,
+  "name": "Aleksandrów Łódzki, Wojska Polskiego-Południowa",
+  "stop_ids": [
+   "3202",
+   "3203"
+  ]
+ },
+ "aleksandrow-lodzki-zgierska-5-martis": {
+  "lat": 51.826855,
+  "lon": 19.309996,
+  "name": "Aleksandrów Łódzki, Zgierska-Martis",
+  "stop_ids": [
+   "aleksandrow-lodzki-zgierska-5-martis01-b2plp"
+  ]
+ },
+ "andrespol-brzezinska-rokicinska": {
+  "lat": 51.725861,
+  "lon": 19.639504,
+  "name": "Andrespol, Brzezińska-Rokicińska",
+  "stop_ids": [
+   "3374"
+  ]
+ },
+ "andrespol-marysinska-rokicinska": {
+  "lat": 51.72245,
+  "lon": 19.64557,
+  "name": "Andrespol, Marysińska-Rokicińska",
+  "stop_ids": [
+   "3574",
+   "3575"
+  ]
+ },
+ "andrespol-rokicinska-mlynarska": {
+  "lat": 51.728744,
+  "lon": 19.632791,
+  "name": "Andrespol, Rokicińska-Młynarska",
+  "stop_ids": [
+   "3235",
+   "3236"
+  ]
+ },
+ "andrespol-rokicinska-o-s-p": {
+  "lat": 51.726734,
+  "lon": 19.636611,
+  "name": "Andrespol, Rokicińska-O.S.P.",
+  "stop_ids": [
+   "3237"
+  ]
+ },
+ "andrespol-rokicinska-prosta": {
+  "lat": 51.724688,
+  "lon": 19.639662,
+  "name": "Andrespol, Rokicińska-Prosta",
+  "stop_ids": [
+   "3573"
+  ]
+ },
+ "babice": {
+  "lat": 51.773801,
+  "lon": 19.241661,
+  "name": "Babice",
+  "stop_ids": [
+   "LUT-65",
+   "LUT-66"
+  ]
+ },
+ "babice-sklep": {
+  "lat": 51.773027,
+  "lon": 19.24734,
+  "name": "Babice – Sklep",
+  "stop_ids": [
+   "LUT-63",
+   "LUT-64"
+  ]
+ },
+ "babice-wies": {
+  "lat": 51.77197,
+  "lon": 19.258063,
+  "name": "Babice – Wieś",
+  "stop_ids": [
+   "LUT-61",
+   "LUT-62"
+  ]
+ },
+ "babiczki-jaworowa-laurowa": {
+  "lat": 51.770311,
+  "lon": 19.267779,
+  "name": "Babiczki, Jaworowa-Laurowa",
+  "stop_ids": [
+   "LUT-59",
+   "LUT-60"
+  ]
+ },
+ "babiczki-lipowa-klonowa": {
+  "lat": 51.778811,
+  "lon": 19.271003,
+  "name": "Babiczki, Lipowa-Klonowa",
+  "stop_ids": [
+   "LUT-57",
+   "LUT-58"
+  ]
+ },
+ "bakowa-gora-pos-nr-34": {
+  "lat": 51.139041,
+  "lon": 19.868693,
+  "name": "Bąkowa Góra, pos. nr 34",
+  "stop_ids": [
+   "DW742-38",
+   "DW742-39"
+  ]
+ },
+ "balin": {
+  "lat": 51.933658,
+  "lon": 18.811405,
+  "name": "Balin",
+  "stop_ids": [
+   "DK72-251",
+   "DK72-252"
+  ]
+ },
+ "bechcice-parcela": {
+  "lat": 51.745883,
+  "lon": 19.278898,
+  "name": "Bechcice Parcela",
+  "stop_ids": [
+   "LUT-55",
+   "LUT-56"
+  ]
+ },
+ "bechcice-parcela-krancowka": {
+  "lat": 51.739701,
+  "lon": 19.267822,
+  "name": "Bechcice Parcela-krańcówka",
+  "stop_ids": [
+   "LUT-51",
+   "LUT-52"
+  ]
+ },
+ "bechcice-parcela-wies": {
+  "lat": 51.749143,
+  "lon": 19.269722,
+  "name": "Bechcice Parcela – Wieś",
+  "stop_ids": [
+   "LUT-53",
+   "LUT-54"
+  ]
+ },
+ "bedkow": {
+  "lat": 51.587431,
+  "lon": 19.747274,
+  "name": "Będków",
+  "stop_ids": [
+   "BDK-001"
+  ]
+ },
+ "bedlno": {
+  "lat": 52.209147,
+  "lon": 19.579816,
+  "name": "Bedlno",
+  "stop_ids": [
+   "DW583-01",
+   "DW583-02"
+  ]
+ },
+ "bedon-przykoscielny-brzezinska-sienkiewicza": {
+  "lat": 51.733469,
+  "lon": 19.644765,
+  "name": "Bedoń Przykościelny, Brzezińska-Sienkiewicza",
+  "stop_ids": [
+   "3375",
+   "3376"
+  ]
+ },
+ "bedon-przykoscielny-koscielna-kosciol": {
+  "lat": 51.737169,
+  "lon": 19.634855,
+  "name": "Bedoń Przykościelny, Kościelna-kościół",
+  "stop_ids": [
+   "3381"
+  ]
+ },
+ "bedon-przykoscielny-ogrodowa-brzezinska": {
+  "lat": 51.736751,
+  "lon": 19.645582,
+  "name": "Bedoń Przykościelny, Ogrodowa-Brzezińska",
+  "stop_ids": [
+   "3377",
+   "3378"
+  ]
+ },
+ "bedon-przykoscielny-ogrodowa-magdalenki": {
+  "lat": 51.738025,
+  "lon": 19.638478,
+  "name": "Bedoń Przykościelny, Ogrodowa-Magdalenki",
+  "stop_ids": [
+   "3379",
+   "3380"
+  ]
+ },
+ "bedzyn": {
+  "lat": 51.160628,
+  "lon": 19.882987,
+  "name": "Będzyn",
+  "stop_ids": [
+   "RECN-05",
+   "RECN-06"
+  ]
+ },
+ "belchatow-1-maja-komenda-policji": {
+  "lat": 51.36454,
+  "lon": 19.373922,
+  "name": "Bełchatów, 1 Maja-Komenda Policji",
+  "stop_ids": [
+   "MB-046-01"
+  ]
+ },
+ "belchatow-1-maja-przychodnia": {
+  "lat": 51.364621,
+  "lon": 19.372724,
+  "name": "Bełchatów, 1 Maja-przychodnia",
+  "stop_ids": [
+   "MB-046-02"
+  ]
+ },
+ "belchatow-czapliniecka-lo": {
+  "lat": 51.370662,
+  "lon": 19.354044,
+  "name": "Bełchatów, Czapliniecka-LO",
+  "stop_ids": [
+   "MB-012-02"
+  ]
+ },
+ "belchatow-czapliniecka-mielczarskiego": {
+  "lat": 51.367021,
+  "lon": 19.358945,
+  "name": "Bełchatów, Czapliniecka-Mielczarskiego",
+  "stop_ids": [
+   "MB-020-02"
+  ]
+ },
+ "belchatow-czapliniecka-rondo": {
+  "lat": 51.364646,
+  "lon": 19.362064,
+  "name": "Bełchatów, Czapliniecka-rondo",
+  "stop_ids": [
+   "MB-019-01",
+   "MB-019-02"
+  ]
+ },
+ "belchatow-czapliniecka-wlokniarzy": {
+  "lat": 51.368193,
+  "lon": 19.35708,
+  "name": "Bełchatów, Czapliniecka-Włókniarzy",
+  "stop_ids": [
+   "MB-020-01"
+  ]
+ },
+ "belchatow-czapliniecka-zsp": {
+  "lat": 51.371944,
+  "lon": 19.351988,
+  "name": "Bełchatów, Czapliniecka-ZSP",
+  "stop_ids": [
+   "MB-012-01"
+  ]
+ },
+ "belchatow-kwiatowa": {
+  "lat": 51.365826,
+  "lon": 19.374531,
+  "name": "Bełchatów, Kwiatowa",
+  "stop_ids": [
+   "MB-029-01",
+   "MB-029-02"
+  ]
+ },
+ "belchatow-pabianicka-rondo": {
+  "lat": 51.372527,
+  "lon": 19.36825,
+  "name": "Bełchatów, Pabianicka-rondo",
+  "stop_ids": [
+   "MB-026-01",
+   "MB-026-02"
+  ]
+ },
+ "belchatow-pilsudskiego-nowa": {
+  "lat": 51.38316,
+  "lon": 19.384559,
+  "name": "Bełchatów, Piłsudskiego-Nowa",
+  "stop_ids": [
+   "MB-090-01",
+   "MB-090-02"
+  ]
+ },
+ "belchatow-pilsudskiego-urzad-skarbowy": {
+  "lat": 51.369634,
+  "lon": 19.376233,
+  "name": "Bełchatów, Piłsudskiego-Urząd Skarbowy",
+  "stop_ids": [
+   "MB-028-01",
+   "MB-028-02"
+  ]
+ },
+ "belchatow-plac-dolnoslaski": {
+  "lat": 51.351193,
+  "lon": 19.369853,
+  "name": "Bełchatów, Plac Dolnośląski",
+  "stop_ids": [
+   "MB-040-01"
+  ]
+ },
+ "belchatow-rotmistrza-witolda-pileckiego": {
+  "lat": 51.363517,
+  "lon": 19.368578,
+  "name": "Bełchatów, Rotmistrza Witolda Pileckiego",
+  "stop_ids": [
+   "MB-009-01",
+   "MB-009-02"
+  ]
+ },
+ "belchatow-sienkiewicza": {
+  "lat": 51.370575,
+  "lon": 19.373354,
+  "name": "Bełchatów, Sienkiewicza",
+  "stop_ids": [
+   "MB-027-01",
+   "MB-027-02"
+  ]
+ },
+ "belchatow-szpital-krancowka": {
+  "lat": 51.375676,
+  "lon": 19.348416,
+  "name": "Bełchatów, Szpital-krańcówka",
+  "stop_ids": [
+   "MB-010-01"
+  ]
+ },
+ "belchatow-wojska-polskiego-blok-201": {
+  "lat": 51.352558,
+  "lon": 19.370676,
+  "name": "Bełchatów, Wojska Polskiego-blok 201",
+  "stop_ids": [
+   "MB-006-02"
+  ]
+ },
+ "belchatow-wojska-polskiego-edwardow": {
+  "lat": 51.356677,
+  "lon": 19.369403,
+  "name": "Bełchatów, Wojska Polskiego-Edwardów",
+  "stop_ids": [
+   "MB-007-02"
+  ]
+ },
+ "belchatow-wojska-polskiego-kolejowa": {
+  "lat": 51.354063,
+  "lon": 19.370527,
+  "name": "Bełchatów, Wojska Polskiego-Kolejowa",
+  "stop_ids": [
+   "MB-006-01"
+  ]
+ },
+ "belchatow-wojska-polskiego-rondo": {
+  "lat": 51.360846,
+  "lon": 19.366622,
+  "name": "Bełchatów, Wojska Polskiego-rondo",
+  "stop_ids": [
+   "MB-008-02"
+  ]
+ },
+ "belchatow-wojska-polskiego-rynek": {
+  "lat": 51.357836,
+  "lon": 19.369336,
+  "name": "Bełchatów, Wojska Polskiego-rynek",
+  "stop_ids": [
+   "MB-007-01"
+  ]
+ },
+ "beldow-40-szkola": {
+  "lat": 51.826952,
+  "lon": 19.186716,
+  "name": "Bełdów, szkoła",
+  "stop_ids": [
+   "beldow-40-szkola01-6nrdm",
+   "beldow-40-szkola02-6oj5t"
+  ]
+ },
+ "beldow-40-szkola-02": {
+  "lat": 51.827347,
+  "lon": 19.187006,
+  "name": "Bełdów 40/szkoła 02",
+  "stop_ids": [
+   "beldow-40-szkola02-6oj5t"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "beldow-dz-nr-288": {
+  "lat": 51.819941,
+  "lon": 19.193409,
+  "name": "Bełdów 11C",
+  "stop_ids": [
+   "beldow-dz-nr-28801-6ww12",
+   "beldow-dz-nr-28802-6wmrt"
+  ]
+ },
+ "beldow-dz-nr-288-02": {
+  "lat": 51.820084,
+  "lon": 19.193302,
+  "name": "Bełdów, dz. Nr 288 02",
+  "stop_ids": [
+   "beldow-dz-nr-28802-6wmrt"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "beldow-kw-1a": {
+  "lat": 51.836444,
+  "lon": 19.191826,
+  "name": "Bełdów-Krzywa Wieś 1a",
+  "stop_ids": [
+   "beldow-kw-1a01-6uu30",
+   "beldow-kw-1a02-6upgd"
+  ]
+ },
+ "beldow-kw-1a-02": {
+  "lat": 51.836475,
+  "lon": 19.191786,
+  "name": "Bełdów KW 1a 02",
+  "stop_ids": [
+   "beldow-kw-1a02-6upgd"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "beldow-kw-kowalowka": {
+  "lat": 51.842835,
+  "lon": 19.19457,
+  "name": "Bełdów-Krzywa Wieś-Kowalówka",
+  "stop_ids": [
+   "beldow-kw-kowalowka01-6yfri",
+   "beldow-kw-kowalowka02-6y6i3"
+  ]
+ },
+ "beldow-kw-kowalowka-02": {
+  "lat": 51.84267,
+  "lon": 19.194483,
+  "name": "Bełdów KW/Kowalówka 02",
+  "stop_ids": [
+   "beldow-kw-kowalowka02-6y6i3"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "beldow-na-wysokosci-dz-nr-221-6": {
+  "lat": 51.829485,
+  "lon": 19.188767,
+  "name": "Bełdów 61/62",
+  "stop_ids": [
+   "beldow-na-wysokosci-dz-nr-221-601-6qpvq",
+   "beldow-na-wysokosci-dz-nr-42801-6qz54"
+  ]
+ },
+ "beldow-na-wysokosci-dz-nr-428": {
+  "lat": 51.829594,
+  "lon": 19.188864,
+  "name": "Bełdów na wysokości dz. nr 428 01",
+  "stop_ids": [
+   "beldow-na-wysokosci-dz-nr-42801-6qz54"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "besiekierz-nawojowy-11b": {
+  "lat": 51.966415,
+  "lon": 19.490416,
+  "name": "Besiekierz Nawojowy 11B",
+  "stop_ids": [
+   "ZGR-546",
+   "ZGR-547"
+  ]
+ },
+ "besiekierz-nawojowy-17": {
+  "lat": 51.96976,
+  "lon": 19.486246,
+  "name": "Besiekierz Nawojowy 17",
+  "stop_ids": [
+   "ZGR-548",
+   "ZGR-549"
+  ]
+ },
+ "besiekierz-nawojowy-8": {
+  "lat": 51.961201,
+  "lon": 19.488926,
+  "name": "Besiekierz Nawojowy 8",
+  "stop_ids": [
+   "ZGR-544",
+   "ZGR-545"
+  ]
+ },
+ "besiekierz-rudny": {
+  "lat": 51.953715,
+  "lon": 19.49019,
+  "name": "Besiekierz Rudny",
+  "stop_ids": [
+   "ZGR-542"
+  ]
+ },
+ "besiekierz-rudny-szkola": {
+  "lat": 51.953069,
+  "lon": 19.490467,
+  "name": "Besiekierz Rudny - szkoła",
+  "stop_ids": [
+   "ZGR-543"
+  ]
+ },
+ "biala-k-zgierza-n-z": {
+  "lat": 51.93768,
+  "lon": 19.448174,
+  "name": "Biała k/Zgierza",
+  "stop_ids": [
+   "DW702-11",
+   "DW702-12"
+  ]
+ },
+ "biala-k-zgierza-zgierska": {
+  "lat": 51.930649,
+  "lon": 19.44557,
+  "name": "Biała k/Zgierza, Zgierska",
+  "stop_ids": [
+   "DW702-09",
+   "DW702-10"
+  ]
+ },
+ "biala-las-skrzyzowanie": {
+  "lat": 51.297711,
+  "lon": 19.849235,
+  "name": "Biała las-skrzyżowanie",
+  "stop_ids": [
+   "DW742-10",
+   "DW742-11"
+  ]
+ },
+ "bialynin": {
+  "lat": 51.807222,
+  "lon": 20.013142,
+  "name": "Białynin",
+  "stop_ids": [
+   "DK72-017",
+   "DK72-018"
+  ]
+ },
+ "bialynin-podbor": {
+  "lat": 51.798223,
+  "lon": 20.026998,
+  "name": "Białynin, Podbór",
+  "stop_ids": [
+   "DK72-019",
+   "DK72-020"
+  ]
+ },
+ "bilska-wola-skrzyzowanie": {
+  "lat": 51.278086,
+  "lon": 19.858046,
+  "name": "Bilska Wola-skrzyżowanie",
+  "stop_ids": [
+   "DW742-14",
+   "DW742-15"
+  ]
+ },
+ "biskupia-wola-128": {
+  "lat": 51.559069,
+  "lon": 19.710768,
+  "name": "Biskupia Wola 128/128A",
+  "stop_ids": [
+   "CZRN-51-S",
+   "CZRN-52-N"
+  ]
+ },
+ "biskupia-wola-128-2": {
+  "lat": 51.55906,
+  "lon": 19.710698,
+  "name": "Biskupia Wola 128",
+  "stop_ids": [
+   "CZRN-52-N"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "biskupia-wola-128a": {
+  "lat": 51.559079,
+  "lon": 19.710837,
+  "name": "Biskupia Wola 128A",
+  "stop_ids": [
+   "CZRN-51-S"
+  ],
+  "zniknal": "2026-12-06"
+ },
+ "biskupia-wola-69a": {
+  "lat": 51.565914,
+  "lon": 19.686899,
+  "name": "Biskupia Wola 69A/70",
+  "stop_ids": [
+   "CZRN-54-S",
+   "CZRN-55-N"
+  ]
+ },
+ "biskupia-wola-70": {
+  "lat": 51.565944,
+  "lon": 19.686639,
+  "name": "Biskupia Wola 70",
+  "stop_ids": [
+   "CZRN-55-N"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "bogdanka": {
+  "lat": 51.76916,
+  "lon": 19.783024,
+  "name": "Bogdanka",
+  "stop_ids": [
+   "DW715-09",
+   "DW715-10"
+  ]
+ },
+ "borowa-dluga-316": {
+  "lat": 51.723321,
+  "lon": 19.74854,
+  "name": "Borowa, Długa 316",
+  "stop_ids": [
+   "2915E-31-E"
+  ]
+ },
+ "borowa-dluga-334": {
+  "lat": 51.725803,
+  "lon": 19.751117,
+  "name": "Borowa, Długa 334",
+  "stop_ids": [
+   "2915E-29-E"
+  ]
+ },
+ "borowa-dluga-337": {
+  "lat": 51.72314,
+  "lon": 19.748205,
+  "name": "Borowa, Długa 337",
+  "stop_ids": [
+   "2915E-30-W"
+  ]
+ },
+ "borowa-dluga-353": {
+  "lat": 51.725863,
+  "lon": 19.750995,
+  "name": "Borowa, Długa 353",
+  "stop_ids": [
+   "2915E-28-W"
+  ]
+ },
+ "borowa-dluga-362": {
+  "lat": 51.72955,
+  "lon": 19.754966,
+  "name": "Borowa, Długa 362",
+  "stop_ids": [
+   "2915E-33-E"
+  ]
+ },
+ "borowa-dluga-397": {
+  "lat": 51.73165,
+  "lon": 19.756969,
+  "name": "Borowa, Długa 397",
+  "stop_ids": [
+   "2915E-32-W"
+  ]
+ },
+ "borowa-dluga-borowiecka": {
+  "lat": 51.717259,
+  "lon": 19.742227,
+  "name": "Borowa, Długa-Borowiecka",
+  "stop_ids": [
+   "2915E-7-E",
+   "2915E-7-W"
+  ]
+ },
+ "borysew": {
+  "lat": 51.880898,
+  "lon": 18.935586,
+  "name": "Borysew",
+  "stop_ids": [
+   "PDD-105",
+   "PDD-106"
+  ]
+ },
+ "borysew-pkp-poddebice": {
+  "lat": 51.879751,
+  "lon": 18.931479,
+  "name": "Borysew (PKP Poddębice)",
+  "stop_ids": [
+   "PDD-PKP"
+  ]
+ },
+ "boryslaw": {
+  "lat": 51.846806,
+  "lon": 20.096035,
+  "name": "Borysław",
+  "stop_ids": [
+   "1303E_009",
+   "1303E_010"
+  ]
+ },
+ "brachowice-23": {
+  "lat": 51.992663,
+  "lon": 19.406249,
+  "name": "Brachowice 23",
+  "stop_ids": [
+   "ZGR-574",
+   "ZGR-575"
+  ]
+ },
+ "brachowice-30": {
+  "lat": 51.992716,
+  "lon": 19.39694,
+  "name": "Brachowice 30",
+  "stop_ids": [
+   "ZGR-576",
+   "ZGR-577"
+  ]
+ },
+ "brachowice-5": {
+  "lat": 51.993579,
+  "lon": 19.420684,
+  "name": "Brachowice 5",
+  "stop_ids": [
+   "ZGR-572",
+   "ZGR-573"
+  ]
+ },
+ "bratoszewice": {
+  "lat": 51.932074,
+  "lon": 19.651636,
+  "name": "Bratoszewice",
+  "stop_ids": [
+   "DK14-003-E",
+   "DK14-003-W"
+  ]
+ },
+ "brojce-42": {
+  "lat": 51.664532,
+  "lon": 19.648827,
+  "name": "Brójce 42",
+  "stop_ids": [
+   "2923E-19-E"
+  ]
+ },
+ "brojce-61": {
+  "lat": 51.675349,
+  "lon": 19.653397,
+  "name": "Brójce 61",
+  "stop_ids": [
+   "2923E-17-W",
+   "2923E-18-E"
+  ]
+ },
+ "brojce-granex": {
+  "lat": 51.663223,
+  "lon": 19.649117,
+  "name": "Brójce, Granex",
+  "stop_ids": [
+   "2923E-01-E",
+   "2923E-01-W"
+  ]
+ },
+ "brojce-granica-m-wola-rakowa": {
+  "lat": 51.669289,
+  "lon": 19.625619,
+  "name": "Brójce, granica m. Wola Rakowa",
+  "stop_ids": [
+   "DW714-11"
+  ]
+ },
+ "brojce-pos-nr-23a": {
+  "lat": 51.666789,
+  "lon": 19.638102,
+  "name": "Brójce, pos. nr 23a",
+  "stop_ids": [
+   "DW714-14"
+  ]
+ },
+ "brojce-pos-nr-40": {
+  "lat": 51.66425,
+  "lon": 19.647846,
+  "name": "Brójce, pos. nr 40",
+  "stop_ids": [
+   "DW714-15"
+  ]
+ },
+ "brojce-skrzyzowanie-na-czarnocin": {
+  "lat": 51.663831,
+  "lon": 19.648637,
+  "name": "Brójce, skrzyżowanie na Czarnocin",
+  "stop_ids": [
+   "DW714-16"
+  ]
+ },
+ "bronislawow": {
+  "lat": 51.609605,
+  "lon": 19.880772,
+  "name": "Bronisławów",
+  "stop_ids": [
+   "DW713-29",
+   "DW713-30"
+  ]
+ },
+ "bronowice": {
+  "lat": 51.803789,
+  "lon": 19.814599,
+  "name": "Bronowice",
+  "stop_ids": [
+   "DK72-005",
+   "DK72-006"
+  ]
+ },
+ "bruzyczka-mala-skrzyzowanie": {
+  "lat": 51.844766,
+  "lon": 19.323696,
+  "name": "Brużyczka Mała-skrzyżowanie",
+  "stop_ids": [
+   "bruzyczka-mala-skrzyzowanie01-bkc02",
+   "bruzyczka-mala-skrzyzowanie02-bkbzx"
+  ]
+ },
+ "bruzyczka-mala-skrzyzowanie-02": {
+  "lat": 51.844536,
+  "lon": 19.323694,
+  "name": "Brużyczka Mała (Skrzyżowanie) 02",
+  "stop_ids": [
+   "bruzyczka-mala-skrzyzowanie02-bkbzx"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "brzedza": {
+  "lat": 51.919079,
+  "lon": 19.633795,
+  "name": "Brzedza",
+  "stop_ids": [
+   "DK14-002-E",
+   "DK14-002-W"
+  ]
+ },
+ "brzeziny-bohaterow-warszawy": {
+  "lat": 51.801217,
+  "lon": 19.759038,
+  "name": "Brzeziny, Bohaterów Warszawy",
+  "stop_ids": [
+   "3242"
+  ]
+ },
+ "brzeziny-glowackiego": {
+  "lat": 51.803876,
+  "lon": 19.762265,
+  "name": "Brzeziny, Głowackiego",
+  "stop_ids": [
+   "3243",
+   "3404"
+  ]
+ },
+ "brzeziny-kosciuszki": {
+  "lat": 51.80109,
+  "lon": 19.743115,
+  "name": "Brzeziny, Kościuszki",
+  "stop_ids": [
+   "3401",
+   "3402"
+  ]
+ },
+ "brzeziny-lasockich-2-10": {
+  "lat": 51.801433,
+  "lon": 19.753694,
+  "name": "Brzeziny, Lasockich 2/10",
+  "stop_ids": [
+   "BRZ-002"
+  ]
+ },
+ "brzeziny-lodzka": {
+  "lat": 51.802705,
+  "lon": 19.719865,
+  "name": "Brzeziny, Łódzka",
+  "stop_ids": [
+   "3409",
+   "3410"
+  ]
+ },
+ "brzeziny-modrzewskiego-biedronka": {
+  "lat": 51.802416,
+  "lon": 19.756084,
+  "name": "Brzeziny, Modrzewskiego-Biedronka",
+  "stop_ids": [
+   "3245"
+  ]
+ },
+ "brzeziny-okrzei": {
+  "lat": 51.798382,
+  "lon": 19.756233,
+  "name": "Brzeziny, Okrzei",
+  "stop_ids": [
+   "DW715-01",
+   "DW715-02"
+  ]
+ },
+ "brzeziny-przedwiosnie": {
+  "lat": 51.800936,
+  "lon": 19.762849,
+  "name": "Brzeziny, Przedwiośnie",
+  "stop_ids": [
+   "3197"
+  ]
+ },
+ "brzeziny-sienkiewicza-dabrowskiego": {
+  "lat": 51.800074,
+  "lon": 19.763035,
+  "name": "Brzeziny, Sienkiewicza-Dąbrowskiego",
+  "stop_ids": [
+   "DK72-001",
+   "DK72-002"
+  ]
+ },
+ "brzeziny-strykowska-14": {
+  "lat": 51.80384,
+  "lon": 19.734775,
+  "name": "Brzeziny, Strykowska 14",
+  "stop_ids": [
+   "BRZ-004",
+   "BRZ-005"
+  ]
+ },
+ "brzeziny-strykowska-46": {
+  "lat": 51.80993,
+  "lon": 19.726254,
+  "name": "Brzeziny, Strykowska 46",
+  "stop_ids": [
+   "BRZ-006",
+   "BRZ-007"
+  ]
+ },
+ "brzeziny-sw-anny": {
+  "lat": 51.796703,
+  "lon": 19.753086,
+  "name": "Brzeziny, Św. Anny",
+  "stop_ids": [
+   "BRZ-001"
+  ]
+ },
+ "brzeziny-sw-anny-2-6": {
+  "lat": 51.79967,
+  "lon": 19.75145,
+  "name": "Brzeziny, Św. Anny 2/6",
+  "stop_ids": [
+   "3403"
+  ]
+ },
+ "brzeziny-traugutta": {
+  "lat": 51.800977,
+  "lon": 19.752673,
+  "name": "Brzeziny, Traugutta",
+  "stop_ids": [
+   "3406"
+  ]
+ },
+ "brzeziny-wojska-polskiego-modrzewskiego": {
+  "lat": 51.805425,
+  "lon": 19.75543,
+  "name": "Brzeziny, Wojska Polskiego-Modrzewskiego",
+  "stop_ids": [
+   "3405",
+   "BRZ-003"
+  ]
+ },
+ "budkow-pos-nr-14": {
+  "lat": 51.271979,
+  "lon": 20.156295,
+  "name": "Budków, pos.nr 14",
+  "stop_ids": [
+   "DK74-041",
+   "DK74-042"
+  ]
+ },
+ "budy-dlutowskie": {
+  "lat": 51.571929,
+  "lon": 19.38906,
+  "name": "Budy Dłutowskie",
+  "stop_ids": [
+   "DW485-14",
+   "DW485-15"
+  ]
+ },
+ "budy-wolskie-12": {
+  "lat": 51.801758,
+  "lon": 19.251044,
+  "name": "Budy Wolskie 12",
+  "stop_ids": [
+   "budy-wolskie-1201-8wdyw",
+   "budy-wolskie-1202-919vv"
+  ]
+ },
+ "budy-wolskie-12-02": {
+  "lat": 51.801086,
+  "lon": 19.252949,
+  "name": "Budy Wolskie 12 02",
+  "stop_ids": [
+   "budy-wolskie-1202-919vv"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "bukow": {
+  "lat": 51.614056,
+  "lon": 19.86087,
+  "name": "Buków",
+  "stop_ids": [
+   "DW713-27",
+   "DW713-28"
+  ]
+ },
+ "bukowiec-gorna-rokicinska": {
+  "lat": 51.691459,
+  "lon": 19.666515,
+  "name": "Bukowiec, Górna-Rokicińska",
+  "stop_ids": [
+   "2923E-09-N"
+  ]
+ },
+ "bukowiec-mala": {
+  "lat": 51.680008,
+  "lon": 19.655127,
+  "name": "Bukowiec, Mała",
+  "stop_ids": [
+   "2923E-15-W",
+   "2923E-16-E"
+  ]
+ },
+ "bukowiec-rokicinska-gorna": {
+  "lat": 51.691105,
+  "lon": 19.667325,
+  "name": "Bukowiec, Rokicińska-Górna",
+  "stop_ids": [
+   "DW713-08"
+  ]
+ },
+ "bukowiec-rokicinska-zielonogorska": {
+  "lat": 51.682032,
+  "lon": 19.674028,
+  "name": "Bukowiec, Rokicińska-Zielonogórska",
+  "stop_ids": [
+   "DW713-09",
+   "DW713-10"
+  ]
+ },
+ "bukowiec-wygoda": {
+  "lat": 51.688467,
+  "lon": 19.65372,
+  "name": "Bukowiec, Wygoda",
+  "stop_ids": [
+   "2923E-13-N",
+   "2923E-14-S"
+  ]
+ },
+ "bychlew-16": {
+  "lat": 51.640377,
+  "lon": 19.360473,
+  "name": "Bychlew 16",
+  "stop_ids": [
+   "PAB-274"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "bychlew-sklep": {
+  "lat": 51.634039,
+  "lon": 19.360916,
+  "name": "Bychlew, sklep",
+  "stop_ids": [
+   "DW485-03",
+   "DW485-04"
+  ]
+ },
+ "bychlew-szkola": {
+  "lat": 51.640044,
+  "lon": 19.360336,
+  "name": "Bychlew, szkoła",
+  "stop_ids": [
+   "DW485-01",
+   "DW485-02",
+   "PAB-265",
+   "PAB-274"
+  ]
+ },
+ "bychlew-szkola-2": {
+  "lat": 51.63971,
+  "lon": 19.3602,
+  "name": "Bychlew-Szkoła",
+  "stop_ids": [
+   "PAB-265"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "byczki-osp": {
+  "lat": 51.87459,
+  "lon": 20.048245,
+  "name": "Byczki OSP",
+  "stop_ids": [
+   "GDZ-003",
+   "GDZ-004"
+  ]
+ },
+ "cedrowice-wroblew": {
+  "lat": 51.984696,
+  "lon": 19.262112,
+  "name": "Cedrowice-Wróblew",
+  "stop_ids": [
+   "DK91-201",
+   "DK91-202"
+  ]
+ },
+ "celigow": {
+  "lat": 51.81349,
+  "lon": 20.091409,
+  "name": "Celigów",
+  "stop_ids": [
+   "1303E_005",
+   "1303E_006"
+  ]
+ },
+ "charbice": {
+  "lat": 51.789294,
+  "lon": 19.149263,
+  "name": "Charbice",
+  "stop_ids": [
+   "LUT-01",
+   "LUT-02"
+  ]
+ },
+ "cieladz-most": {
+  "lat": 51.726095,
+  "lon": 20.332741,
+  "name": "Cielądz, Most",
+  "stop_ids": [
+   "DW707-19",
+   "DW707-20"
+  ]
+ },
+ "cieladz-straz-pozarna": {
+  "lat": 51.71416,
+  "lon": 20.345056,
+  "name": "Cielądz, Straż Pożarna",
+  "stop_ids": [
+   "DW707-17"
+  ]
+ },
+ "cieladz-urzad-gminy": {
+  "lat": 51.714418,
+  "lon": 20.345185,
+  "name": "Cielądz, Urząd Gminy",
+  "stop_ids": [
+   "DW707-18"
+  ]
+ },
+ "czarnocin-glowna-134": {
+  "lat": 51.590412,
+  "lon": 19.68181,
+  "name": "Czarnocin, Główna 134",
+  "stop_ids": [
+   "CZRN-03-E"
+  ]
+ },
+ "czarnocin-glowna-135a": {
+  "lat": 51.590572,
+  "lon": 19.68158,
+  "name": "Czarnocin, Główna 135A",
+  "stop_ids": [
+   "CZRN-04-W"
+  ]
+ },
+ "czarnocin-glowna-158": {
+  "lat": 51.600939,
+  "lon": 19.683554,
+  "name": "Czarnocin, Główna 158",
+  "stop_ids": [
+   "CZRN-01-E"
+  ]
+ },
+ "czarnocin-glowna-215": {
+  "lat": 51.601087,
+  "lon": 19.683386,
+  "name": "Czarnocin, Główna 215",
+  "stop_ids": [
+   "CZRN-02-W"
+  ]
+ },
+ "czarnocin-glowna-35": {
+  "lat": 51.578161,
+  "lon": 19.682741,
+  "name": "Czarnocin, Główna 35",
+  "stop_ids": [
+   "CZRN-06-W"
+  ]
+ },
+ "czarnocin-glowna-42": {
+  "lat": 51.577857,
+  "lon": 19.68289,
+  "name": "Czarnocin, Główna 42",
+  "stop_ids": [
+   "CZRN-05-E"
+  ]
+ },
+ "czarny-las": {
+  "lat": 51.492176,
+  "lon": 19.403546,
+  "name": "Czarny Las",
+  "stop_ids": [
+   "DW485-24",
+   "DW485-25"
+  ]
+ },
+ "czolczyn-i": {
+  "lat": 51.772171,
+  "lon": 19.159124,
+  "name": "Czołczyn I",
+  "stop_ids": [
+   "LUT-19",
+   "LUT-20"
+  ]
+ },
+ "czolczyn-szkola": {
+  "lat": 51.768034,
+  "lon": 19.174503,
+  "name": "Czołczyn, szkoła",
+  "stop_ids": [
+   "LUT-17",
+   "LUT-18"
+  ]
+ },
+ "czyzeminek-drugi": {
+  "lat": 51.644631,
+  "lon": 19.441835,
+  "name": "Czyżeminek Drugi",
+  "stop_ids": [
+   "106409E-07"
+  ]
+ },
+ "dabrowa-las": {
+  "lat": 51.150918,
+  "lon": 19.866925,
+  "name": "Dąbrowa-las",
+  "stop_ids": [
+   "DW742-36",
+   "DW742-37"
+  ]
+ },
+ "dabrowice-instytut-sadownictwa-i-kwiaciarstwa": {
+  "lat": 51.919925,
+  "lon": 20.105051,
+  "name": "Dąbrowice, Instytut Sadownictwa i Kwiaciarstwa",
+  "stop_ids": [
+   "DW705-11",
+   "DW705-12"
+  ]
+ },
+ "dabrowka": {
+  "lat": 51.414694,
+  "lon": 19.583668,
+  "name": "Dąbrówka",
+  "stop_ids": [
+   "DK74-203",
+   "DK74-204"
+  ]
+ },
+ "dabrowka-duza-osp": {
+  "lat": 51.851798,
+  "lon": 19.727732,
+  "name": "Dąbrówka Duża, OSP",
+  "stop_ids": [
+   "DW708-10"
+  ]
+ },
+ "dabrowka-duza-pos-nr-102": {
+  "lat": 51.858539,
+  "lon": 19.719579,
+  "name": "Dąbrówka Duża, pos. nr 90/102",
+  "stop_ids": [
+   "DW708-12",
+   "DW708-13"
+  ]
+ },
+ "dabrowka-duza-pos-nr-102-2": {
+  "lat": 51.857763,
+  "lon": 19.720354,
+  "name": "Dąbrówka Duża, pos. nr 102",
+  "stop_ids": [
+   "DW708-13"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "dabrowka-duza-pos-nr-90": {
+  "lat": 51.859316,
+  "lon": 19.718803,
+  "name": "Dąbrówka Duża, pos. nr 90",
+  "stop_ids": [
+   "DW708-12"
+  ],
+  "zniknal": "2026-12-06"
+ },
+ "dabrowka-duza-szkola": {
+  "lat": 51.850928,
+  "lon": 19.728487,
+  "name": "Dąbrówka Duża, szkoła",
+  "stop_ids": [
+   "DW708-11"
+  ]
+ },
+ "dabrowka-gorka": {
+  "lat": 51.89435,
+  "lon": 19.421682,
+  "name": "Dąbrówka/Górka",
+  "stop_ids": [
+   "DW702-04"
+  ]
+ },
+ "dabrowka-rosanow": {
+  "lat": 51.895327,
+  "lon": 19.422595,
+  "name": "Dąbrówka/Rosanów",
+  "stop_ids": [
+   "DW702-03"
+  ]
+ },
+ "dabrowka-spoldzielcza-wymokle": {
+  "lat": 51.900419,
+  "lon": 19.407567,
+  "name": "Dąbrówka, Spółdzielcza-Wymokłe",
+  "stop_ids": [
+   "ZGR-511",
+   "ZGR-512"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "dabrowka-strumiany-petla": {
+  "lat": 51.900108,
+  "lon": 19.439912,
+  "name": "Dąbrówka Strumiany (pętla)",
+  "stop_ids": [
+   "ZGR-500"
+  ]
+ },
+ "dabrowka-wielka-glowna-115": {
+  "lat": 51.897375,
+  "lon": 19.430303,
+  "name": "Dąbrówka Wielka, Główna 115",
+  "stop_ids": [
+   "ZGR-504"
+  ]
+ },
+ "dabrowka-wielka-glowna-116": {
+  "lat": 51.896938,
+  "lon": 19.430312,
+  "name": "Dąbrówka Wielka, Główna 116",
+  "stop_ids": [
+   "ZGR-503"
+  ]
+ },
+ "dabrowka-wielka-glowna-154": {
+  "lat": 51.900878,
+  "lon": 19.431604,
+  "name": "Dąbrówka Wielka, Główna 154",
+  "stop_ids": [
+   "ZGR-501",
+   "ZGR-502"
+  ]
+ },
+ "dabrowka-wielka-glowna-17": {
+  "lat": 51.887868,
+  "lon": 19.424954,
+  "name": "Dąbrówka Wielka, Główna 17",
+  "stop_ids": [
+   "ZGR-509",
+   "ZGR-510"
+  ]
+ },
+ "dabrowka-wielka-glowna-49": {
+  "lat": 51.890713,
+  "lon": 19.426269,
+  "name": "Dąbrówka Wielka, Główna 49",
+  "stop_ids": [
+   "ZGR-507",
+   "ZGR-508"
+  ]
+ },
+ "dabrowka-wielka-glowna-71": {
+  "lat": 51.893222,
+  "lon": 19.428642,
+  "name": "Dąbrówka Wielka, Główna 71",
+  "stop_ids": [
+   "ZGR-506"
+  ]
+ },
+ "dabrowka-wielka-glowna-74": {
+  "lat": 51.89293,
+  "lon": 19.42854,
+  "name": "Dąbrówka Wielka, Główna 74",
+  "stop_ids": [
+   "ZGR-505"
+  ]
+ },
+ "dabrowka-wielka-lipowa": {
+  "lat": 51.884849,
+  "lon": 19.41554,
+  "name": "Dąbrówka Wielka, Lipowa",
+  "stop_ids": [
+   "DW702-02"
+  ]
+ },
+ "dabrowka-wielka-wycieczkowa": {
+  "lat": 51.887016,
+  "lon": 19.417133,
+  "name": "Dąbrówka Wielka, Wycieczkowa",
+  "stop_ids": [
+   "DW702-01"
+  ]
+ },
+ "dalikow": {
+  "lat": 51.882427,
+  "lon": 19.101903,
+  "name": "Dalików",
+  "stop_ids": [
+   "DLK-001"
+  ]
+ },
+ "dalkow-142": {
+  "lat": 51.634628,
+  "lon": 19.666748,
+  "name": "Dalków 142/146",
+  "stop_ids": [
+   "CZRN-14-E",
+   "CZRN-15-W"
+  ]
+ },
+ "dalkow-146": {
+  "lat": 51.634637,
+  "lon": 19.666641,
+  "name": "Dalków 146",
+  "stop_ids": [
+   "CZRN-15-W"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "deba-pos-nr-14": {
+  "lat": 51.120175,
+  "lon": 19.874718,
+  "name": "Dęba, pos. nr 14",
+  "stop_ids": [
+   "DW742-40"
+  ]
+ },
+ "deba-pos-nr-9a": {
+  "lat": 51.119564,
+  "lon": 19.87446,
+  "name": "Dęba, pos. nr 9a",
+  "stop_ids": [
+   "DW742-41"
+  ]
+ },
+ "debowa-gora": {
+  "lat": 51.917624,
+  "lon": 20.132832,
+  "name": "Dębowa Góra",
+  "stop_ids": [
+   "1303E_019",
+   "1303E_020"
+  ]
+ },
+ "dlutow": {
+  "lat": 51.558216,
+  "lon": 19.392309,
+  "name": "Dłutów",
+  "stop_ids": [
+   "DW485-16",
+   "DW485-17"
+  ]
+ },
+ "dmosin": {
+  "lat": 51.927191,
+  "lon": 19.75433,
+  "name": "Dmosin",
+  "stop_ids": [
+   "BRZ-031",
+   "BRZ-032"
+  ]
+ },
+ "dmosin-127a-wiadukt": {
+  "lat": 51.920293,
+  "lon": 19.763061,
+  "name": "Dmosin 127a (wiadukt)",
+  "stop_ids": [
+   "BRZ-029",
+   "BRZ-030"
+  ]
+ },
+ "dobra": {
+  "lat": 51.867059,
+  "lon": 19.569787,
+  "name": "Dobra",
+  "stop_ids": [
+   "3072",
+   "3073"
+  ]
+ },
+ "dobra-nowiny": {
+  "lat": 51.856341,
+  "lon": 19.56438,
+  "name": "Dobra Nowiny",
+  "stop_ids": [
+   "3255",
+   "3256"
+  ]
+ },
+ "dobra-nowiny-2": {
+  "name": "Dobra Nowiny",
+  "stop_ids": [
+   "3256"
+  ],
+  "zniknal": "2026-12-04"
+ },
+ "dobrenice-nr-14": {
+  "lat": 51.153627,
+  "lon": 19.814049,
+  "name": "Dobrenice nr 14",
+  "stop_ids": [
+   "LKSZ-10"
+  ]
+ },
+ "dobreniczki-skrzyzowanie": {
+  "lat": 51.165916,
+  "lon": 19.824667,
+  "name": "Dobreniczki - skrzyżowanie",
+  "stop_ids": [
+   "LKSZ-06"
+  ]
+ },
+ "dobrzelin-cukrownia": {
+  "lat": 52.227021,
+  "lon": 19.60114,
+  "name": "Dobrzelin, Cukrownia",
+  "stop_ids": [
+   "DW583-05",
+   "DW583-06"
+  ]
+ },
+ "dobrzelin-jagielly": {
+  "lat": 52.23015,
+  "lon": 19.610182,
+  "name": "Dobrzelin, Jagiełły",
+  "stop_ids": [
+   "DW583-07",
+   "DW583-08"
+  ]
+ },
+ "dobrzelow-pos-nr-58": {
+  "lat": 51.388289,
+  "lon": 19.390845,
+  "name": "Dobrzelów, pos. nr 58",
+  "stop_ids": [
+   "DW476-01",
+   "DW476-02"
+  ]
+ },
+ "domaniewice": {
+  "lat": 51.61979,
+  "lon": 20.453729,
+  "name": "Domaniewice",
+  "stop_ids": [
+   "NMP-105"
+  ]
+ },
+ "dorotow-skrzyzowanie": {
+  "lat": 51.28738,
+  "lon": 19.853912,
+  "name": "Dorotów-skrzyżowanie",
+  "stop_ids": [
+   "DW742-12",
+   "DW742-13"
+  ]
+ },
+ "dr-krajowa-nr-72-adamow-stary": {
+  "lat": 51.83907,
+  "lon": 19.2252,
+  "name": "Dr. Krajowa Nr 72/Adamów Stary 01",
+  "stop_ids": [
+   "dr-krajowa-nr-72-adamow-stary01-81nrr"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "dr-krajowa-nr-72-adamow-stary-02": {
+  "lat": 51.83954,
+  "lon": 19.22389,
+  "name": "Dr. Krajowa Nr 72/Adamów Stary 02",
+  "stop_ids": [
+   "dr-krajowa-nr-72-adamow-stary02-7zzl7"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "dr-krajowa-nr-72-dzialkowa": {
+  "lat": 51.83714,
+  "lon": 19.231808,
+  "name": "Dr. Krajowa Nr 72/Działkowa 01",
+  "stop_ids": [
+   "dr-krajowa-nr-72-dzialkowa01-8a5b7"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "dr-krajowa-nr-72-dzialkowa-02": {
+  "lat": 51.837444,
+  "lon": 19.23094,
+  "name": "Dr. Krajowa Nr 72/Działkowa 02",
+  "stop_ids": [
+   "dr-krajowa-nr-72-dzialkowa02-88zna"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "dr-krajowa-nr-72-promyka": {
+  "lat": 51.84285,
+  "lon": 19.21341,
+  "name": "Dr. Krajowa Nr 72/Promyka 01",
+  "stop_ids": [
+   "dr-krajowa-nr-72-promyka01-7mhi5"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "dr-krajowa-nr-72-promyka-02": {
+  "lat": 51.84331,
+  "lon": 19.212183,
+  "name": "Dr. Krajowa Nr 72/Promyka 02",
+  "stop_ids": [
+   "dr-krajowa-nr-72-promyka02-7kxy9"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "druzbice": {
+  "lat": 51.463651,
+  "lon": 19.39434,
+  "name": "Drużbice",
+  "stop_ids": [
+   "DW485-30",
+   "DW485-31"
+  ]
+ },
+ "emilia-kania-gora": {
+  "lat": 51.92287,
+  "lon": 19.360723,
+  "name": "Emilia (Kania Góra)",
+  "stop_ids": [
+   "3126",
+   "3127"
+  ]
+ },
+ "emilia-rosanow": {
+  "lat": 51.915286,
+  "lon": 19.364725,
+  "name": "Emilia (Rosanów)",
+  "stop_ids": [
+   "3124",
+   "3125"
+  ]
+ },
+ "feliksow": {
+  "lat": 51.311987,
+  "lon": 20.083008,
+  "name": "Feliksów",
+  "stop_ids": [
+   "DK74-033",
+   "DK74-034"
+  ]
+ },
+ "florentynow": {
+  "lat": 51.731228,
+  "lon": 19.279472,
+  "name": "Florentynów",
+  "stop_ids": [
+   "LUT-29",
+   "LUT-30"
+  ]
+ },
+ "florentynow-krancowka": {
+  "lat": 51.728641,
+  "lon": 19.30154,
+  "name": "Florentynów-krańcówka",
+  "stop_ids": [
+   "LUT-31",
+   "LUT-32"
+  ]
+ },
+ "gabin-topolowa": {
+  "lat": 52.400211,
+  "lon": 19.728046,
+  "name": "Gąbin, Topolowa",
+  "stop_ids": [
+   "GBN-001"
+  ]
+ },
+ "galkow-duzy-dzieci-polskich-glowna": {
+  "lat": 51.735129,
+  "lon": 19.72477,
+  "name": "Gałków Duży, Dzieci Polskich-Główna",
+  "stop_ids": [
+   "2911E-8-E",
+   "2911E-9-W"
+  ]
+ },
+ "galkow-duzy-dzieci-polskich-glowna-przedszkole": {
+  "lat": 51.734966,
+  "lon": 19.724652,
+  "name": "Gałków Duży, Dzieci Polskich-Główna (przedszkole)",
+  "stop_ids": [
+   "2911E-9-W"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "galkow-duzy-glowna-24": {
+  "lat": 51.734972,
+  "lon": 19.740683,
+  "name": "Gałków Duży, Główna 24",
+  "stop_ids": [
+   "2914E-10-N",
+   "2914E-10-S"
+  ]
+ },
+ "galkow-duzy-glowna-ludowa": {
+  "lat": 51.73527,
+  "lon": 19.733041,
+  "name": "Gałków Duży, Główna-Ludowa",
+  "stop_ids": [
+   "2914E-11-N",
+   "2914E-11-S"
+  ]
+ },
+ "galkow-duzy-glowna-przestrzenna": {
+  "lat": 51.732479,
+  "lon": 19.757126,
+  "name": "Gałków Duży, Główna-Przestrzenna",
+  "stop_ids": [
+   "2914E-12-N"
+  ]
+ },
+ "galkow-maly-borowiecka-sporna": {
+  "lat": 51.722861,
+  "lon": 19.730806,
+  "name": "Gałków Mały, Borowiecka-Sporna",
+  "stop_ids": [
+   "106269E-02-W"
+  ]
+ },
+ "galkow-maly-brzezinska-lodzka": {
+  "lat": 51.724947,
+  "lon": 19.721948,
+  "name": "Gałków Mały, Brzezińska-Łódzka",
+  "stop_ids": [
+   "2911E-17-E",
+   "2911E-17-W"
+  ]
+ },
+ "galkow-maly-lodzka-32": {
+  "lat": 51.723671,
+  "lon": 19.730103,
+  "name": "Gałków Mały, Łódzka 32",
+  "stop_ids": [
+   "106269E-26-N"
+  ]
+ },
+ "galkow-maly-lodzka-brzezinska": {
+  "lat": 51.724408,
+  "lon": 19.722809,
+  "name": "Gałków Mały, Łódzka-Brzezińska",
+  "stop_ids": [
+   "106269E-03-N",
+   "106269E-03-S"
+  ]
+ },
+ "galkow-maly-lodzka-przy-jednostce-wojskowej": {
+  "lat": 51.725245,
+  "lon": 19.704235,
+  "name": "Gałków Mały, Łódzka - przy jednostce wojskowej",
+  "stop_ids": [
+   "2911E-26-NS"
+  ]
+ },
+ "galkow-maly-lodzka-wojska-polskiego": {
+  "lat": 51.725292,
+  "lon": 19.714347,
+  "name": "Gałków Mały, Łódzka-Wojska Polskiego",
+  "stop_ids": [
+   "2911E-16-N",
+   "2911E-16-S"
+  ]
+ },
+ "gieczno": {
+  "lat": 51.99416,
+  "lon": 19.450893,
+  "name": "Gieczno",
+  "stop_ids": [
+   "ZGR-568",
+   "ZGR-569"
+  ]
+ },
+ "gieczno-cmentarz": {
+  "lat": 51.996802,
+  "lon": 19.450582,
+  "name": "Gieczno, cmentarz",
+  "stop_ids": [
+   "DW702-19",
+   "DW702-20"
+  ]
+ },
+ "gieczno-las-sypin": {
+  "lat": 52.015847,
+  "lon": 19.457849,
+  "name": "Gieczno, las/Sypin",
+  "stop_ids": [
+   "DW702-21",
+   "DW702-22"
+  ]
+ },
+ "giemzow-dwor-giemzow": {
+  "lat": 51.686417,
+  "lon": 19.583239,
+  "name": "Giemzów, Dwór Giemzów",
+  "stop_ids": [
+   "DW714-05",
+   "DW714-06"
+  ]
+ },
+ "glinnik": {
+  "lat": 51.883225,
+  "lon": 19.48249,
+  "name": "Glinnik",
+  "stop_ids": [
+   "ZGR-526",
+   "ZGR-527"
+  ]
+ },
+ "glowno-lodzka-solan": {
+  "lat": 51.958194,
+  "lon": 19.703397,
+  "name": "Głowno, Łódzka-Solan",
+  "stop_ids": [
+   "DK14-005-E",
+   "DK14-005-W"
+  ]
+ },
+ "glowno-plac-wolnosci-rynek": {
+  "name": "Głowno, Plac Wolności-Rynek",
+  "stop_ids": [
+   "G-2"
+  ],
+  "zniknal": "2026-12-05"
+ },
+ "glowno-plac-wolnosci-rynek-2": {
+  "lat": 51.965,
+  "lon": 19.720664,
+  "name": "Głowno, Plac Wolności-Rynek",
+  "stop_ids": [
+   "GLW-01"
+  ]
+ },
+ "glowno-rynkowskiego-sosnowa-cmentarz": {
+  "lat": 51.961426,
+  "lon": 19.727586,
+  "name": "Głowno, Rynkowskiego (cmentarz)",
+  "stop_ids": [
+   "DK14-007-N",
+   "GLW-02"
+  ]
+ },
+ "glowno-sosnowa": {
+  "lat": 51.959977,
+  "lon": 19.714115,
+  "name": "Głowno, Sosnowa",
+  "stop_ids": [
+   "DK14-006-N",
+   "DK14-006-S"
+  ]
+ },
+ "glowno-sosnowa-rynkowskiego-cmentarz": {
+  "lat": 51.961211,
+  "lon": 19.727142,
+  "name": "Głowno, Sosnowa-Rynkowskiego (cmentarz)",
+  "stop_ids": [
+   "DK14-007-N"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "gluchow": {
+  "lat": 51.568277,
+  "lon": 19.582983,
+  "name": "Głuchów",
+  "stop_ids": [
+   "DK91-012",
+   "DK91-013"
+  ]
+ },
+ "gluchow-pl-kosciuszki": {
+  "lat": 51.779546,
+  "lon": 20.077313,
+  "name": "Głuchów, pl. Kościuszki",
+  "stop_ids": [
+   "GLCH-01"
+  ]
+ },
+ "gluchow-starowiejska": {
+  "lat": 51.781543,
+  "lon": 20.060929,
+  "name": "Głuchów, Starowiejska",
+  "stop_ids": [
+   "DK72-021",
+   "DK72-022"
+  ]
+ },
+ "gluchow-starowiejska-2": {
+  "name": "Głuchów, Starowiejska",
+  "stop_ids": [
+   "DK72-022"
+  ],
+  "zniknal": "2026-12-05"
+ },
+ "godzianow": {
+  "lat": 51.895969,
+  "lon": 20.040551,
+  "name": "Godzianów",
+  "stop_ids": [
+   "GDZ-001",
+   "GDZ-002"
+  ]
+ },
+ "golygow": {
+  "lat": 51.544493,
+  "lon": 19.611315,
+  "name": "Gołygów",
+  "stop_ids": [
+   "DK91-014",
+   "DK91-015"
+  ]
+ },
+ "gomulin": {
+  "lat": 51.415893,
+  "lon": 19.561843,
+  "name": "Gomulin",
+  "stop_ids": [
+   "DK74-205",
+   "DK74-206"
+  ]
+ },
+ "gorale": {
+  "lat": 51.158216,
+  "lon": 19.815871,
+  "name": "Górale",
+  "stop_ids": [
+   "LKSZ-08"
+  ]
+ },
+ "gorka-pabianicka-pos-nr-40": {
+  "lat": 51.692402,
+  "lon": 19.32582,
+  "name": "Górka Pabianicka, pos. nr 40/42",
+  "stop_ids": [
+   "DW475-11",
+   "DW475-12"
+  ]
+ },
+ "gorka-pabianicka-pos-nr-40-2": {
+  "lat": 51.692703,
+  "lon": 19.325669,
+  "name": "Górka Pabianicka, pos. nr 40",
+  "stop_ids": [
+   "DW475-12"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "gorka-pabianicka-pos-nr-42": {
+  "lat": 51.692101,
+  "lon": 19.325971,
+  "name": "Górka Pabianicka, pos. nr 42",
+  "stop_ids": [
+   "DW475-11"
+  ],
+  "zniknal": "2026-12-06"
+ },
+ "gorki-peclawskie": {
+  "lat": 52.113016,
+  "lon": 19.485019,
+  "name": "Górki Pęcławskie",
+  "stop_ids": [
+   "DW702-33",
+   "DW702-34"
+  ]
+ },
+ "gospodarz-3": {
+  "lat": 51.660975,
+  "lon": 19.461824,
+  "name": "Gospodarz 3",
+  "stop_ids": [
+   "2913E-27-W",
+   "DK71-G3-S"
+  ]
+ },
+ "greboszow": {
+  "lat": 51.474532,
+  "lon": 19.400605,
+  "name": "Gręboszów",
+  "stop_ids": [
+   "DW485-28",
+   "DW485-29"
+  ]
+ },
+ "grocholice": {
+  "lat": 51.931018,
+  "lon": 18.8324,
+  "name": "Grocholice",
+  "stop_ids": [
+   "DK72-249",
+   "DK72-250"
+  ]
+ },
+ "grodzisko-58": {
+  "lat": 51.679709,
+  "lon": 19.515884,
+  "name": "Grodzisko 58",
+  "stop_ids": [
+   "2941E-14-E",
+   "2941E-14-W"
+  ]
+ },
+ "grodzisko-76": {
+  "lat": 51.685086,
+  "lon": 19.51176,
+  "name": "Grodzisko 76",
+  "stop_ids": [
+   "2941E-13-E",
+   "2941E-13-W"
+  ]
+ },
+ "grodzisko-osp": {
+  "lat": 51.674343,
+  "lon": 19.519885,
+  "name": "Grodzisko OSP",
+  "stop_ids": [
+   "2941E-15-E",
+   "2941E-15-W"
+  ]
+ },
+ "grodzisko-skrzyzowanie": {
+  "lat": 51.674217,
+  "lon": 19.520969,
+  "name": "Grodzisko-skrzyżowanie",
+  "stop_ids": [
+   "2906E-07",
+   "2906E-08"
+  ]
+ },
+ "grotniki-krotka": {
+  "lat": 51.884392,
+  "lon": 19.314483,
+  "name": "Grotniki, Krótka",
+  "stop_ids": [
+   "ZGR-588",
+   "ZGR-589"
+  ]
+ },
+ "grotniki-marszalkowska-kolejowa": {
+  "lat": 51.888936,
+  "lon": 19.31272,
+  "name": "Grotniki, Marszałkowska-Kolejowa",
+  "stop_ids": [
+   "ZGR-590",
+   "ZGR-591"
+  ]
+ },
+ "grotniki-marszalkowska-szkola": {
+  "lat": 51.892786,
+  "lon": 19.31296,
+  "name": "Grotniki, Marszałkowska-szkoła",
+  "stop_ids": [
+   "ZGR-592",
+   "ZGR-593"
+  ]
+ },
+ "grotniki-ozorkowska-cmentarz": {
+  "lat": 51.9086,
+  "lon": 19.306978,
+  "name": "Grotniki, Ozorkowska-cmentarz",
+  "stop_ids": [
+   "ZGR-596",
+   "ZGR-597"
+  ]
+ },
+ "grotniki-ozorkowska-kosciol": {
+  "lat": 51.897467,
+  "lon": 19.306552,
+  "name": "Grotniki, Ozorkowska-kościół",
+  "stop_ids": [
+   "ZGR-594",
+   "ZGR-595"
+  ]
+ },
+ "grzmiaca-1": {
+  "lat": 51.828911,
+  "lon": 19.714625,
+  "name": "Grzmiąca 1",
+  "stop_ids": [
+   "BRZ-008",
+   "BRZ-009"
+  ]
+ },
+ "grzmiaca-2": {
+  "lat": 51.830612,
+  "lon": 19.725948,
+  "name": "Grzmiąca 2",
+  "stop_ids": [
+   "BRZ-010",
+   "BRZ-011"
+  ]
+ },
+ "guzew-prawda": {
+  "lat": 51.649104,
+  "lon": 19.461896,
+  "name": "Guzew Prawda",
+  "stop_ids": [
+   "2913E-28-E",
+   "2913E-28-W"
+  ]
+ },
+ "guzew-szkola": {
+  "lat": 51.641099,
+  "lon": 19.458035,
+  "name": "Guzew Szkoła",
+  "stop_ids": [
+   "2913E-29-E",
+   "2913E-29-W"
+  ]
+ },
+ "helenow": {
+  "lat": 51.394954,
+  "lon": 19.41571,
+  "name": "Helenów",
+  "stop_ids": [
+   "DK74-215",
+   "DK74-216"
+  ]
+ },
+ "honoratow": {
+  "lat": 51.334689,
+  "lon": 19.997056,
+  "name": "Honoratów",
+  "stop_ids": [
+   "DK74-023",
+   "DK74-024"
+  ]
+ },
+ "honoratow-ii": {
+  "lat": 51.334348,
+  "lon": 20.009518,
+  "name": "Honoratów II",
+  "stop_ids": [
+   "DK74-025",
+   "DK74-026"
+  ]
+ },
+ "huta": {
+  "lat": 51.414058,
+  "lon": 19.468615,
+  "name": "Huta",
+  "stop_ids": [
+   "DK74-211",
+   "DK74-212"
+  ]
+ },
+ "huta-dlutowska": {
+  "lat": 51.59401,
+  "lon": 19.383527,
+  "name": "Huta Dłutowska",
+  "stop_ids": [
+   "DW485-11"
+  ]
+ },
+ "huta-dlutowska-kolonia": {
+  "lat": 51.590126,
+  "lon": 19.384108,
+  "name": "Huta Dłutowska Kolonia",
+  "stop_ids": [
+   "DW485-12",
+   "DW485-13"
+  ]
+ },
+ "huta-wiskicka-skrzyzowanie": {
+  "lat": 51.675996,
+  "lon": 19.53108,
+  "name": "Huta Wiskicka-skrzyżowanie",
+  "stop_ids": [
+   "2906E-09",
+   "2906E-10"
+  ]
+ },
+ "jadwigow": {
+  "lat": 51.520846,
+  "lon": 19.920655,
+  "name": "Jadwigów",
+  "stop_ids": [
+   "S8-TP-07",
+   "S8-TP-08"
+  ]
+ },
+ "jadwinin": {
+  "lat": 51.62308,
+  "lon": 19.36094,
+  "name": "Jadwinin",
+  "stop_ids": [
+   "PAB-268"
+  ]
+ },
+ "jadwinin-skrzyzowanie": {
+  "lat": 51.62404,
+  "lon": 19.36118,
+  "name": "Jadwinin-Skrzyżowanie",
+  "stop_ids": [
+   "PAB-271"
+  ]
+ },
+ "jaksonek-49": {
+  "lat": 51.335571,
+  "lon": 19.97258,
+  "name": "Jaksonek 49",
+  "stop_ids": [
+   "DK74-021",
+   "DK74-022"
+  ]
+ },
+ "jankow": {
+  "lat": 51.640304,
+  "lon": 19.81543,
+  "name": "Janków",
+  "stop_ids": [
+   "DW713-23",
+   "DW713-24"
+  ]
+ },
+ "jankowice": {
+  "lat": 51.65014,
+  "lon": 20.497661,
+  "name": "Jankowice",
+  "stop_ids": [
+   "DW707-05",
+   "DW707-06"
+  ]
+ },
+ "janow": {
+  "lat": 52.219124,
+  "lon": 19.592339,
+  "name": "Janów",
+  "stop_ids": [
+   "DW583-03",
+   "DW583-04"
+  ]
+ },
+ "janowek-i": {
+  "lat": 52.31196,
+  "lon": 19.724972,
+  "name": "Janówek I",
+  "stop_ids": [
+   "DW583-27",
+   "DW583-28"
+  ]
+ },
+ "janowek-ii": {
+  "lat": 52.316926,
+  "lon": 19.73716,
+  "name": "Janówek II",
+  "stop_ids": [
+   "DW583-29",
+   "DW583-30"
+  ]
+ },
+ "janowice-53": {
+  "lat": 51.696087,
+  "lon": 19.210736,
+  "name": "Janowice 53",
+  "stop_ids": [
+   "PAB-913",
+   "PAB-914"
+  ]
+ },
+ "janowka": {
+  "lat": 51.746711,
+  "lon": 19.677799,
+  "name": "Janówka",
+  "stop_ids": [
+   "3595"
+  ]
+ },
+ "janowka-glowna-bedonska": {
+  "lat": 51.739348,
+  "lon": 19.682125,
+  "name": "Janówka, Główna-Bedońska",
+  "stop_ids": [
+   "3588",
+   "3589"
+  ]
+ },
+ "janowka-glowna-okolna": {
+  "lat": 51.734004,
+  "lon": 19.685344,
+  "name": "Janówka, Główna-Okólna",
+  "stop_ids": [
+   "3586",
+   "3587"
+  ]
+ },
+ "janowka-glowna-rybna": {
+  "lat": 51.742215,
+  "lon": 19.680397,
+  "name": "Janówka, Główna-Rybna",
+  "stop_ids": [
+   "3592",
+   "3593"
+  ]
+ },
+ "jarosty-duze": {
+  "lat": 51.463959,
+  "lon": 19.662906,
+  "name": "Jarosty Duże",
+  "stop_ids": [
+   "DK91-029"
+  ]
+ },
+ "jarosty-male": {
+  "lat": 51.453469,
+  "lon": 19.668131,
+  "name": "Jarosty Małe",
+  "stop_ids": [
+   "DK91-030",
+   "DK91-031"
+  ]
+ },
+ "jastrzebie-gorne": {
+  "lat": 51.857265,
+  "lon": 19.322364,
+  "name": "Jastrzębie Górne",
+  "stop_ids": [
+   "ZGR-578",
+   "ZGR-579",
+   "jastrzebie-gorne01-biene",
+   "jastrzebie-gorne04-bija6"
+  ]
+ },
+ "jastrzebie-gorne-01": {
+  "lat": 51.856976,
+  "lon": 19.322157,
+  "name": "Jastrzębie Górne 01",
+  "stop_ids": [
+   "jastrzebie-gorne01-biene"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "jastrzebie-gorne-04": {
+  "lat": 51.85742,
+  "lon": 19.322342,
+  "name": "Jastrzębie Górne 04",
+  "stop_ids": [
+   "jastrzebie-gorne04-bija6"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "jastrzebiec": {
+  "lat": 51.847485,
+  "lon": 19.19563,
+  "name": "Jastrzębiec",
+  "stop_ids": [
+   "DK72-211",
+   "DK72-212"
+  ]
+ },
+ "jastrzebiec-sklep": {
+  "lat": 51.846301,
+  "lon": 19.196623,
+  "name": "Jastrzębiec-sklep",
+  "stop_ids": [
+   "jastrzebiec-sklep01-70r4e",
+   "jastrzebiec-sklep02-710dt"
+  ]
+ },
+ "jastrzebiec-sklep-02": {
+  "lat": 51.84645,
+  "lon": 19.196743,
+  "name": "Jastrzębiec/sklep 02",
+  "stop_ids": [
+   "jastrzebiec-sklep02-710dt"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "jedlicze-a-dluga-przy-sklepie": {
+  "lat": 51.868044,
+  "lon": 19.321782,
+  "name": "Jedlicze A, Długa (przy sklepie)",
+  "stop_ids": [
+   "ZGR-580",
+   "jedlicze-k-zgierza-stacja-pkp01-bhw7t"
+  ]
+ },
+ "jedlicze-b-letniskowa-21": {
+  "lat": 51.873688,
+  "lon": 19.310342,
+  "name": "Jedlicze B, Letniskowa 21",
+  "stop_ids": [
+   "ZGR-583"
+  ]
+ },
+ "jedlicze-b-letniskowa-22": {
+  "lat": 51.873458,
+  "lon": 19.310347,
+  "name": "Jedlicze B, Letniskowa 22",
+  "stop_ids": [
+   "ZGR-582"
+  ]
+ },
+ "jedlicze-b-letniskowa-74": {
+  "lat": 51.867644,
+  "lon": 19.313163,
+  "name": "Jedlicze B, Letniskowa 74",
+  "stop_ids": [
+   "ZGR-581"
+  ]
+ },
+ "jedlicze-b-rekreacyjna-akacjowa": {
+  "lat": 51.877641,
+  "lon": 19.314242,
+  "name": "Jedlicze B, Rekreacyjna-Akacjowa",
+  "stop_ids": [
+   "ZGR-586",
+   "ZGR-587"
+  ]
+ },
+ "jedlicze-b-rekreacyjna-letniskowa": {
+  "lat": 51.875659,
+  "lon": 19.308172,
+  "name": "Jedlicze B, Rekreacyjna-Letniskowa",
+  "stop_ids": [
+   "ZGR-584",
+   "ZGR-585"
+  ]
+ },
+ "jedlicze-k-zgierza-stacja-pkp": {
+  "lat": 51.868053,
+  "lon": 19.321777,
+  "name": "Jedlicze k. Zgierza, stacja PKP 01",
+  "stop_ids": [
+   "jedlicze-k-zgierza-stacja-pkp01-bhw7t"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "jerwonice-krancowka": {
+  "lat": 51.77804,
+  "lon": 19.118334,
+  "name": "Jerwonice-krańcówka",
+  "stop_ids": [
+   "LUT-23",
+   "LUT-24"
+  ]
+ },
+ "jerwonice-krancowka-2": {
+  "name": "Jerwonice-krańcówka",
+  "stop_ids": [
+   "LUT-24"
+  ],
+  "zniknal": "2026-12-04"
+ },
+ "jerwonice-wies": {
+  "lat": 51.777175,
+  "lon": 19.129367,
+  "name": "Jerwonice wieś",
+  "stop_ids": [
+   "LUT-21",
+   "LUT-22"
+  ]
+ },
+ "jeziorko": {
+  "lat": 51.796215,
+  "lon": 19.033565,
+  "name": "Jeziorko",
+  "stop_ids": [
+   "LUT-13",
+   "LUT-14"
+  ]
+ },
+ "jezow-lowicka-skrzyzowanie": {
+  "lat": 51.824293,
+  "lon": 19.967249,
+  "name": "Jeżów, Łowicka-skrzyżowanie",
+  "stop_ids": [
+   "DW705-01",
+   "DW705-02"
+  ]
+ },
+ "jezow-piotrkowska": {
+  "lat": 51.811363,
+  "lon": 19.969145,
+  "name": "Jeżów, Piotrkowska",
+  "stop_ids": [
+   "BRZ-106"
+  ]
+ },
+ "jezow-rawska": {
+  "lat": 51.810834,
+  "lon": 19.991571,
+  "name": "Jeżów, Rawska",
+  "stop_ids": [
+   "DK72-015",
+   "DK72-016"
+  ]
+ },
+ "jozefin": {
+  "lat": 51.6043,
+  "lon": 19.903021,
+  "name": "Józefin",
+  "stop_ids": [
+   "DW713-31",
+   "DW713-32"
+  ]
+ },
+ "jozefka": {
+  "lat": 51.884539,
+  "lon": 19.008823,
+  "name": "Józefka",
+  "stop_ids": [
+   "DK72-229",
+   "DK72-230"
+  ]
+ },
+ "julkow": {
+  "lat": 51.891273,
+  "lon": 20.125485,
+  "name": "Julków",
+  "stop_ids": [
+   "1303E_015",
+   "1303E_016"
+  ]
+ },
+ "justynow-glowna-1-maja": {
+  "lat": 51.72966,
+  "lon": 19.684175,
+  "name": "Justynów, Główna-1 Maja",
+  "stop_ids": [
+   "3628",
+   "3629"
+  ]
+ },
+ "justynow-lodzka-ciesielskiego": {
+  "lat": 51.728123,
+  "lon": 19.675234,
+  "name": "Justynów, Łódzka-Ciesielskiego",
+  "stop_ids": [
+   "3591"
+  ]
+ },
+ "justynow-lodzka-glowna": {
+  "lat": 51.726519,
+  "lon": 19.6799,
+  "name": "Justynów, Łódzka-Główna",
+  "stop_ids": [
+   "3584"
+  ]
+ },
+ "justynow-lodzka-gorna": {
+  "lat": 51.726896,
+  "lon": 19.679282,
+  "name": "Justynów, Łódzka-Górna",
+  "stop_ids": [
+   "3585"
+  ]
+ },
+ "justynow-lodzka-ludowa": {
+  "lat": 51.728405,
+  "lon": 19.674816,
+  "name": "Justynów, Łódzka-Ludowa",
+  "stop_ids": [
+   "3581"
+  ]
+ },
+ "justynow-lodzka-malinowa": {
+  "lat": 51.72993,
+  "lon": 19.66959,
+  "name": "Justynów, Łódzka-Malinowa",
+  "stop_ids": [
+   "3582",
+   "3583"
+  ]
+ },
+ "justynow-lodzka-nowa": {
+  "lat": 51.727191,
+  "lon": 19.664336,
+  "name": "Justynów, Łódzka-Nowa",
+  "stop_ids": [
+   "3580",
+   "3590"
+  ]
+ },
+ "kacik": {
+  "lat": 51.428033,
+  "lon": 19.385056,
+  "name": "Kącik",
+  "stop_ids": [
+   "DW485-36",
+   "DW485-37"
+  ]
+ },
+ "kafar-przy-pos-nr-4a": {
+  "lat": 51.462438,
+  "lon": 19.663398,
+  "name": "Kafar, przy pos. nr 4a",
+  "stop_ids": [
+   "DK91-028"
+  ]
+ },
+ "kalduny": {
+  "lat": 51.406212,
+  "lon": 19.373124,
+  "name": "Kałduny",
+  "stop_ids": [
+   "DW485-40",
+   "DW485-41"
+  ]
+ },
+ "kalinko-52": {
+  "lat": 51.650904,
+  "lon": 19.550128,
+  "name": "Kalinko 52",
+  "stop_ids": [
+   "2909E-6N",
+   "2909E-6S"
+  ]
+ },
+ "kalinko-71": {
+  "lat": 51.649899,
+  "lon": 19.559674,
+  "name": "Kalinko 71",
+  "stop_ids": [
+   "2909E-7N",
+   "2909E-7S"
+  ]
+ },
+ "kalinko-93": {
+  "lat": 51.64881,
+  "lon": 19.569961,
+  "name": "Kalinko 93",
+  "stop_ids": [
+   "2909E-8N",
+   "2909E-8S"
+  ]
+ },
+ "kalino-12": {
+  "lat": 51.659452,
+  "lon": 19.555091,
+  "name": "Kalino 12",
+  "stop_ids": [
+   "2922E-3E",
+   "2922E-3W"
+  ]
+ },
+ "kalino-45": {
+  "lat": 51.663546,
+  "lon": 19.555969,
+  "name": "Kalino 45",
+  "stop_ids": [
+   "2922E-4E",
+   "2922E-4W"
+  ]
+ },
+ "kalino-73": {
+  "lat": 51.669699,
+  "lon": 19.556306,
+  "name": "Kalino 73",
+  "stop_ids": [
+   "2922E-5E",
+   "2922E-5W"
+  ]
+ },
+ "kalino-szkola": {
+  "lat": 51.676922,
+  "lon": 19.557662,
+  "name": "Kalino, szkoła",
+  "stop_ids": [
+   "2922E-2E",
+   "2922E-2W"
+  ]
+ },
+ "kalinow-pos-nr-22": {
+  "lat": 51.580823,
+  "lon": 19.73302,
+  "name": "Kalinów, pos. nr 22",
+  "stop_ids": [
+   "DW716-27"
+  ]
+ },
+ "kalinow-pos-nr-23": {
+  "lat": 51.580459,
+  "lon": 19.732822,
+  "name": "Kalinów, pos. nr 23",
+  "stop_ids": [
+   "DW716-28"
+  ]
+ },
+ "kalska-wola-35": {
+  "lat": 51.562149,
+  "lon": 19.71522,
+  "name": "Kalska Wola 35",
+  "stop_ids": [
+   "CZRN-61-NS"
+  ]
+ },
+ "karlin": {
+  "lat": 51.470452,
+  "lon": 19.659477,
+  "name": "Karlin",
+  "stop_ids": [
+   "DK91-026",
+   "DK91-027"
+  ]
+ },
+ "karlin-ii": {
+  "lat": 51.476873,
+  "lon": 19.656199,
+  "name": "Karlin II",
+  "stop_ids": [
+   "DK91-024",
+   "DK91-025"
+  ]
+ },
+ "karpin-12": {
+  "lat": 51.665509,
+  "lon": 19.711987,
+  "name": "Karpin 12",
+  "stop_ids": [
+   "2915E-27-W",
+   "2915E-28-E"
+  ]
+ },
+ "karpin-19": {
+  "lat": 51.668869,
+  "lon": 19.711481,
+  "name": "Karpin 19",
+  "stop_ids": [
+   "106220E-29-W"
+  ]
+ },
+ "karpin-skrzyzowanie": {
+  "lat": 51.669353,
+  "lon": 19.710193,
+  "name": "Karpin-skrzyżowanie",
+  "stop_ids": [
+   "DW713-15"
+  ]
+ },
+ "katarzynka": {
+  "lat": 51.439853,
+  "lon": 19.390245,
+  "name": "Katarzynka",
+  "stop_ids": [
+   "DW485-34",
+   "DW485-35"
+  ]
+ },
+ "kazimierz-kilinskiego-50": {
+  "lat": 51.763923,
+  "lon": 19.212633,
+  "name": "Kazimierz, Kilińskiego 50",
+  "stop_ids": [
+   "4857",
+   "4859"
+  ]
+ },
+ "kazimierz-kilinskiego-66": {
+  "lat": 51.761557,
+  "lon": 19.216629,
+  "name": "Kazimierz, Kilińskiego 66",
+  "stop_ids": [
+   "4856",
+   "4860"
+  ]
+ },
+ "kazimierz-pl-kosciuszki": {
+  "lat": 51.768148,
+  "lon": 19.205002,
+  "name": "Kazimierz, pl. Kościuszki",
+  "stop_ids": [
+   "4858",
+   "4858-1"
+  ]
+ },
+ "kazimierzow": {
+  "lat": 51.44572,
+  "lon": 19.392526,
+  "name": "Kazimierzów",
+  "stop_ids": [
+   "DW485-32",
+   "DW485-33"
+  ]
+ },
+ "kebliny-jalowcowa": {
+  "lat": 51.928,
+  "lon": 19.514231,
+  "name": "Kębliny, Jałowcowa",
+  "stop_ids": [
+   "DW708-33"
+  ]
+ },
+ "kebliny-oswiatowa": {
+  "lat": 51.935794,
+  "lon": 19.494316,
+  "name": "Kębliny, Oświatowa",
+  "stop_ids": [
+   "ZGR-540",
+   "ZGR-541"
+  ]
+ },
+ "kebliny-owsiana": {
+  "lat": 51.928423,
+  "lon": 19.513577,
+  "name": "Kębliny, Owsiana",
+  "stop_ids": [
+   "DW708-32"
+  ]
+ },
+ "kebliny-pos-nr-36-osp": {
+  "lat": 51.931765,
+  "lon": 19.50383,
+  "name": "Kębliny, pos. nr 36 (OSP)",
+  "stop_ids": [
+   "DW708-35"
+  ]
+ },
+ "kebliny-romanowska": {
+  "lat": 51.933317,
+  "lon": 19.500072,
+  "name": "Kębliny, Romanowska",
+  "stop_ids": [
+   "DW708-34"
+  ]
+ },
+ "kedziorki": {
+  "lat": 51.786673,
+  "lon": 19.767241,
+  "name": "Kędziorki",
+  "stop_ids": [
+   "DW715-03",
+   "DW715-04"
+  ]
+ },
+ "kielniki": {
+  "lat": 52.377451,
+  "lon": 19.733953,
+  "name": "Kielniki",
+  "stop_ids": [
+   "GBN-002",
+   "GBN-003"
+  ]
+ },
+ "klopotow": {
+  "lat": 51.308451,
+  "lon": 20.099771,
+  "name": "Kłopotów",
+  "stop_ids": [
+   "DK74-035",
+   "DK74-036"
+  ]
+ },
+ "kolacin-stacja-paliw": {
+  "lat": 51.861389,
+  "lon": 19.816641,
+  "name": "Kołacin, stacja paliw",
+  "stop_ids": [
+   "BRZ-023",
+   "BRZ-024"
+  ]
+ },
+ "kolonia-bruzyca-ciechowskiego": {
+  "lat": 51.832825,
+  "lon": 19.3352,
+  "name": "Kolonia Brużyca, Ciechowskiego",
+  "stop_ids": [
+   "kolonia-bruzyca-ciechowskiego01-bz4bc"
+  ]
+ },
+ "kolonia-bruzyca-niemena": {
+  "lat": 51.83262,
+  "lon": 19.334608,
+  "name": "Kolonia Brużyca, Niemena",
+  "stop_ids": [
+   "kolonia-bruzyca-niemena01-bycja"
+  ]
+ },
+ "kolonia-glowa-leonow": {
+  "lat": 51.908335,
+  "lon": 19.431024,
+  "name": "Kolonia Głowa, Leonów",
+  "stop_ids": [
+   "DW702-05",
+   "DW702-06"
+  ]
+ },
+ "kolonia-glowa-leonow-las": {
+  "name": "Kolonia Głowa, Leonów/las",
+  "stop_ids": [
+   "DW702-06"
+  ],
+  "zniknal": "2026-12-05"
+ },
+ "kolonia-glowa-zajazd-las": {
+  "lat": 51.918312,
+  "lon": 19.437577,
+  "name": "Kolonia Głowa, zajazd/las",
+  "stop_ids": [
+   "DW702-07",
+   "DW702-08"
+  ]
+ },
+ "kolonia-reczno-nr-61": {
+  "lat": 51.183435,
+  "lon": 19.869788,
+  "name": "Kolonia Ręczno nr 61",
+  "stop_ids": [
+   "RECN-01",
+   "RECN-02"
+  ]
+ },
+ "kolonia-reczno-skrzyzowanie": {
+  "lat": 51.182887,
+  "lon": 19.856216,
+  "name": "Kolonia Ręczno-skrzyżowanie",
+  "stop_ids": [
+   "DW742-33"
+  ]
+ },
+ "kolonia-stobnica-las": {
+  "lat": 51.257506,
+  "lon": 19.874845,
+  "name": "Kolonia Stobnica-las",
+  "stop_ids": [
+   "DW742-18",
+   "DW742-19"
+  ]
+ },
+ "kolonia-zawada-podlesna": {
+  "lat": 51.527167,
+  "lon": 19.946107,
+  "name": "Kolonia Zawada, Podleśna",
+  "stop_ids": [
+   "TMZ-01",
+   "TMZ-02"
+  ]
+ },
+ "koloszyn": {
+  "lat": 51.866744,
+  "lon": 19.10426,
+  "name": "Kołoszyn",
+  "stop_ids": [
+   "DK72-219",
+   "DK72-220"
+  ]
+ },
+ "koluszki-11-listopada-69": {
+  "lat": 51.743299,
+  "lon": 19.835062,
+  "name": "Koluszki. 11 Listopada 69",
+  "stop_ids": [
+   "2918E-01-WE"
+  ]
+ },
+ "koluszki-11-listopada-kosciol": {
+  "lat": 51.739234,
+  "lon": 19.822339,
+  "name": "Koluszki, 11 Listopada-kościół",
+  "stop_ids": [
+   "2918E-02-WE"
+  ]
+ },
+ "koluszki-3-maja-dworzec-pkp": {
+  "lat": 51.744102,
+  "lon": 19.817723,
+  "name": "Koluszki, 3 Maja-Dworzec PKP",
+  "stop_ids": [
+   "KOL-001"
+  ]
+ },
+ "koluszki-brzezinska-106": {
+  "lat": 51.74987,
+  "lon": 19.801523,
+  "name": "Koluszki, Brzezińska 106",
+  "stop_ids": [
+   "DW715-14"
+  ]
+ },
+ "koluszki-brzezinska-117a-119": {
+  "lat": 51.751117,
+  "lon": 19.800188,
+  "name": "Koluszki, Brzezińska 117a/119",
+  "stop_ids": [
+   "DW715-13"
+  ]
+ },
+ "koluszki-brzezinska-120": {
+  "lat": 51.74875,
+  "lon": 19.799555,
+  "name": "Koluszki, Brzezińska 120",
+  "stop_ids": [
+   "DW716-01"
+  ]
+ },
+ "koluszki-brzezinska-naftowa": {
+  "lat": 51.758859,
+  "lon": 19.796358,
+  "name": "Koluszki, Brzezińska-Naftowa",
+  "stop_ids": [
+   "DW715-11",
+   "DW715-12"
+  ]
+ },
+ "koluszki-brzezinska-zeromskiego": {
+  "lat": 51.74796,
+  "lon": 19.807758,
+  "name": "Koluszki, Brzezińska-Żeromskiego",
+  "stop_ids": [
+   "DW715-15",
+   "DW715-16"
+  ]
+ },
+ "koluszki-budowlanych": {
+  "lat": 51.746163,
+  "lon": 19.830662,
+  "name": "Koluszki, Budowlanych",
+  "stop_ids": [
+   "KOL-003"
+  ]
+ },
+ "koluszki-kosciuszki": {
+  "lat": 51.742317,
+  "lon": 19.823493,
+  "name": "Koluszki, Kościuszki",
+  "stop_ids": [
+   "KOL-004"
+  ]
+ },
+ "koluszki-przy-przychodni-medkol": {
+  "lat": 51.739636,
+  "lon": 19.813215,
+  "name": "Koluszki, przy przychodni MEDKOL",
+  "stop_ids": [
+   "KOL-002"
+  ]
+ },
+ "komorow": {
+  "lat": 51.559401,
+  "lon": 19.989158,
+  "name": "Komorów",
+  "stop_ids": [
+   "DW713-47",
+   "DW713-48"
+  ]
+ },
+ "komorow-skrzyzowanie": {
+  "lat": 51.737539,
+  "lon": 20.316975,
+  "name": "Komorów-skrzyżowanie",
+  "stop_ids": [
+   "DW707-21",
+   "DW707-22"
+  ]
+ },
+ "konstantyna-1": {
+  "lat": 51.688071,
+  "lon": 19.510357,
+  "name": "Konstantyna 1",
+  "stop_ids": [
+   "2941E-12-E",
+   "2941E-12-W"
+  ]
+ },
+ "konstantyna-17": {
+  "lat": 51.69278,
+  "lon": 19.51056,
+  "name": "Konstantyna 17",
+  "stop_ids": [
+   "2941E-11-E",
+   "2941E-11-S"
+  ]
+ },
+ "konstantynow-lodzki-jana-pawla-ii-daszynskiego": {
+  "lat": 51.748844,
+  "lon": 19.319561,
+  "name": "Konstantynów Łódzki, Jana Pawła II-Daszyńskiego",
+  "stop_ids": [
+   "3551"
+  ]
+ },
+ "konstantynow-lodzki-jana-pawla-ii-moniuszki": {
+  "lat": 51.749034,
+  "lon": 19.318025,
+  "name": "Konstantynów Łódzki, Jana Pawła II-Moniuszki",
+  "stop_ids": [
+   "3552"
+  ]
+ },
+ "konstantynow-lodzki-jana-pawla-ii-pl-kosciuszki": {
+  "lat": 51.747697,
+  "lon": 19.324967,
+  "name": "Konstantynów Łódzki, Jana Pawła II-Pl. Kościuszki",
+  "stop_ids": [
+   "3066",
+   "3549"
+  ]
+ },
+ "konstantynow-lodzki-jana-pawla-ii-pl-wolnosci": {
+  "lat": 51.750016,
+  "lon": 19.313408,
+  "name": "Konstantynów Łódzki, Jana Pawła II-Pl. Wolności",
+  "stop_ids": [
+   "3282",
+   "3553"
+  ]
+ },
+ "konstantynow-lodzki-laska-cmentarna": {
+  "lat": 51.741821,
+  "lon": 19.322274,
+  "name": "Konstantynów Łódzki, Łaska-Cmentarna",
+  "stop_ids": [
+   "DW475-01"
+  ]
+ },
+ "konstantynow-lodzki-laska-jozefow": {
+  "lat": 51.73476,
+  "lon": 19.311107,
+  "name": "Konstantynów Łódzki, Łaska-Józefów",
+  "stop_ids": [
+   "DW475-03",
+   "DW475-04"
+  ]
+ },
+ "konstantynow-lodzki-laska-srebrzynska": {
+  "lat": 51.740311,
+  "lon": 19.321703,
+  "name": "Konstantynów Łódzki, Łaska-Srebrzyńska",
+  "stop_ids": [
+   "DW475-02"
+  ]
+ },
+ "konstantynow-lodzki-lodzka-boczna": {
+  "lat": 51.750633,
+  "lon": 19.367632,
+  "name": "Konstantynów Łódzki, Łódzka-Boczna",
+  "stop_ids": [
+   "3567"
+  ]
+ },
+ "konstantynow-lodzki-lodzka-cegielniana": {
+  "lat": 51.750288,
+  "lon": 19.364804,
+  "name": "Konstantynów Łódzki, Łódzka-Cegielniana",
+  "stop_ids": [
+   "3293"
+  ]
+ },
+ "konstantynow-lodzki-lodzka-kaufland": {
+  "lat": 51.748092,
+  "lon": 19.349595,
+  "name": "Konstantynów Łódzki, Łódzka-Kaufland",
+  "stop_ids": [
+   "3289",
+   "3565"
+  ]
+ },
+ "konstantynow-lodzki-lutomierska-46": {
+  "lat": 51.752737,
+  "lon": 19.299382,
+  "name": "Konstantynów Łódzki, Lutomierska 46",
+  "stop_ids": [
+   "3278"
+  ]
+ },
+ "konstantynow-lodzki-lutomierska-55": {
+  "lat": 51.75301,
+  "lon": 19.298663,
+  "name": "Konstantynów Łódzki, Lutomierska 55",
+  "stop_ids": [
+   "3277"
+  ]
+ },
+ "konstantynow-lodzki-lutomierska-bechcice": {
+  "lat": 51.755076,
+  "lon": 19.287466,
+  "name": "Konstantynów Łódzki, Lutomierska-Bechcice",
+  "stop_ids": [
+   "3276"
+  ]
+ },
+ "konstantynow-lodzki-lutomierska-ignacew": {
+  "lat": 51.759597,
+  "lon": 19.264049,
+  "name": "Konstantynów Łódzki, Lutomierska-Ignacew",
+  "stop_ids": [
+   "3018",
+   "3019"
+  ]
+ },
+ "konstantynow-lodzki-lutomierska-klonowa": {
+  "lat": 51.755781,
+  "lon": 19.284609,
+  "name": "Konstantynów Łódzki, Lutomierska-Klonowa",
+  "stop_ids": [
+   "3275"
+  ]
+ },
+ "konstantynow-lodzki-plac-wolnosci-osp": {
+  "lat": 51.750368,
+  "lon": 19.309899,
+  "name": "Konstantynów Łódzki, Plac Wolności (OSP)",
+  "stop_ids": [
+   "KNL-001"
+  ]
+ },
+ "korytnica": {
+  "lat": 51.384766,
+  "lon": 19.792647,
+  "name": "Korytnica",
+  "stop_ids": [
+   "DK74-003",
+   "DK74-004"
+  ]
+ },
+ "kotliny-11": {
+  "lat": 51.654583,
+  "lon": 19.713396,
+  "name": "Kotliny 11",
+  "stop_ids": [
+   "106220E-33-W",
+   "106220E-34-E"
+  ]
+ },
+ "kotliny-osp": {
+  "lat": 51.64854,
+  "lon": 19.714106,
+  "name": "Kotliny OSP",
+  "stop_ids": [
+   "106220E-35-W"
+  ]
+ },
+ "koziolki": {
+  "lat": 51.886662,
+  "lon": 19.795775,
+  "name": "Koziołki",
+  "stop_ids": [
+   "BRZ-025",
+   "BRZ-026"
+  ]
+ },
+ "koziolki-zaklad-drobiarski": {
+  "lat": 51.868655,
+  "lon": 19.7932,
+  "name": "Koziołki, Zakład Drobiarski",
+  "stop_ids": [
+   "BRZ-021",
+   "BRZ-022"
+  ]
+ },
+ "krasik": {
+  "lat": 51.313882,
+  "lon": 20.073137,
+  "name": "Krasik",
+  "stop_ids": [
+   "DK74-031",
+   "DK74-032"
+  ]
+ },
+ "kraszew-rokicinska-azaliowa": {
+  "lat": 51.719358,
+  "lon": 19.646581,
+  "name": "Kraszew, Rokicińska-Azaliowa",
+  "stop_ids": [
+   "DW713-01",
+   "DW713-02"
+  ]
+ },
+ "kraszew-rokicinska-ekologiczna": {
+  "lat": 51.710935,
+  "lon": 19.653124,
+  "name": "Kraszew, Rokicińska-Ekologiczna",
+  "stop_ids": [
+   "DW713-03"
+  ]
+ },
+ "kraszew-rokicinska-mleczarnia": {
+  "lat": 51.71098,
+  "lon": 19.65302,
+  "name": "Kraszew, Rokicińska-Mleczarnia",
+  "stop_ids": [
+   "3579"
+  ],
+  "zniknal": "2026-12-26"
+ },
+ "kruszow": {
+  "lat": 51.582839,
+  "lon": 19.568587,
+  "name": "Kruszów",
+  "stop_ids": [
+   "DK91-010",
+   "DK91-011"
+  ]
+ },
+ "krzyszkowice": {
+  "lat": 52.052814,
+  "lon": 19.479058,
+  "name": "Krzyszkowice",
+  "stop_ids": [
+   "DW702-25",
+   "DW702-26"
+  ]
+ },
+ "krzyszkowice-ii": {
+  "lat": 52.04549,
+  "lon": 19.475576,
+  "name": "Krzyszkowice II",
+  "stop_ids": [
+   "DW702-23",
+   "DW702-24"
+  ]
+ },
+ "krzywiec-okolowicza-62-swietlica-wiejska": {
+  "lat": 51.77883,
+  "lon": 19.297846,
+  "name": "Krzywiec, Okołowicza-świetlica wiejska",
+  "stop_ids": [
+   "krzywiec-okolowicza-62-swietlica-wiejska01-an0f0"
+  ]
+ },
+ "ksawerow-lodzka-parkowa": {
+  "lat": 51.681423,
+  "lon": 19.402073,
+  "name": "Ksawerów, Łódzka-Parkowa",
+  "stop_ids": [
+   "3616"
+  ]
+ },
+ "ksawerow-lodzka-pocztowa": {
+  "lat": 51.683628,
+  "lon": 19.403479,
+  "name": "Ksawerów, Łódzka-Pocztowa",
+  "stop_ids": [
+   "3609"
+  ]
+ },
+ "ksiestwo-11": {
+  "lat": 51.845148,
+  "lon": 19.295207,
+  "name": "Księstwo 11",
+  "stop_ids": [
+   "ksiestwo-1101-ajfas",
+   "ksiestwo-1102-ajxtf"
+  ]
+ },
+ "ksiestwo-11-02": {
+  "lat": 51.845123,
+  "lon": 19.295437,
+  "name": "Księstwo 11 02",
+  "stop_ids": [
+   "ksiestwo-1102-ajxtf"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "ksiestwo-28": {
+  "lat": 51.844577,
+  "lon": 19.30871,
+  "name": "Księstwo 28",
+  "stop_ids": [
+   "ksiestwo-2801-b1ata",
+   "ksiestwo-2802-b0sam"
+  ]
+ },
+ "ksiestwo-28-02": {
+  "lat": 51.844574,
+  "lon": 19.308487,
+  "name": "Księstwo 28 02",
+  "stop_ids": [
+   "ksiestwo-2802-b0sam"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "ksiestwo-50": {
+  "lat": 51.841458,
+  "lon": 19.323842,
+  "name": "Księstwo 50",
+  "stop_ids": [
+   "ksiestwo-5001-bkbz3",
+   "ksiestwo-5002-bkpv3"
+  ]
+ },
+ "ksiestwo-50-02": {
+  "lat": 51.841465,
+  "lon": 19.324013,
+  "name": "Księstwo 50 02",
+  "stop_ids": [
+   "ksiestwo-5002-bkpv3"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "ksiestwo-na-wys-dz-nr-132-7": {
+  "lat": 51.842885,
+  "lon": 19.28858,
+  "name": "Księstwo 5P",
+  "stop_ids": [
+   "ksiestwo-na-wys-dz-nr-132-701-aat3g",
+   "ksiestwo-na-wys-dz-nr-132-702-abkvh"
+  ]
+ },
+ "ksiestwo-na-wys-dz-nr-132-7-02": {
+  "lat": 51.84295,
+  "lon": 19.288881,
+  "name": "Księstwo na wys. dz. nr 132/7 02",
+  "stop_ids": [
+   "ksiestwo-na-wys-dz-nr-132-702-abkvh"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "kuciny": {
+  "lat": 51.863963,
+  "lon": 19.119231,
+  "name": "Kuciny",
+  "stop_ids": [
+   "DK72-217",
+   "DK72-218",
+   "DLK-002"
+  ]
+ },
+ "kudrowice-69": {
+  "lat": 51.686981,
+  "lon": 19.278354,
+  "name": "Kudrowice 69",
+  "stop_ids": [
+   "PAB-905",
+   "PAB-906"
+  ]
+ },
+ "kudrowice-osp": {
+  "lat": 51.686085,
+  "lon": 19.289234,
+  "name": "Kudrowice OSP",
+  "stop_ids": [
+   "PAB-903",
+   "PAB-904"
+  ]
+ },
+ "kudrowice-petrykozy": {
+  "lat": 51.684677,
+  "lon": 19.305669,
+  "name": "Kudrowice-Petrykozy",
+  "stop_ids": [
+   "PAB-900",
+   "PAB-901"
+  ]
+ },
+ "kudrowice-pks": {
+  "lat": 51.685286,
+  "lon": 19.295269,
+  "name": "Kudrowice PKS",
+  "stop_ids": [
+   "PAB-902"
+  ]
+ },
+ "kurowice-centrum": {
+  "lat": 51.665868,
+  "lon": 19.687722,
+  "name": "Kurowice Centrum",
+  "stop_ids": [
+   "DW713-13"
+  ]
+ },
+ "kurowice-juny": {
+  "lat": 51.675773,
+  "lon": 19.678793,
+  "name": "Kurowice Juny",
+  "stop_ids": [
+   "DW713-11",
+   "DW713-12"
+  ]
+ },
+ "kurowice-szkola": {
+  "lat": 51.664951,
+  "lon": 19.689388,
+  "name": "Kurowice Szkoła",
+  "stop_ids": [
+   "DW713-14"
+  ]
+ },
+ "kurzeszyn": {
+  "lat": 51.829186,
+  "lon": 20.276931,
+  "name": "Kurzeszyn",
+  "stop_ids": [
+   "DW707-34",
+   "DW707-35"
+  ]
+ },
+ "kutno-29-go-listopada": {
+  "lat": 52.23388,
+  "lon": 19.35592,
+  "name": "Kutno, 29-go Listopada",
+  "stop_ids": [
+   "KUT-04",
+   "KUT-05"
+  ]
+ },
+ "kutno-dworzec-pkp": {
+  "lat": 52.227,
+  "lon": 19.35025,
+  "name": "Kutno, Dworzec PKP",
+  "stop_ids": [
+   "KUT-20",
+   "KUT-21"
+  ]
+ },
+ "kutno-jana-pawla-ii": {
+  "lat": 52.23177,
+  "lon": 19.36523,
+  "name": "Kutno, Jana Pawła II",
+  "stop_ids": [
+   "KUT-36",
+   "KUT-37"
+  ]
+ },
+ "kutno-kosciuszki-stadion": {
+  "lat": 52.23508,
+  "lon": 19.36632,
+  "name": "Kutno, Kościuszki-Stadion",
+  "stop_ids": [
+   "KUT-57"
+  ]
+ },
+ "kutno-lakoszynska-bloki": {
+  "lat": 52.215905,
+  "lon": 19.37694,
+  "name": "Kutno, Łąkoszyńska-bloki",
+  "stop_ids": [
+   "KUT-211",
+   "KUT-212"
+  ]
+ },
+ "kutno-troczewskiego-us": {
+  "lat": 52.226715,
+  "lon": 19.36568,
+  "name": "Kutno, Troczewskiego-US",
+  "stop_ids": [
+   "KUT-172",
+   "KUT-173"
+  ]
+ },
+ "kutno-wyszynskiego": {
+  "lat": 52.23005,
+  "lon": 19.366055,
+  "name": "Kutno, Wyszyńskiego",
+  "stop_ids": [
+   "KUT-194",
+   "KUT-195"
+  ]
+ },
+ "kwilno-30": {
+  "lat": 51.991873,
+  "lon": 19.507389,
+  "name": "Kwilno 30",
+  "stop_ids": [
+   "ZGR-563"
+  ]
+ },
+ "kwilno-31": {
+  "lat": 51.991897,
+  "lon": 19.507212,
+  "name": "Kwilno 31",
+  "stop_ids": [
+   "ZGR-562"
+  ]
+ },
+ "kwilno-dawne-rsp": {
+  "lat": 51.985156,
+  "lon": 19.513987,
+  "name": "Kwilno (dawne RSP)",
+  "stop_ids": [
+   "ZGR-560",
+   "ZGR-561"
+  ]
+ },
+ "lagiewniki-nowe": {
+  "lat": 51.856611,
+  "lon": 19.463169,
+  "name": "Łagiewniki Nowe",
+  "stop_ids": [
+   "ZGR-536",
+   "ZGR-537"
+  ]
+ },
+ "lagiewniki-stare": {
+  "lat": 51.865087,
+  "lon": 19.466271,
+  "name": "Łagiewniki Stare",
+  "stop_ids": [
+   "ZGR-532",
+   "ZGR-533"
+  ]
+ },
+ "laznowska-wola": {
+  "lat": 51.668183,
+  "lon": 19.742766,
+  "name": "Łaznowska Wola",
+  "stop_ids": [
+   "DW713-17",
+   "DW713-18"
+  ]
+ },
+ "laznowska-wola-2": {
+  "lat": 51.667948,
+  "lon": 19.744238,
+  "name": "Łaznowska Wola",
+  "stop_ids": [
+   "DW713-18"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "leczno-skrzyzowanie-na-podlubien": {
+  "lat": 51.322826,
+  "lon": 19.835259,
+  "name": "Łęczno Skrzyżowanie na Podlubień",
+  "stop_ids": [
+   "DW742-08",
+   "DW742-09"
+  ]
+ },
+ "leczno-skrzyzowanie-na-sulejow": {
+  "lat": 51.328819,
+  "lon": 19.835211,
+  "name": "Łęczno Skrzyżowanie na Sulejów",
+  "stop_ids": [
+   "DW742-06",
+   "DW742-07"
+  ]
+ },
+ "leczyca-konopnickiej": {
+  "lat": 52.057548,
+  "lon": 19.195475,
+  "name": "Łęczyca, Konopnickiej",
+  "stop_ids": [
+   "LEC-006",
+   "LEC-007"
+  ]
+ },
+ "leczyca-ozorkowska-belwederska": {
+  "lat": 52.057642,
+  "lon": 19.202743,
+  "name": "Łęczyca, Ozorkowska-Belwederska",
+  "stop_ids": [
+   "LEC-005"
+  ]
+ },
+ "leczyca-ozorkowska-dworcowa": {
+  "lat": 52.054869,
+  "lon": 19.204069,
+  "name": "Łęczyca, Ozorkowska-Dworcowa",
+  "stop_ids": [
+   "LEC-003",
+   "LEC-004"
+  ]
+ },
+ "leczyca-ozorkowskie-przedmiescie": {
+  "lat": 52.04723,
+  "lon": 19.210015,
+  "name": "Łęczyca, Ozorkowskie Przedmieście",
+  "stop_ids": [
+   "DK91-207",
+   "DK91-208"
+  ]
+ },
+ "leg-reczynski": {
+  "lat": 51.197175,
+  "lon": 19.909386,
+  "name": "Łęg Ręczyński",
+  "stop_ids": [
+   "RECN-13",
+   "RECN-14"
+  ]
+ },
+ "legonice": {
+  "lat": 51.615474,
+  "lon": 20.521383,
+  "name": "Łęgonice",
+  "stop_ids": [
+   "NMP-103"
+  ]
+ },
+ "legonice-dabrowa": {
+  "lat": 51.637314,
+  "lon": 20.529313,
+  "name": "Łęgonice/Dąbrowa",
+  "stop_ids": [
+   "DW707-01",
+   "DW707-02"
+  ]
+ },
+ "legonice-nowe-legonice": {
+  "lat": 51.642079,
+  "lon": 20.51688,
+  "name": "Łęgonice/Nowe Łęgonice",
+  "stop_ids": [
+   "DW707-03",
+   "DW707-04"
+  ]
+ },
+ "leki-szlacheckie-nr-15": {
+  "lat": 51.185181,
+  "lon": 19.808197,
+  "name": "Łęki Szlacheckie - nr 15",
+  "stop_ids": [
+   "LKSZ-01",
+   "LKSZ-02"
+  ]
+ },
+ "lesniczowka": {
+  "lat": 51.899459,
+  "lon": 18.918635,
+  "name": "Leśniczówka",
+  "stop_ids": [
+   "DK72-241",
+   "DK72-242"
+  ]
+ },
+ "lewkowka": {
+  "lat": 51.490185,
+  "lon": 19.64942,
+  "name": "Lewkówka",
+  "stop_ids": [
+   "DK91-022",
+   "DK91-023"
+  ]
+ },
+ "lipinskie": {
+  "lat": 52.352159,
+  "lon": 19.752535,
+  "name": "Lipińskie",
+  "stop_ids": [
+   "GBN-006",
+   "GBN-007"
+  ]
+ },
+ "lipiny": {
+  "lat": 51.806355,
+  "lon": 19.668435,
+  "name": "Lipiny",
+  "stop_ids": [
+   "3444",
+   "3445"
+  ]
+ },
+ "lnisno": {
+  "lat": 51.853522,
+  "lon": 20.101121,
+  "name": "Lnisno",
+  "stop_ids": [
+   "1303E_011",
+   "1303E_012"
+  ]
+ },
+ "lobodz": {
+  "lat": 51.824556,
+  "lon": 19.263348,
+  "name": "Łobódź",
+  "stop_ids": [
+   "DK72-203",
+   "DK72-204",
+   "lobodz-wierzbinska01-9fjyc",
+   "lobodz-wierzbinska02-9dvrr"
+  ]
+ },
+ "lobodz-na-wys-dz-nr-28-2": {
+  "lat": 51.832251,
+  "lon": 19.259092,
+  "name": "Łobódź 4/4A",
+  "stop_ids": [
+   "lobodz-na-wys-dz-nr-28-201-994j8",
+   "lobodz-na-wys-dz-nr-28-202-99dsh"
+  ]
+ },
+ "lobodz-na-wys-dz-nr-28-2-02": {
+  "lat": 51.83209,
+  "lon": 19.25917,
+  "name": "Łobódź na wys. dz. nr 28/2 02",
+  "stop_ids": [
+   "lobodz-na-wys-dz-nr-28-202-99dsh"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "lobodz-podlesna-na-wys-dz-nr-105-8": {
+  "lat": 51.831678,
+  "lon": 19.266025,
+  "name": "Łobódź, Podleśna",
+  "stop_ids": [
+   "lobodz-podlesna-na-wys-dz-nr-105-801-9idv1",
+   "lobodz-podlesna-na-wys-dz-nr-105-802-9hvcd"
+  ]
+ },
+ "lobodz-podlesna-na-wys-dz-nr-105-8-02": {
+  "lat": 51.83168,
+  "lon": 19.265821,
+  "name": "Łobódź Podleśna na wys. dz. nr 105/8 02",
+  "stop_ids": [
+   "lobodz-podlesna-na-wys-dz-nr-105-802-9hvcd"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "lobodz-wierzbinska": {
+  "lat": 51.824547,
+  "lon": 19.263342,
+  "name": "Łobódź, Wierzbińska",
+  "stop_ids": [
+   "lobodz-wierzbinska01-9fjyc",
+   "lobodz-wierzbinska02-9dvrr"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "lodz-11-listopada-dw-lodz-radogoszcz-zachod": {
+  "lat": 51.820602,
+  "lon": 19.417051,
+  "name": "Łódź, 11 Listopada-Dw. Łódź Radogoszcz Zachód",
+  "stop_ids": [
+   "2189",
+   "2190"
+  ]
+ },
+ "lodz-aleksandrowska-bielicowa": {
+  "lat": 51.795975,
+  "lon": 19.402485,
+  "name": "Łódź, Aleksandrowska-Bielicowa",
+  "stop_ids": [
+   "13",
+   "15"
+  ]
+ },
+ "lodz-aleksandrowska-chochola": {
+  "lat": 51.804865,
+  "lon": 19.357515,
+  "name": "Łódź, Aleksandrowska-Chochoła",
+  "stop_ids": [
+   "1901",
+   "1902"
+  ]
+ },
+ "lodz-aleksandrowska-kaczencowa": {
+  "lat": 51.799065,
+  "lon": 19.386945,
+  "name": "Łódź, Aleksandrowska-Kaczeńcowa",
+  "stop_ids": [
+   "19",
+   "9"
+  ]
+ },
+ "lodz-aleksandrowska-spadkowa": {
+  "lat": 51.80918,
+  "lon": 19.347585,
+  "name": "Łódź, Aleksandrowska-Spadkowa",
+  "stop_ids": [
+   "1903",
+   "1904"
+  ]
+ },
+ "lodz-aleksandrowska-szczecinska": {
+  "lat": 51.802625,
+  "lon": 19.369175,
+  "name": "Łódź, Aleksandrowska-Szczecińska",
+  "stop_ids": [
+   "1899",
+   "1900"
+  ]
+ },
+ "lodz-aleksandrowska-szparagowa": {
+  "lat": 51.80118,
+  "lon": 19.376315,
+  "name": "Łódź, Aleksandrowska-Szparagowa",
+  "stop_ids": [
+   "1871",
+   "1897"
+  ]
+ },
+ "lodz-aleksandrowska-traktorowa": {
+  "lat": 51.797585,
+  "lon": 19.394455,
+  "name": "Łódź, Aleksandrowska-Traktorowa",
+  "stop_ids": [
+   "11",
+   "17"
+  ]
+ },
+ "lodz-broniewskiego-kilinskiego": {
+  "lat": 51.731113,
+  "lon": 19.476326,
+  "name": "Łódź, Broniewskiego-Kilińskiego",
+  "stop_ids": [
+   "47",
+   "53"
+  ]
+ },
+ "lodz-brzezinska-janosika": {
+  "lat": 51.796605,
+  "lon": 19.523285,
+  "name": "Łódź, Brzezińska-Janosika",
+  "stop_ids": [
+   "65",
+   "77"
+  ]
+ },
+ "lodz-brzezinska-nowosolna": {
+  "lat": 51.79378,
+  "lon": 19.590945,
+  "name": "Łódź, Brzezińska-Nowosolna",
+  "stop_ids": [
+   "1813",
+   "1973"
+  ]
+ },
+ "lodz-dabrowskiego-kossaka": {
+  "lat": 51.736664,
+  "lon": 19.498755,
+  "name": "Łódź, Dąbrowskiego-Kossaka",
+  "stop_ids": [
+   "107",
+   "119"
+  ]
+ },
+ "lodz-dabrowskiego-lodowa": {
+  "lat": 51.735063,
+  "lon": 19.522707,
+  "name": "Łódź, Dąbrowskiego-Lodowa",
+  "stop_ids": [
+   "110",
+   "112"
+  ]
+ },
+ "lodz-dabrowskiego-podhalanska": {
+  "lat": 51.736349,
+  "lon": 19.504303,
+  "name": "Łódź, Dąbrowskiego-Podhalańska",
+  "stop_ids": [
+   "1631"
+  ]
+ },
+ "lodz-drewnowska-zachodnia": {
+  "lat": 51.78211,
+  "lon": 19.44978,
+  "name": "Łódź, Drewnowska-Zachodnia",
+  "stop_ids": [
+   "143"
+  ]
+ },
+ "lodz-dw-pks-polnocny": {
+  "lat": 51.784221,
+  "lon": 19.466371,
+  "name": "Łódź, Dw. PKS Północny",
+  "stop_ids": [
+   "LDZ-PKS-PLN"
+  ]
+ },
+ "lodz-kolumny-tomaszowska": {
+  "lat": 51.711734,
+  "lon": 19.543459,
+  "name": "Łódź, Kolumny-Tomaszowska",
+  "stop_ids": [
+   "326",
+   "340"
+  ]
+ },
+ "lodz-kopcinskiego-narutowicza": {
+  "lat": 51.771991,
+  "lon": 19.482941,
+  "name": "Łódź, Kopcińskiego-Narutowicza",
+  "stop_ids": [
+   "365",
+   "368"
+  ]
+ },
+ "lodz-kopcinskiego-pilsudskiego": {
+  "lat": 51.763257,
+  "lon": 19.484913,
+  "name": "Łódź, Kopcińskiego-Piłsudskiego",
+  "stop_ids": [
+   "2048"
+  ]
+ },
+ "lodz-kopcinskiego-rondo-solidarnosci": {
+  "lat": 51.778084,
+  "lon": 19.481637,
+  "name": "Łódź, Kopcińskiego-Rondo Solidarności",
+  "stop_ids": [
+   "1791",
+   "366"
+  ]
+ },
+ "lodz-kopcinskiego-tuwima": {
+  "lat": 51.767374,
+  "lon": 19.484248,
+  "name": "Łódź, Kopcińskiego-Tuwima",
+  "stop_ids": [
+   "363"
+  ]
+ },
+ "lodz-kosciuszki-radwanska": {
+  "lat": 51.753252,
+  "lon": 19.457152,
+  "name": "Łódź, Kościuszki-Radwańska",
+  "stop_ids": [
+   "1702",
+   "1703"
+  ]
+ },
+ "lodz-legionow-wlokniarzy": {
+  "lat": 51.769109,
+  "lon": 19.426997,
+  "name": "Łódź, Legionów-Włókniarzy",
+  "stop_ids": [
+   "631",
+   "643"
+  ]
+ },
+ "lodz-limanowskiego-dw-lodz-zabieniec": {
+  "lat": 51.79509,
+  "lon": 19.40746,
+  "name": "Łódź, Limanowskiego-Dw. Łódź Żabieniec",
+  "stop_ids": [
+   "58"
+  ]
+ },
+ "lodz-limanowskiego-pulaskiego": {
+  "lat": 51.79276,
+  "lon": 19.41837,
+  "name": "Łódź, Limanowskiego-Pułaskiego",
+  "stop_ids": [
+   "4291",
+   "4292"
+  ]
+ },
+ "lodz-limanowskiego-woronicza": {
+  "lat": 51.79422,
+  "lon": 19.41091,
+  "name": "Łódź, Limanowskiego-Woronicza",
+  "stop_ids": [
+   "4289",
+   "4290"
+  ]
+ },
+ "lodz-lutomierska-czarnkowska": {
+  "lat": 51.785325,
+  "lon": 19.43715,
+  "name": "Łódź, Lutomierska-Czarnkowska",
+  "stop_ids": [
+   "483",
+   "486"
+  ]
+ },
+ "lodz-lutomierska-klonowa": {
+  "lat": 51.78811,
+  "lon": 19.42744,
+  "name": "Łódź, Lutomierska-Klonowa",
+  "stop_ids": [
+   "482",
+   "487"
+  ]
+ },
+ "lodz-lutomierska-wlokniarzy": {
+  "lat": 51.78932,
+  "lon": 19.422905,
+  "name": "Łódź, Lutomierska-Włókniarzy",
+  "stop_ids": [
+   "2034",
+   "2035"
+  ]
+ },
+ "lodz-lutomierska-zachodnia": {
+  "lat": 51.782991,
+  "lon": 19.449471,
+  "name": "Łódź, Lutomierska-Zachodnia",
+  "stop_ids": [
+   "484"
+  ]
+ },
+ "lodz-okolna-lagiewnicka": {
+  "lat": 51.846675,
+  "lon": 19.469029,
+  "name": "Łódź, Okólna-Łagiewnicka",
+  "stop_ids": [
+   "1568",
+   "2174"
+  ]
+ },
+ "lodz-pabianicka-chocianowicka": {
+  "lat": 51.706668,
+  "lon": 19.423636,
+  "name": "Łódź, Pabianicka-Chocianowicka",
+  "stop_ids": [
+   "671"
+  ]
+ },
+ "lodz-palki-wojska-polskiego": {
+  "lat": 51.790161,
+  "lon": 19.486646,
+  "name": "Łódź, Palki-Wojska Polskiego",
+  "stop_ids": [
+   "1092",
+   "1114"
+  ]
+ },
+ "lodz-palki-zrodlowa": {
+  "lat": 51.780889,
+  "lon": 19.482617,
+  "name": "Łódź, Palki-Źródłowa",
+  "stop_ids": [
+   "1090",
+   "1116"
+  ]
+ },
+ "lodz-pilsudskiego-niciarniana": {
+  "lat": 51.763434,
+  "lon": 19.508159,
+  "name": "Łódź, Piłsudskiego-Niciarniana",
+  "stop_ids": [
+   "2213",
+   "746"
+  ]
+ },
+ "lodz-pilsudskiego-sarnia": {
+  "lat": 51.762236,
+  "lon": 19.49335,
+  "name": "Łódź, Piłsudskiego-Sarnia",
+  "stop_ids": [
+   "742",
+   "756"
+  ]
+ },
+ "lodz-pilsudskiego-smiglego-rydza": {
+  "lat": 51.761713,
+  "lon": 19.487276,
+  "name": "Łódź, Piłsudskiego-Śmigłego-Rydza",
+  "stop_ids": [
+   "740",
+   "757"
+  ]
+ },
+ "lodz-politechniki-radwanska-kampus-pl": {
+  "lat": 51.751317,
+  "lon": 19.449669,
+  "name": "Łódź, Politechniki-Radwańska (kampus PŁ)",
+  "stop_ids": [
+   "1521",
+   "816"
+  ]
+ },
+ "lodz-politechniki-rondo-lotnikow-lwowskich": {
+  "lat": 51.733068,
+  "lon": 19.452807,
+  "name": "Łódź, Politechniki-Rondo Lotników Lwowskich",
+  "stop_ids": [
+   "809",
+   "822"
+  ]
+ },
+ "lodz-rojna-kaczencowa": {
+  "lat": 51.7936,
+  "lon": 19.385803,
+  "name": "Łódź, Rojna-Kaczeńcowa",
+  "stop_ids": [
+   "rojna-kaczencowa0956-drxcf",
+   "rojna-kaczencowa0959-dsb8h"
+  ]
+ },
+ "lodz-rojna-rydzowa": {
+  "lat": 51.7946,
+  "lon": 19.375127,
+  "name": "Łódź, Rojna-Rydzowa",
+  "stop_ids": [
+   "rojna-rydzowa0955-dejvd",
+   "rojna-rydzowa0960-def8q"
+  ]
+ },
+ "lodz-rojna-teofilow": {
+  "lat": 51.795307,
+  "lon": 19.36217,
+  "name": "Łódź, Rojna-Teofilów",
+  "stop_ids": [
+   "rojna-teofilow0953-cwszn"
+  ]
+ },
+ "lodz-rojna-traktorowa": {
+  "lat": 51.792664,
+  "lon": 19.391819,
+  "name": "Łódź, Rojna-Traktorowa",
+  "stop_ids": [
+   "rojna-traktorowa0958-dzwdi"
+  ]
+ },
+ "lodz-rojna-wici": {
+  "lat": 51.79486,
+  "lon": 19.370835,
+  "name": "Łódź, Rojna-Wici",
+  "stop_ids": [
+   "rojna-wici0954-d7v4r",
+   "rojna-wici0961-d9x7i"
+  ]
+ },
+ "lodz-rojna-wiernej-rzeki": {
+  "lat": 51.793722,
+  "lon": 19.379902,
+  "name": "Łódź, Rojna-Wiernej Rzeki",
+  "stop_ids": [
+   "rojna-wiernej-rzeki1310-dkgts",
+   "rojna-wiernej-rzeki1311-dkq36"
+  ]
+ },
+ "lodz-rokicinska-andrzejki": {
+  "lat": 51.73144,
+  "lon": 19.628035,
+  "name": "Łódź, Rokicińska-Andrzejki",
+  "stop_ids": [
+   "1910",
+   "1911"
+  ]
+ },
+ "lodz-rokicinska-augustow": {
+  "lat": 51.75719,
+  "lon": 19.55445,
+  "name": "Łódź, Rokicińska-Augustów",
+  "stop_ids": [
+   "1523"
+  ]
+ },
+ "lodz-rokicinska-autostrada-a1": {
+  "lat": 51.74963,
+  "lon": 19.5957,
+  "name": "Łódź, Rokicińska-Autostrada A1",
+  "stop_ids": [
+   "1527",
+   "1534"
+  ]
+ },
+ "lodz-rokicinska-dunikowskiego": {
+  "lat": 51.74731,
+  "lon": 19.599745,
+  "name": "Łódź, Rokicińska-Dunikowskiego",
+  "stop_ids": [
+   "2333",
+   "2334"
+  ]
+ },
+ "lodz-rokicinska-gajcego": {
+  "lat": 51.740577,
+  "lon": 19.611905,
+  "name": "Łódź, Rokicińska-Gajcego",
+  "stop_ids": [
+   "1529",
+   "1532"
+  ]
+ },
+ "lodz-rokicinska-gogola": {
+  "lat": 51.75953,
+  "lon": 19.543995,
+  "name": "Łódź, Rokicińska-Gogola",
+  "stop_ids": [
+   "2099",
+   "2101"
+  ]
+ },
+ "lodz-rokicinska-gwarna": {
+  "lat": 51.737166,
+  "lon": 19.617921,
+  "name": "Łódź, Rokicińska-Gwarna",
+  "stop_ids": [
+   "1530",
+   "1531"
+  ]
+ },
+ "lodz-rokicinska-hetmanska": {
+  "lat": 51.753826,
+  "lon": 19.575043,
+  "name": "Łódź, Rokicińska-Hetmańska",
+  "stop_ids": [
+   "1714",
+   "1918"
+  ]
+ },
+ "lodz-rokicinska-jozefiaka": {
+  "lat": 51.751095,
+  "lon": 19.589945,
+  "name": "Łódź, Rokicińska-Józefiaka",
+  "stop_ids": [
+   "1526",
+   "1535"
+  ]
+ },
+ "lodz-rokicinska-ksiazat-polskich": {
+  "lat": 51.755615,
+  "lon": 19.56543,
+  "name": "Łódź, Rokicińska-Książąt Polskich",
+  "stop_ids": [
+   "1524",
+   "1537"
+  ]
+ },
+ "lodz-rokicinska-lermontowa": {
+  "lat": 51.758504,
+  "lon": 19.549654,
+  "name": "Łódź, Rokicińska-Lermontowa",
+  "stop_ids": [
+   "969",
+   "972"
+  ]
+ },
+ "lodz-rokicinska-maszynowa": {
+  "lat": 51.762343,
+  "lon": 19.528658,
+  "name": "Łódź, Rokicińska-Maszynowa",
+  "stop_ids": [
+   "965",
+   "979"
+  ]
+ },
+ "lodz-rokicinska-rokicinska-144": {
+  "lat": 51.75695,
+  "lon": 19.55892,
+  "name": "Łódź, Rokicińska-Rokicińska 144",
+  "stop_ids": [
+   "1538"
+  ]
+ },
+ "lodz-rokicinska-rondo-inwalidow": {
+  "lat": 51.7603,
+  "lon": 19.539364,
+  "name": "Łódź, Rokicińska-Rondo Inwalidów",
+  "stop_ids": [
+   "967",
+   "974"
+  ]
+ },
+ "lodz-rokicinska-transmisyjna": {
+  "lat": 51.752487,
+  "lon": 19.582395,
+  "name": "Łódź, Rokicińska-Transmisyjna",
+  "stop_ids": [
+   "1525",
+   "1536"
+  ]
+ },
+ "lodz-rokicinska-walentynowicz": {
+  "lat": 51.744191,
+  "lon": 19.605386,
+  "name": "Łódź, Rokicińska-Walentynowicz",
+  "stop_ids": [
+   "1528",
+   "1533"
+  ]
+ },
+ "lodz-rondo-inwalidow": {
+  "lat": 51.76241,
+  "lon": 19.537533,
+  "name": "Łódź, Rondo Inwalidów",
+  "stop_ids": [
+   "1616"
+  ]
+ },
+ "lodz-rydzowa-lniana": {
+  "lat": 51.79724,
+  "lon": 19.375394,
+  "name": "Łódź, Rydzowa-Lniana",
+  "stop_ids": [
+   "rydzowa-lniana0994-df2et",
+   "rydzowa-lniana0995-dejw3"
+  ]
+ },
+ "lodz-rzgowska-dachowa": {
+  "lat": 51.724616,
+  "lon": 19.481029,
+  "name": "Łódź, Rzgowska-Dachowa",
+  "stop_ids": [
+   "1006",
+   "1027"
+  ]
+ },
+ "lodz-rzgowska-iczmp-szpital": {
+  "lat": 51.703924,
+  "lon": 19.482771,
+  "name": "Łódź, Rzgowska-ICZMP szpital",
+  "stop_ids": [
+   "1033",
+   "997"
+  ]
+ },
+ "lodz-rzgowska-kurczaki": {
+  "lat": 51.717949,
+  "lon": 19.48508,
+  "name": "Łódź, Rzgowska-Kurczaki",
+  "stop_ids": [
+   "1003",
+   "1030"
+  ]
+ },
+ "lodz-rzgowska-paradna": {
+  "lat": 51.708576,
+  "lon": 19.487237,
+  "name": "Łódź, Rzgowska-Paradna",
+  "stop_ids": [
+   "1032",
+   "998"
+  ]
+ },
+ "lodz-rzgowska-sw-wojciecha": {
+  "lat": 51.714093,
+  "lon": 19.48656,
+  "name": "Łódź, Rzgowska-św. Wojciecha",
+  "stop_ids": [
+   "1031",
+   "999"
+  ]
+ },
+ "lodz-rzgowska-zagloby": {
+  "lat": 51.698983,
+  "lon": 19.479,
+  "name": "Łódź, Rzgowska-Zagłoby",
+  "stop_ids": [
+   "1037"
+  ]
+ },
+ "lodz-sienkiewicza-pilsudskiego": {
+  "lat": 51.758536,
+  "lon": 19.463136,
+  "name": "Łódź, Sienkiewicza-Piłsudskiego",
+  "stop_ids": [
+   "1045",
+   "1048"
+  ]
+ },
+ "lodz-skotniki-petla": {
+  "lat": 51.858781,
+  "lon": 19.490673,
+  "name": "Łódź, Skotniki (pętla)",
+  "stop_ids": [
+   "178"
+  ]
+ },
+ "lodz-smiglego-rydza-pilsudskiego": {
+  "lat": 51.760511,
+  "lon": 19.485644,
+  "name": "Łódź, Śmigłego Rydza-Piłsudskiego",
+  "stop_ids": [
+   "1148"
+  ]
+ },
+ "lodz-szczecinska-rojna": {
+  "lat": 51.795343,
+  "lon": 19.359754,
+  "name": "Łódź, Szczecińska-Rojna",
+  "stop_ids": [
+   "szczecinska-rojna1509-cuma9"
+  ]
+ },
+ "lodz-wojska-polskiego-palki": {
+  "lat": 51.79079,
+  "lon": 19.48602,
+  "name": "Łódź, Wojska Polskiego-Palki",
+  "stop_ids": [
+   "1337"
+  ]
+ },
+ "lodz-wpa-lodz-fabryczna": {
+  "lat": 51.769986,
+  "lon": 19.470078,
+  "name": "Łódź, WPA Łódź-Fabryczna",
+  "stop_ids": [
+   "2208"
+  ]
+ },
+ "lodz-zachodnia-legionow": {
+  "lat": 51.775605,
+  "lon": 19.452583,
+  "name": "Łódź, Zachodnia-Legionów",
+  "stop_ids": [
+   "1390"
+  ]
+ },
+ "lodz-zachodnia-limanowskiego": {
+  "lat": 51.786303,
+  "lon": 19.449359,
+  "name": "Łódź, Zachodnia-Limanowskiego",
+  "stop_ids": [
+   "1394",
+   "1397"
+  ]
+ },
+ "lodz-zachodnia-lutomierska": {
+  "lat": 51.783034,
+  "lon": 19.450411,
+  "name": "Łódź, Zachodnia-Lutomierska",
+  "stop_ids": [
+   "1393",
+   "1399"
+  ]
+ },
+ "lodz-zachodnia-manufaktura": {
+  "lat": 51.780843,
+  "lon": 19.45086,
+  "name": "Łódź, Zachodnia-Manufaktura",
+  "stop_ids": [
+   "2316"
+  ]
+ },
+ "lodz-zgierska-dolna": {
+  "lat": 51.789946,
+  "lon": 19.449289,
+  "name": "Łódź, Zgierska-Dolna",
+  "stop_ids": [
+   "1432",
+   "1701"
+  ]
+ },
+ "lodz-zgierska-julianowska": {
+  "lat": 51.797371,
+  "lon": 19.444411,
+  "name": "Łódź, Zgierska-Julianowska",
+  "stop_ids": [
+   "1461",
+   "2049"
+  ]
+ },
+ "lodz-zgierska-sikorskiego": {
+  "lat": 51.815883,
+  "lon": 19.43415,
+  "name": "Łódź, Zgierska-Sikorskiego",
+  "stop_ids": [
+   "1441",
+   "1455"
+  ]
+ },
+ "lorenki": {
+  "lat": 51.987177,
+  "lon": 19.474076,
+  "name": "Lorenki",
+  "stop_ids": [
+   "ZGR-566",
+   "ZGR-567"
+  ]
+ },
+ "lorenki-26": {
+  "lat": 51.989352,
+  "lon": 19.49049,
+  "name": "Lorenki 26",
+  "stop_ids": [
+   "ZGR-564",
+   "ZGR-565"
+  ]
+ },
+ "lubien": {
+  "lat": 52.02638,
+  "lon": 19.224558,
+  "name": "Lubień",
+  "stop_ids": [
+   "DK91-205",
+   "DK91-206"
+  ]
+ },
+ "lucmierz-las-lucmierz": {
+  "lat": 51.882256,
+  "lon": 19.387673,
+  "name": "Lućmierz, Las Lućmierz",
+  "stop_ids": [
+   "3122",
+   "3123"
+  ]
+ },
+ "ludwikow": {
+  "lat": 51.926886,
+  "lon": 20.137009,
+  "name": "Ludwików",
+  "stop_ids": [
+   "1303E_021",
+   "1303E_022"
+  ]
+ },
+ "lutomiersk-3-maja-kilinskiego": {
+  "lat": 51.75755,
+  "lon": 19.221736,
+  "name": "Lutomiersk, 3 Maja-Kilińskiego",
+  "stop_ids": [
+   "4863"
+  ]
+ },
+ "lutomiersk-3-maja-moniuszki": {
+  "lat": 51.753136,
+  "lon": 19.212604,
+  "name": "Lutomiersk, 3 Maja-Moniuszki",
+  "stop_ids": [
+   "3733",
+   "3734"
+  ]
+ },
+ "lutomiersk-kilinskiego-klasztor": {
+  "lat": 51.758708,
+  "lon": 19.221549,
+  "name": "Lutomiersk, Kilińskiego-Klasztor",
+  "stop_ids": [
+   "4861"
+  ]
+ },
+ "lutomiersk-pl-jana-pawla-ii": {
+  "lat": 51.75507,
+  "lon": 19.211607,
+  "name": "Lutomiersk, pl. Jana Pawła II",
+  "stop_ids": [
+   "4862"
+  ]
+ },
+ "lwowek": {
+  "lat": 52.341487,
+  "lon": 19.772456,
+  "name": "Lwówek",
+  "stop_ids": [
+   "Sanniki_Lw"
+  ]
+ },
+ "lwowek-i": {
+  "lat": 52.333644,
+  "lon": 19.768628,
+  "name": "Lwówek I",
+  "stop_ids": [
+   "DW583-31",
+   "DW583-32"
+  ]
+ },
+ "lwowek-ii": {
+  "lat": 52.340183,
+  "lon": 19.772972,
+  "name": "Lwówek II",
+  "stop_ids": [
+   "DW583-34"
+  ]
+ },
+ "lyszkowice-gminna-urzad-gminy": {
+  "lat": 51.984278,
+  "lon": 19.909789,
+  "name": "Łyszkowice, Gminna-Urząd Gminy",
+  "stop_ids": [
+   "LSZK-01"
+  ]
+ },
+ "majkowice-nr-40": {
+  "lat": 51.16909,
+  "lon": 19.884704,
+  "name": "Majkowice nr 40",
+  "stop_ids": [
+   "RECN-03",
+   "RECN-04"
+  ]
+ },
+ "majstry-pos-nr-12": {
+  "lat": 51.112852,
+  "lon": 19.879052,
+  "name": "Majstry, pos. nr 12",
+  "stop_ids": [
+   "DW742-42"
+  ]
+ },
+ "majstry-pos-nr-2": {
+  "lat": 51.114067,
+  "lon": 19.878925,
+  "name": "Majstry, pos. nr 2",
+  "stop_ids": [
+   "DW742-43"
+  ]
+ },
+ "makow-glowna-156": {
+  "lat": 51.945561,
+  "lon": 20.02475,
+  "name": "Maków, Główna 156",
+  "stop_ids": [
+   "1310E_011",
+   "1310E_012"
+  ]
+ },
+ "makow-glowna-urzad-gminy": {
+  "lat": 51.946761,
+  "lon": 20.050939,
+  "name": "Maków, Główna-Urząd Gminy",
+  "stop_ids": [
+   "1310E_013",
+   "1310E_014"
+  ]
+ },
+ "malewo": {
+  "lat": 52.16853,
+  "lon": 19.43506,
+  "name": "Malewo",
+  "stop_ids": [
+   "DW702-41",
+   "DW702-42"
+  ]
+ },
+ "marianow-rogowski": {
+  "lat": 51.812597,
+  "lon": 19.896336,
+  "name": "Marianów Rogowski",
+  "stop_ids": [
+   "BRZ-104",
+   "BRZ-105"
+  ]
+ },
+ "marianow-rogowski-2": {
+  "lat": 51.806743,
+  "lon": 19.895294,
+  "name": "Marianów Rogowski",
+  "stop_ids": [
+   "DK72-011",
+   "DK72-012"
+  ]
+ },
+ "mianow": {
+  "lat": 51.819698,
+  "lon": 19.041388,
+  "name": "Mianów",
+  "stop_ids": [
+   "LUT-15"
+  ]
+ },
+ "michalowka-ii": {
+  "lat": 52.096386,
+  "lon": 19.481657,
+  "name": "Michałówka II",
+  "stop_ids": [
+   "DW702-29",
+   "DW702-30"
+  ]
+ },
+ "michowice": {
+  "lat": 51.826965,
+  "lon": 20.100829,
+  "name": "Michowice",
+  "stop_ids": [
+   "1303E_007",
+   "1303E_008"
+  ]
+ },
+ "miroslawice-ii": {
+  "lat": 51.758944,
+  "lon": 19.241014,
+  "name": "Mirosławice II",
+  "stop_ids": [
+   "3090",
+   "3093"
+  ]
+ },
+ "mlogoszyn": {
+  "lat": 52.142987,
+  "lon": 19.474875,
+  "name": "Młogoszyn",
+  "stop_ids": [
+   "2112E_001",
+   "DW702-37",
+   "DW702-38"
+  ]
+ },
+ "model-i": {
+  "lat": 52.28967,
+  "lon": 19.707831,
+  "name": "Model I",
+  "stop_ids": [
+   "DW583-23",
+   "DW583-24"
+  ]
+ },
+ "model-ii": {
+  "lat": 52.298359,
+  "lon": 19.712084,
+  "name": "Model II",
+  "stop_ids": [
+   "DW583-25",
+   "DW583-26"
+  ]
+ },
+ "modlica": {
+  "lat": 51.633168,
+  "lon": 19.504801,
+  "name": "Modlica",
+  "stop_ids": [
+   "DK91-001",
+   "DK91-002"
+  ]
+ },
+ "mzurki": {
+  "lat": 51.421977,
+  "lon": 19.498897,
+  "name": "Mzurki",
+  "stop_ids": [
+   "DK74-209",
+   "DK74-210"
+  ]
+ },
+ "mzurki-2": {
+  "name": "Mzurki",
+  "stop_ids": [
+   "DK74-210"
+  ],
+  "zniknal": "2026-12-05"
+ },
+ "nagawki": {
+  "lat": 51.904758,
+  "lon": 19.777606,
+  "name": "Nagawki",
+  "stop_ids": [
+   "BRZ-027",
+   "BRZ-028"
+  ]
+ },
+ "nakielnica-36-sklep": {
+  "lat": 51.847246,
+  "lon": 19.268954,
+  "name": "Nakielnica, sklep",
+  "stop_ids": [
+   "nakielnica-36-sklep01-9luzd",
+   "nakielnica-36-sklep02-9m48o"
+  ]
+ },
+ "nakielnica-36-sklep-02": {
+  "lat": 51.84716,
+  "lon": 19.269054,
+  "name": "Nakielnica 36/sklep 02",
+  "stop_ids": [
+   "nakielnica-36-sklep02-9m48o"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "natolin": {
+  "lat": 51.79476,
+  "lon": 19.62605,
+  "name": "Natolin",
+  "stop_ids": [
+   "3437",
+   "3438"
+  ]
+ },
+ "niemglowy-sutek-za-mostem": {
+  "lat": 51.699199,
+  "lon": 20.370523,
+  "name": "Niemgłowy, Sutek za mostem",
+  "stop_ids": [
+   "DW707-15",
+   "DW707-16"
+  ]
+ },
+ "niesiecin-kreta": {
+  "lat": 51.7743,
+  "lon": 19.315043,
+  "name": "Niesięcin, Kręta",
+  "stop_ids": [
+   "3412"
+  ]
+ },
+ "niewiesz-las": {
+  "lat": 51.926085,
+  "lon": 18.866878,
+  "name": "Niewiesz las",
+  "stop_ids": [
+   "DK72-245",
+   "DK72-246"
+  ]
+ },
+ "niewiesz-skrzyzowanie": {
+  "lat": 51.930476,
+  "lon": 18.850902,
+  "name": "Niewiesz skrzyżowanie",
+  "stop_ids": [
+   "DK72-247",
+   "DK72-248"
+  ]
+ },
+ "niewiesz-skrzyzowanie-2": {
+  "name": "Niewiesz skrzyżowanie",
+  "stop_ids": [
+   "DK72-248"
+  ],
+  "zniknal": "2026-12-05"
+ },
+ "niwna-pos-nr-64": {
+  "lat": 51.80652,
+  "lon": 20.261208,
+  "name": "Niwna, pos. nr 64",
+  "stop_ids": [
+   "DW707-31"
+  ]
+ },
+ "niwna-sklep-spozywczy": {
+  "lat": 51.805432,
+  "lon": 20.26049,
+  "name": "Niwna, sklep spożywczy",
+  "stop_ids": [
+   "DW707-30"
+  ]
+ },
+ "nowe-miasto-nad-pilica-pl-kosciuszki-d-a": {
+  "lat": 51.617176,
+  "lon": 20.583227,
+  "name": "Nowe Miasto nad Pilicą, Pl. Kościuszki D.A.",
+  "stop_ids": [
+   "NMP-001",
+   "NMP-002"
+  ]
+ },
+ "nowe-miasto-nad-pilica-tomaszowska-szpital": {
+  "lat": 51.617324,
+  "lon": 20.563632,
+  "name": "Nowe Miasto nad Pilicą, Tomaszowska-szpital",
+  "stop_ids": [
+   "NMP-003",
+   "NMP-004"
+  ]
+ },
+ "nowe-rowiska": {
+  "lat": 51.898708,
+  "lon": 20.125705,
+  "name": "Nowe Rowiska",
+  "stop_ids": [
+   "1303E_017",
+   "1303E_018"
+  ]
+ },
+ "nowinki": {
+  "lat": 51.199785,
+  "lon": 19.873808,
+  "name": "Nowinki",
+  "stop_ids": [
+   "RECN-15",
+   "RECN-16"
+  ]
+ },
+ "nowinki-7": {
+  "lat": 51.200391,
+  "lon": 19.886949,
+  "name": "Nowinki 7",
+  "stop_ids": [
+   "RECN-09",
+   "RECN-10"
+  ]
+ },
+ "nowinki-skrzyzowanie": {
+  "lat": 51.200541,
+  "lon": 19.865452,
+  "name": "Nowinki-skrzyżowanie",
+  "stop_ids": [
+   "DW742-26",
+   "DW742-27"
+  ]
+ },
+ "nowinki-skrzyzowanie-2": {
+  "lat": 51.203004,
+  "lon": 19.907853,
+  "name": "Nowinki skrzyżowanie",
+  "stop_ids": [
+   "RECN-11",
+   "RECN-12"
+  ]
+ },
+ "nowy-adamow-na-wys-dz-nr-32": {
+  "lat": 51.833938,
+  "lon": 19.240655,
+  "name": "Nowy Adamów na wys. dz. nr 32",
+  "stop_ids": [
+   "nowy-adamow-na-wys-dz-nr-3201-8llbo",
+   "nowy-adamow-na-wys-dz-nr-3202-8lgoy"
+  ]
+ },
+ "nowy-adamow-na-wys-dz-nr-32-02": {
+  "lat": 51.833836,
+  "lon": 19.24064,
+  "name": "Nowy Adamów na wys. dz. nr 32 02",
+  "stop_ids": [
+   "nowy-adamow-na-wys-dz-nr-3202-8lgoy"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "nowy-adamow-na-wys-dz-nr-45": {
+  "lat": 51.826633,
+  "lon": 19.237554,
+  "name": "Nowy Adamów na wys. dz. nr 45",
+  "stop_ids": [
+   "nowy-adamow-na-wys-dznr-4501-8hchl",
+   "nowy-adamow-na-wys-dznr-4502-8hqdo"
+  ]
+ },
+ "nowy-adamow-na-wys-dz-nr-45-02": {
+  "lat": 51.8268,
+  "lon": 19.237665,
+  "name": "Nowy Adamów na wys. dz.nr 45 02",
+  "stop_ids": [
+   "nowy-adamow-na-wys-dznr-4502-8hqdo"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "nowy-dwor-kompania-lesna": {
+  "lat": 51.867007,
+  "lon": 20.261228,
+  "name": "Nowy Dwór, Kompania Leśna",
+  "stop_ids": [
+   "DW707-41"
+  ]
+ },
+ "nowy-dwor-skrzyzowanie": {
+  "lat": 51.864643,
+  "lon": 20.263091,
+  "name": "Nowy Dwór-skrzyżowanie",
+  "stop_ids": [
+   "DW707-40"
+  ]
+ },
+ "nowy-kamien": {
+  "lat": 52.360585,
+  "lon": 19.726556,
+  "name": "Nowy Kamień",
+  "stop_ids": [
+   "GBN-004",
+   "GBN-005"
+  ]
+ },
+ "nowy-kaweczyn-pos-nr-9": {
+  "lat": 51.887051,
+  "lon": 20.242543,
+  "name": "Nowy Kawęczyn, pos. nr 9",
+  "stop_ids": [
+   "DW707-45"
+  ]
+ },
+ "nowy-kaweczyn-sklep": {
+  "lat": 51.885263,
+  "lon": 20.243896,
+  "name": "Nowy Kawęczyn, sklep",
+  "stop_ids": [
+   "DW707-44"
+  ]
+ },
+ "osiny": {
+  "lat": 51.936194,
+  "lon": 19.736556,
+  "name": "Osiny",
+  "stop_ids": [
+   "BRZ-033"
+  ]
+ },
+ "ozorkow-leczycka-gebicka": {
+  "lat": 51.970075,
+  "lon": 19.274254,
+  "name": "Ozorków, Łęczycka-Gębicka",
+  "stop_ids": [
+   "OZO-013"
+  ]
+ },
+ "ozorkow-leczycka-orzeszkowej": {
+  "lat": 51.96992,
+  "lon": 19.27482,
+  "name": "Ozorków, Łęczycka-Orzeszkowej",
+  "stop_ids": [
+   "OZO-014"
+  ]
+ },
+ "ozorkow-podlesna-zgierska": {
+  "lat": 51.952506,
+  "lon": 19.31292,
+  "name": "Ozorków, Podleśna-Zgierska",
+  "stop_ids": [
+   "OZO-004"
+  ]
+ },
+ "ozorkow-wyszynskiego-maszkowska": {
+  "lat": 51.960462,
+  "lon": 19.298051,
+  "name": "Ozorków, Wyszyńskiego-Maszkowska",
+  "stop_ids": [
+   "OZO-009",
+   "OZO-010"
+  ]
+ },
+ "ozorkow-wyszynskiego-rzeczna": {
+  "lat": 51.962321,
+  "lon": 19.293283,
+  "name": "Ozorków, Wyszyńskiego-Rzeczna",
+  "stop_ids": [
+   "OZO-011",
+   "OZO-012"
+  ]
+ },
+ "ozorkow-zgierska-cmentarna": {
+  "lat": 51.955531,
+  "lon": 19.307315,
+  "name": "Ozorków, Zgierska-Cmentarna",
+  "stop_ids": [
+   "OZO-008"
+  ]
+ },
+ "ozorkow-zgierska-partyzantow": {
+  "lat": 51.956304,
+  "lon": 19.306242,
+  "name": "Ozorków, Zgierska-Partyzantów",
+  "stop_ids": [
+   "OZO-007"
+  ]
+ },
+ "ozorkow-zgierska-podlesna": {
+  "lat": 51.95213,
+  "lon": 19.313182,
+  "name": "Ozorków, Zgierska-Podleśna",
+  "stop_ids": [
+   "OZO-005"
+  ]
+ },
+ "pabianice-kilinskiego-cmentarz": {
+  "lat": 51.655284,
+  "lon": 19.357421,
+  "name": "Pabianice, Kilińskiego-cmentarz",
+  "stop_ids": [
+   "PAB-261"
+  ]
+ },
+ "pabianice-kilinskiego-sdh": {
+  "lat": 51.663686,
+  "lon": 19.354525,
+  "name": "Pabianice, Kilińskiego-SDH",
+  "stop_ids": [
+   "PAB-130"
+  ]
+ },
+ "pabianice-kilinskiego-stadion": {
+  "lat": 51.656208,
+  "lon": 19.357134,
+  "name": "Pabianice, Kilińskiego-stadion",
+  "stop_ids": [
+   "PAB-278"
+  ]
+ },
+ "pabianice-kilinskiego-zamkowa": {
+  "lat": 51.663664,
+  "lon": 19.354845,
+  "name": "Pabianice, Kilińskiego-Zamkowa",
+  "stop_ids": [
+   "PAB-111"
+  ]
+ },
+ "pabianice-lutomierska-zajezdnia-mzk": {
+  "lat": 51.6763,
+  "lon": 19.33847,
+  "name": "Pabianice, Lutomierska-Zajezdnia MZK",
+  "stop_ids": [
+   "PAB-458"
+  ]
+ },
+ "pabianice-partyzancka-konstantynowska-nz": {
+  "lat": 51.668982,
+  "lon": 19.367878,
+  "name": "Pabianice, Partyzancka-Konstantynowska",
+  "stop_ids": [
+   "PAB-282"
+  ]
+ },
+ "pabianice-partyzancka-lumileds-nz": {
+  "lat": 51.669191,
+  "lon": 19.36667,
+  "name": "Pabianice, Partyzancka-Lumileds",
+  "stop_ids": [
+   "PAB-128"
+  ]
+ },
+ "pabianice-partyzancka-lutomierska": {
+  "lat": 51.669523,
+  "lon": 19.344966,
+  "name": "Pabianice, Partyzancka-Lutomierska",
+  "stop_ids": [
+   "PAB-145"
+  ]
+ },
+ "pabianice-partyzancka-prosta": {
+  "lat": 51.669764,
+  "lon": 19.346024,
+  "name": "Pabianice, Partyzancka-Prosta",
+  "stop_ids": [
+   "PAB-157"
+  ]
+ },
+ "pabianice-sw-jana-partyzancka": {
+  "lat": 51.668785,
+  "lon": 19.355182,
+  "name": "Pabianice, Św. Jana-Partyzancka",
+  "stop_ids": [
+   "PAB-129"
+  ]
+ },
+ "pabianice-sw-jana-zs-nr-2": {
+  "lat": 51.669094,
+  "lon": 19.35541,
+  "name": "Pabianice, Św. Jana-ZS nr 2",
+  "stop_ids": [
+   "PAB-112"
+  ]
+ },
+ "pabianice-wspolna-lukowa": {
+  "lat": 51.668433,
+  "lon": 19.316234,
+  "name": "Pabianice, Wspólna-Łukowa",
+  "stop_ids": [
+   "PAB-241",
+   "PAB-459"
+  ]
+ },
+ "pabianice-zajezdnia-mzk": {
+  "lat": 51.67726,
+  "lon": 19.33797,
+  "name": "Pabianice, Zajezdnia MZK",
+  "stop_ids": [
+   "PAB-456"
+  ]
+ },
+ "pabianice-zamkowa-konopnickiej": {
+  "lat": 51.664869,
+  "lon": 19.340298,
+  "name": "Pabianice, Zamkowa-Konopnickiej",
+  "stop_ids": [
+   "PAB-516"
+  ]
+ },
+ "pabianice-zamkowa-kosciuszki": {
+  "lat": 51.664304,
+  "lon": 19.352581,
+  "name": "Pabianice, Zamkowa-Kościuszki",
+  "stop_ids": [
+   "PAB-500"
+  ]
+ },
+ "pabianice-zamkowa-staszewskiego": {
+  "lat": 51.665011,
+  "lon": 19.341741,
+  "name": "Pabianice, Zamkowa-Staszewskiego",
+  "stop_ids": [
+   "PAB-515"
+  ]
+ },
+ "pacyna": {
+  "lat": 52.304116,
+  "lon": 19.708703,
+  "name": "Pacyna",
+  "stop_ids": [
+   "PACY-01",
+   "PACY-02"
+  ]
+ },
+ "pacyna-szkola": {
+  "lat": 52.305628,
+  "lon": 19.713333,
+  "name": "Pacyna szkoła",
+  "stop_ids": [
+   "PACY-03",
+   "PACY-04"
+  ]
+ },
+ "panaszew": {
+  "lat": 51.881023,
+  "lon": 19.02781,
+  "name": "Panaszew",
+  "stop_ids": [
+   "DK72-227",
+   "DK72-228"
+  ]
+ },
+ "paprotnia": {
+  "lat": 51.804335,
+  "lon": 19.69334,
+  "name": "Paprotnia",
+  "stop_ids": [
+   "3407",
+   "3408"
+  ]
+ },
+ "paradyz-konecka-bs": {
+  "lat": 51.305482,
+  "lon": 20.115213,
+  "name": "Paradyż, Konecka BS",
+  "stop_ids": [
+   "DK74-037",
+   "DK74-038"
+  ]
+ },
+ "paskrzyn-pos-nr-62": {
+  "lat": 51.228619,
+  "lon": 19.887119,
+  "name": "Paskrzyn, pos. nr 62",
+  "stop_ids": [
+   "DW742-22"
+  ]
+ },
+ "paskrzyn-pos-nr-63": {
+  "lat": 51.228351,
+  "lon": 19.886972,
+  "name": "Paskrzyn, pos. nr 63",
+  "stop_ids": [
+   "DW742-23"
+  ]
+ },
+ "pawlikowice-cmentarz-nz": {
+  "lat": 51.61414,
+  "lon": 19.36094,
+  "name": "Pawlikowice-cmentarz",
+  "stop_ids": [
+   "PAB-270",
+   "PAB-284"
+  ]
+ },
+ "pawlikowice-i-krzyzowka": {
+  "lat": 51.613974,
+  "lon": 19.339449,
+  "name": "Pawlikowice I – krzyżówka",
+  "stop_ids": [
+   "PAB-921",
+   "PAB-922"
+  ]
+ },
+ "pawlikowice-i-nr-68": {
+  "lat": 51.613878,
+  "lon": 19.327691,
+  "name": "Pawlikowice I – nr 68",
+  "stop_ids": [
+   "PAB-923",
+   "PAB-924"
+  ]
+ },
+ "pawlikowice-i-ogrody-dzialkowe": {
+  "lat": 51.613889,
+  "lon": 19.32159,
+  "name": "Pawlikowice I – ogrody działkowe",
+  "stop_ids": [
+   "PAB-925",
+   "PAB-926"
+  ]
+ },
+ "pawlikowice-ii-kosciol": {
+  "lat": 51.606386,
+  "lon": 19.357882,
+  "name": "Pawlikowice II – kościół",
+  "stop_ids": [
+   "PAB-933",
+   "PAB-934"
+  ]
+ },
+ "pawlikowice-ii-krzyzowka": {
+  "lat": 51.605577,
+  "lon": 19.33956,
+  "name": "Pawlikowice II – krzyżówka",
+  "stop_ids": [
+   "PAB-929",
+   "PAB-930"
+  ]
+ },
+ "pawlikowice-ii-mini-market": {
+  "lat": 51.605469,
+  "lon": 19.333608,
+  "name": "Pawlikowice II – Mini Market",
+  "stop_ids": [
+   "PAB-927",
+   "PAB-928"
+  ]
+ },
+ "pawlikowice-ii-szkola": {
+  "lat": 51.605791,
+  "lon": 19.350568,
+  "name": "Pawlikowice II – szkoła",
+  "stop_ids": [
+   "PAB-931",
+   "PAB-932"
+  ]
+ },
+ "peclawice": {
+  "lat": 52.124795,
+  "lon": 19.48742,
+  "name": "Pęcławice",
+  "stop_ids": [
+   "DW702-35",
+   "DW702-36"
+  ]
+ },
+ "petrykozy-osrodek-zdrowia": {
+  "lat": 51.684211,
+  "lon": 19.317315,
+  "name": "Petrykozy - Ośrodek Zdrowia",
+  "stop_ids": [
+   "PAB-915",
+   "PAB-916"
+  ]
+ },
+ "piatek-rynek": {
+  "lat": 52.068963,
+  "lon": 19.480193,
+  "name": "Piątek rynek",
+  "stop_ids": [
+   "702-703-PT"
+  ]
+ },
+ "piekary": {
+  "lat": 52.086424,
+  "lon": 19.479637,
+  "name": "Piekary",
+  "stop_ids": [
+   "DW702-27",
+   "DW702-28"
+  ]
+ },
+ "piotrkow-trybunalski-armii-krajowej-pilsudskiego": {
+  "lat": 51.406855,
+  "lon": 19.67669,
+  "name": "Piotrków Trybunalski, Armii Krajowej-Piłsudskiego",
+  "stop_ids": [
+   "PT-7"
+  ]
+ },
+ "piotrkow-trybunalski-armii-krajowej-polna": {
+  "lat": 51.413994,
+  "lon": 19.677698,
+  "name": "Piotrków Trybunalski, Armii Krajowej-Polna",
+  "stop_ids": [
+   "PT-10"
+  ]
+ },
+ "piotrkow-trybunalski-armii-krajowej-szkolna": {
+  "lat": 51.411936,
+  "lon": 19.67742,
+  "name": "Piotrków Trybunalski, Armii Krajowej-Szkolna",
+  "stop_ids": [
+   "PT-5"
+  ]
+ },
+ "piotrkow-trybunalski-armii-krajowej-wojska-polskiego": {
+  "lat": 51.415017,
+  "lon": 19.678972,
+  "name": "Piotrków Trybunalski, Armii Krajowej-Wojska Polskiego",
+  "stop_ids": [
+   "PT-12"
+  ]
+ },
+ "piotrkow-trybunalski-kopernika-pl-niepodleglosci": {
+  "lat": 51.406706,
+  "lon": 19.694398,
+  "name": "Piotrków Trybunalski, Kopernika-Pl. Niepodległości",
+  "stop_ids": [
+   "PT-15",
+   "PT-16"
+  ]
+ },
+ "piotrkow-trybunalski-lodzka-cala": {
+  "lat": 51.438163,
+  "lon": 19.668101,
+  "name": "Piotrków Trybunalski, Łódzka-Cała",
+  "stop_ids": [
+   "PT-66",
+   "PT-67"
+  ]
+ },
+ "piotrkow-trybunalski-lodzka-osiedle": {
+  "lat": 51.42094,
+  "lon": 19.675982,
+  "name": "Piotrków Trybunalski, Łódzka-Osiedle",
+  "stop_ids": [
+   "PT-72",
+   "PT-74"
+  ]
+ },
+ "piotrkow-trybunalski-pl-litewski": {
+  "lat": 51.410219,
+  "lon": 19.704456,
+  "name": "Piotrków Trybunalski, Plac Litewski",
+  "stop_ids": [
+   "PT-88"
+  ]
+ },
+ "piotrkow-trybunalski-powiatowe-centrum-przesiadkowe": {
+  "lat": 51.410252,
+  "lon": 19.686013,
+  "name": "Piotrków Trybunalski, Powiatowe Centrum Przesiadkowe",
+  "stop_ids": [
+   "PT-PCP"
+  ]
+ },
+ "piotrkow-trybunalski-rakowska-szpital": {
+  "lat": 51.419403,
+  "lon": 19.71301,
+  "name": "Piotrków Trybunalski, Rakowska-Szpital",
+  "stop_ids": [
+   "PT-103",
+   "PT-104"
+  ]
+ },
+ "piotrkow-trybunalski-sikorskiego-armii-krajowej": {
+  "lat": 51.405952,
+  "lon": 19.674942,
+  "name": "Piotrków Trybunalski, Sikorskiego-Armii Krajowej",
+  "stop_ids": [
+   "PT-210"
+  ]
+ },
+ "piotrkow-trybunalski-sikorskiego-centrum-handlowe": {
+  "lat": 51.405195,
+  "lon": 19.661828,
+  "name": "Piotrków Trybunalski, Sikorskiego-Centrum Handlowe",
+  "stop_ids": [
+   "PT-249",
+   "PT-250"
+  ]
+ },
+ "piotrkow-trybunalski-sikorskiego-concordii": {
+  "lat": 51.406314,
+  "lon": 19.654211,
+  "name": "Piotrków Trybunalski, Sikorskiego-Concordii",
+  "stop_ids": [
+   "PT-211"
+  ]
+ },
+ "piotrkow-trybunalski-sikorskiego-kostromska": {
+  "lat": 51.404768,
+  "lon": 19.666231,
+  "name": "Piotrków Trybunalski, Sikorskiego-Kostromska",
+  "stop_ids": [
+   "PT-248"
+  ]
+ },
+ "piotrkow-trybunalski-sikorskiego-zawodzie": {
+  "lat": 51.408495,
+  "lon": 19.641927,
+  "name": "Piotrków Trybunalski, Sikorskiego-Zawodzie",
+  "stop_ids": [
+   "PT-24"
+  ]
+ },
+ "piotrkow-trybunalski-sulejowska-wlokiennicza": {
+  "lat": 51.403439,
+  "lon": 19.721097,
+  "name": "Piotrków Trybunalski, Sulejowska-Włókiennicza",
+  "stop_ids": [
+   "PT-141",
+   "PT-142"
+  ]
+ },
+ "piotrkow-trybunalski-sulejowska-wyzwolenia": {
+  "lat": 51.405166,
+  "lon": 19.706266,
+  "name": "Piotrków Trybunalski, Sulejowska-Wyzwolenia",
+  "stop_ids": [
+   "PT-143",
+   "PT-144"
+  ]
+ },
+ "piotrkow-trybunalski-wojska-polskiego-cmentarna": {
+  "lat": 51.410284,
+  "lon": 19.693215,
+  "name": "Piotrków Trybunalski, Wojska Polskiego-Cmentarna",
+  "stop_ids": [
+   "PT-168"
+  ]
+ },
+ "piotrkow-trybunalski-wojska-polskiego-skwer-rawity": {
+  "lat": 51.414125,
+  "lon": 19.679991,
+  "name": "Piotrków Trybunalski, Wojska Polskiego-Skwer Rawity",
+  "stop_ids": [
+   "PT-171"
+  ]
+ },
+ "piotrkow-trybunalski-wolborska-geodezyjna": {
+  "lat": 51.412304,
+  "lon": 19.707316,
+  "name": "Piotrków Trybunalski, Wolborska-Geodezyjna",
+  "stop_ids": [
+   "PT-177"
+  ]
+ },
+ "pocwiardowka-skrzyzowanie": {
+  "lat": 51.86518,
+  "lon": 19.711672,
+  "name": "Poćwiardówka-skrzyżowanie",
+  "stop_ids": [
+   "DW708-14",
+   "DW708-15"
+  ]
+ },
+ "poddebice-kaliska": {
+  "lat": 51.891567,
+  "lon": 18.949643,
+  "name": "Poddębice, Kaliska",
+  "stop_ids": [
+   "DK72-235",
+   "DK72-236"
+  ]
+ },
+ "poddebice-lesna": {
+  "lat": 51.889604,
+  "lon": 18.9807,
+  "name": "Poddębice, Leśna",
+  "stop_ids": [
+   "DK72-231",
+   "DK72-232"
+  ]
+ },
+ "poddebice-lesna-2": {
+  "lat": 51.890161,
+  "lon": 18.977335,
+  "name": "Poddębice, Leśna",
+  "stop_ids": [
+   "DK72-232"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "poddebice-ul-leczycka-rondo-sklep-mrowka": {
+  "lat": 51.898259,
+  "lon": 18.960971,
+  "name": "Poddębice, ul. Łęczycka-rondo (sklep Mrówka)",
+  "stop_ids": [
+   "DW703-07"
+  ]
+ },
+ "poddebice-zielona-polna": {
+  "lat": 51.888459,
+  "lon": 18.95901,
+  "name": "Poddębice, Zielona/Polna",
+  "stop_ids": [
+   "PDD-003"
+  ]
+ },
+ "poddebice-zielona-wspolna": {
+  "lat": 51.889166,
+  "lon": 18.959043,
+  "name": "Poddębice, Zielona/Wspólna",
+  "stop_ids": [
+   "PDD-002"
+  ]
+ },
+ "poddebice-zielona-zajezdnia": {
+  "lat": 51.885769,
+  "lon": 18.959802,
+  "name": "Poddębice, Zielona/Zajezdnia",
+  "stop_ids": [
+   "PDD-001"
+  ]
+ },
+ "podgaj": {
+  "lat": 51.322636,
+  "lon": 20.047281,
+  "name": "Podgaj",
+  "stop_ids": [
+   "DK74-029",
+   "DK74-030"
+  ]
+ },
+ "podole": {
+  "lat": 51.889544,
+  "lon": 19.493789,
+  "name": "Podole",
+  "stop_ids": [
+   "ZGR-524",
+   "ZGR-525"
+  ]
+ },
+ "podstola": {
+  "lat": 51.519585,
+  "lon": 19.402478,
+  "name": "Podstoła",
+  "stop_ids": [
+   "DW485-20",
+   "DW485-21"
+  ]
+ },
+ "polichno": {
+  "lat": 51.473227,
+  "lon": 19.800977,
+  "name": "Polichno",
+  "stop_ids": [
+   "S8-TP-03",
+   "S8-TP-04"
+  ]
+ },
+ "popielawy": {
+  "lat": 51.617714,
+  "lon": 19.846332,
+  "name": "Popielawy",
+  "stop_ids": [
+   "DW713-25",
+   "DW713-26"
+  ]
+ },
+ "porszewice-las": {
+  "lat": 51.720362,
+  "lon": 19.297331,
+  "name": "Porszewice, Las",
+  "stop_ids": [
+   "DW475-06"
+  ]
+ },
+ "porszewice-pos-nr-10": {
+  "lat": 51.714411,
+  "lon": 19.291441,
+  "name": "Porszewice, pos. nr 9/10",
+  "stop_ids": [
+   "DW475-07",
+   "DW475-08"
+  ]
+ },
+ "porszewice-pos-nr-10-2": {
+  "lat": 51.714548,
+  "lon": 19.291667,
+  "name": "Porszewice, pos. nr 10",
+  "stop_ids": [
+   "DW475-08"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "porszewice-pos-nr-23": {
+  "lat": 51.719826,
+  "lon": 19.296941,
+  "name": "Porszewice, pos. nr 23",
+  "stop_ids": [
+   "DW475-05"
+  ]
+ },
+ "porszewice-pos-nr-9": {
+  "lat": 51.714274,
+  "lon": 19.291215,
+  "name": "Porszewice, pos. nr 9",
+  "stop_ids": [
+   "DW475-07"
+  ],
+  "zniknal": "2026-12-06"
+ },
+ "posada-pos-nr-2": {
+  "lat": 51.695618,
+  "lon": 19.564445,
+  "name": "Posada",
+  "stop_ids": [
+   "DW714-01",
+   "DW714-02"
+  ]
+ },
+ "posada-pos-nr-2-2": {
+  "lat": 51.69527,
+  "lon": 19.564932,
+  "name": "Posada, pos. nr 2",
+  "stop_ids": [
+   "DW714-02"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "posada-skrzyzowanie": {
+  "lat": 51.695966,
+  "lon": 19.563957,
+  "name": "Posada-skrzyżowanie",
+  "stop_ids": [
+   "DW714-01"
+  ],
+  "zniknal": "2026-12-06"
+ },
+ "praga": {
+  "lat": 51.887335,
+  "lon": 18.937275,
+  "name": "Praga",
+  "stop_ids": [
+   "DK72-237",
+   "DK72-238",
+   "PDD-103",
+   "PDD-104"
+  ]
+ },
+ "prawda-1": {
+  "lat": 51.631566,
+  "lon": 19.437852,
+  "name": "Prawda 1",
+  "stop_ids": [
+   "3303E-33-N",
+   "3303E-33-S"
+  ]
+ },
+ "prawda-krancowka": {
+  "lat": 51.640371,
+  "lon": 19.43523,
+  "name": "Prawda Krańcówka",
+  "stop_ids": [
+   "106409E-08"
+  ]
+ },
+ "prawda-osp": {
+  "lat": 51.628159,
+  "lon": 19.446208,
+  "name": "Prawda OSP",
+  "stop_ids": [
+   "3303E-32-N",
+   "3303E-32-S"
+  ]
+ },
+ "prawda-rydzynki": {
+  "lat": 51.630424,
+  "lon": 19.452558,
+  "name": "Prawda Rydzynki",
+  "stop_ids": [
+   "2913E-30-E",
+   "2913E-30-W"
+  ]
+ },
+ "prawda-skrzyzowanie": {
+  "lat": 51.626928,
+  "lon": 19.450578,
+  "name": "Prawda skrzyżowanie",
+  "stop_ids": [
+   "2913E-31-E",
+   "2913E-31-W"
+  ]
+ },
+ "prawecice": {
+  "lat": 51.854745,
+  "lon": 19.162439,
+  "name": "Prawęcice",
+  "stop_ids": [
+   "DK72-213",
+   "DK72-214"
+  ]
+ },
+ "proszenie": {
+  "lat": 51.460104,
+  "lon": 19.780705,
+  "name": "Proszenie",
+  "stop_ids": [
+   "S8-TP-01",
+   "S8-TP-02"
+  ]
+ },
+ "prusinowice": {
+  "lat": 51.719693,
+  "lon": 19.262957,
+  "name": "Prusinowice",
+  "stop_ids": [
+   "LUT-47",
+   "LUT-48"
+  ]
+ },
+ "prusinowice-47": {
+  "lat": 51.725211,
+  "lon": 19.268197,
+  "name": "Prusinowice 47",
+  "stop_ids": [
+   "LUT-49",
+   "LUT-50"
+  ]
+ },
+ "prusinowice-osp": {
+  "lat": 51.724371,
+  "lon": 19.250598,
+  "name": "Prusinowice OSP",
+  "stop_ids": [
+   "LUT-45",
+   "LUT-46"
+  ]
+ },
+ "prusinowiczki-legendzin": {
+  "lat": 51.733686,
+  "lon": 19.238104,
+  "name": "Prusinowiczki-Legendzin",
+  "stop_ids": [
+   "LUT-41",
+   "LUT-42"
+  ]
+ },
+ "prusinowiczki-zalew": {
+  "lat": 51.728083,
+  "lon": 19.245022,
+  "name": "Prusinowiczki-Zalew",
+  "stop_ids": [
+   "LUT-43",
+   "LUT-44"
+  ]
+ },
+ "prusy": {
+  "lat": 51.808266,
+  "lon": 20.089971,
+  "name": "Prusy",
+  "stop_ids": [
+   "1303E_003",
+   "1303E_004"
+  ]
+ },
+ "przeclaw": {
+  "lat": 51.8014,
+  "lon": 19.794828,
+  "name": "Przecław",
+  "stop_ids": [
+   "DK72-003",
+   "DK72-004"
+  ]
+ },
+ "przedborz-krakowska-dh-rynek": {
+  "lat": 51.086958,
+  "lon": 19.873181,
+  "name": "Przedbórz, Krakowska-DH/rynek",
+  "stop_ids": [
+   "DW742-46"
+  ]
+ },
+ "przekora": {
+  "lat": 51.877418,
+  "lon": 19.047366,
+  "name": "Przekora",
+  "stop_ids": [
+   "DK72-225",
+   "DK72-226"
+  ]
+ },
+ "przekora-2": {
+  "name": "Przekora",
+  "stop_ids": [
+   "DK72-226"
+  ],
+  "zniknal": "2026-12-05"
+ },
+ "przyglow-centrum": {
+  "lat": 51.375773,
+  "lon": 19.821005,
+  "name": "Przygłów Centrum",
+  "stop_ids": [
+   "DK74-007",
+   "DK74-008"
+  ]
+ },
+ "przyglow-las": {
+  "lat": 51.363391,
+  "lon": 19.856219,
+  "name": "Przygłów Las",
+  "stop_ids": [
+   "DK74-009"
+  ]
+ },
+ "przyglow-las-2": {
+  "lat": 51.371996,
+  "lon": 19.831126,
+  "name": "Przygłów Las",
+  "stop_ids": [
+   "DK74-010"
+  ]
+ },
+ "przyglow-rolnicza": {
+  "lat": 51.381546,
+  "lon": 19.802309,
+  "name": "Przygłów, Rolnicza",
+  "stop_ids": [
+   "DK74-005",
+   "DK74-006"
+  ]
+ },
+ "przyglow-skrzyzowanie-z-dk74": {
+  "lat": 51.374795,
+  "lon": 19.820902,
+  "name": "Przygłów, skrzyżowanie z DK74",
+  "stop_ids": [
+   "DW742-01"
+  ]
+ },
+ "pszczonow": {
+  "lat": 51.963735,
+  "lon": 19.954641,
+  "name": "Pszczonów",
+  "stop_ids": [
+   "1310E_003",
+   "1310E_004"
+  ]
+ },
+ "puczniew": {
+  "lat": 51.784115,
+  "lon": 19.085335,
+  "name": "Puczniew",
+  "stop_ids": [
+   "LUT-09",
+   "LUT-10"
+  ]
+ },
+ "puczniew-skrzyzowanie": {
+  "lat": 51.786939,
+  "lon": 19.064916,
+  "name": "Puczniew-skrzyżowanie",
+  "stop_ids": [
+   "LUT-11",
+   "LUT-12"
+  ]
+ },
+ "pukinin-szkola": {
+  "lat": 51.755761,
+  "lon": 20.292782,
+  "name": "Pukinin, szkoła",
+  "stop_ids": [
+   "DW707-23",
+   "DW707-24"
+  ]
+ },
+ "rabien-ab-morgowa": {
+  "lat": 51.78472,
+  "lon": 19.291763,
+  "name": "Rąbień AB, Morgowa",
+  "stop_ids": [
+   "rabien-ab-morgowa01-afaon"
+  ]
+ },
+ "rabien-ab-przyrodnicza-20-22": {
+  "lat": 51.78731,
+  "lon": 19.301138,
+  "name": "Rąbień AB, Przyrodnicza 20/22",
+  "stop_ids": [
+   "rabien-ab-przyrodnicza-20-2201-ar99d"
+  ]
+ },
+ "rabien-ab-przyrodnicza-25-27": {
+  "lat": 51.78722,
+  "lon": 19.300762,
+  "name": "Rąbień AB, Przyrodnicza 25/27",
+  "stop_ids": [
+   "rabien-ab-przyrodnicza-25-2701-aqvdc"
+  ]
+ },
+ "rabien-ab-przyrodnicza-54": {
+  "lat": 51.787014,
+  "lon": 19.294024,
+  "name": "Rąbień AB, Przyrodnicza 54",
+  "stop_ids": [
+   "rabien-ab-przyrodnicza-5401-ai4jy"
+  ]
+ },
+ "rabien-ab-przyrodnicza-65": {
+  "lat": 51.78688,
+  "lon": 19.293034,
+  "name": "Rąbień AB, Przyrodnicza 65",
+  "stop_ids": [
+   "rabien-ab-przyrodnicza-6501-agu99"
+  ]
+ },
+ "rabien-ab-wolska-przyrodnicza": {
+  "lat": 51.790524,
+  "lon": 19.311024,
+  "name": "Rąbień AB, Wolska-Przyrodnicza",
+  "stop_ids": [
+   "rabien-ab-wolska-przyrodnicza01-b3zm9"
+  ]
+ },
+ "rabien-slowianska-101": {
+  "lat": 51.790532,
+  "lon": 19.342914,
+  "name": "Rąbień, Słowiańska-Wysoka",
+  "stop_ids": [
+   "rabien-slowianska-1013490-c9ecy",
+   "rabien-slowianska-973491-c8mkx"
+  ]
+ },
+ "rabien-slowianska-154-156-szczecinska": {
+  "lat": 51.789989,
+  "lon": 19.353133,
+  "name": "Rąbień, Słowiańska-Szczecińska",
+  "stop_ids": [
+   "rabien-slowianska-154-156-szczecinska3492-cmiks",
+   "rabien-slowianska-sloneczna3493-clqss"
+  ]
+ },
+ "rabien-slowianska-50": {
+  "lat": 51.790059,
+  "lon": 19.33193,
+  "name": "Rąbień, Słowiańska-Szaraka",
+  "stop_ids": [
+   "rabien-slowianska-503489-bvdq4",
+   "rabien-slowianska-533488-buhbh"
+  ]
+ },
+ "rabien-slowianska-53": {
+  "lat": 51.790077,
+  "lon": 19.331598,
+  "name": "Rąbień Słowiańska 53 3488",
+  "stop_ids": [
+   "rabien-slowianska-533488-buhbh"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "rabien-slowianska-97-3491": {
+  "lat": 51.790504,
+  "lon": 19.342638,
+  "name": "Rąbień Słowiańska 97 3491",
+  "stop_ids": [
+   "rabien-slowianska-973491-c8mkx"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "rabien-slowianska-rondo-dk-71": {
+  "lat": 51.789595,
+  "lon": 19.322181,
+  "name": "Rąbień, Słowiańska-szkoła",
+  "stop_ids": [
+   "rabien-slowianska-rondo-dk-713487-bhvlz",
+   "rabien-slowianska-szkola3486-biwnd"
+  ]
+ },
+ "rabien-slowianska-sloneczna": {
+  "lat": 51.789978,
+  "lon": 19.352821,
+  "name": "Rąbień Słowiańska/Słoneczna 3493",
+  "stop_ids": [
+   "rabien-slowianska-sloneczna3493-clqss"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "rabien-slowianska-szkola": {
+  "lat": 51.78966,
+  "lon": 19.322582,
+  "name": "Rąbień Słowiańska (szkoła) 3486",
+  "stop_ids": [
+   "rabien-slowianska-szkola3486-biwnd"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "rabien-wolska-55": {
+  "lat": 51.795288,
+  "lon": 19.292349,
+  "name": "Rąbień, Wolska 55",
+  "stop_ids": [
+   "rabien-wolska-5501-afxwx"
+  ]
+ },
+ "rabien-wolska-74a": {
+  "lat": 51.795734,
+  "lon": 19.283846,
+  "name": "Rąbień, Wolska 74A",
+  "stop_ids": [
+   "rabien-wolska-74a01-a50ed"
+  ]
+ },
+ "rabien-wolska-hermana": {
+  "lat": 51.795353,
+  "lon": 19.293232,
+  "name": "Rąbień, Wolska-Hermana",
+  "stop_ids": [
+   "rabien-wolska-hermana01-ah3ky"
+  ]
+ },
+ "rabien-wolska-przylesie": {
+  "lat": 51.795654,
+  "lon": 19.28432,
+  "name": "Rąbień, Wolska-Przylesie",
+  "stop_ids": [
+   "rabien-wolska-przylesie01-a5njp"
+  ]
+ },
+ "radycza": {
+  "lat": 52.328969,
+  "lon": 19.729586,
+  "name": "Radycza",
+  "stop_ids": [
+   "PACY-05",
+   "PACY-06"
+  ]
+ },
+ "rakowiec": {
+  "lat": 52.260974,
+  "lon": 19.643208,
+  "name": "Rakowiec",
+  "stop_ids": [
+   "DW583-17",
+   "DW583-18"
+  ]
+ },
+ "rasy": {
+  "lat": 51.422704,
+  "lon": 19.381926,
+  "name": "Rasy",
+  "stop_ids": [
+   "DW485-38",
+   "DW485-39"
+  ]
+ },
+ "rawa-mazowiecka-jerozolimska": {
+  "lat": 51.767688,
+  "lon": 20.260071,
+  "name": "Rawa Mazowiecka, Jerozolimska",
+  "stop_ids": [
+   "RAWM-02",
+   "RAWM-03"
+  ]
+ },
+ "rawa-mazowiecka-kolejowa": {
+  "lat": 51.766855,
+  "lon": 20.246647,
+  "name": "Rawa Mazowiecka, Kolejowa",
+  "stop_ids": [
+   "RAWM-01"
+  ]
+ },
+ "rawicz": {
+  "lat": 51.482636,
+  "lon": 19.401963,
+  "name": "Rawicz",
+  "stop_ids": [
+   "DW485-26",
+   "DW485-27"
+  ]
+ },
+ "reczno-boisko": {
+  "lat": 51.195076,
+  "lon": 19.859004,
+  "name": "Ręczno-boisko",
+  "stop_ids": [
+   "DW742-28",
+   "DW742-29"
+  ]
+ },
+ "reczno-nr-115a": {
+  "lat": 51.190313,
+  "lon": 19.833542,
+  "name": "Ręczno nr 115A",
+  "stop_ids": [
+   "RECN-19"
+  ]
+ },
+ "reczno-nr-115a-2": {
+  "lat": 51.190158,
+  "lon": 19.852779,
+  "name": "Ręczno nr 115A",
+  "stop_ids": [
+   "RECN-20"
+  ]
+ },
+ "reczno-nr-25": {
+  "lat": 51.190113,
+  "lon": 19.852849,
+  "name": "Ręczno nr 25",
+  "stop_ids": [
+   "RECN-17",
+   "RECN-18"
+  ]
+ },
+ "reczno-szkola": {
+  "lat": 51.189495,
+  "lon": 19.854005,
+  "name": "Ręczno-szkoła",
+  "stop_ids": [
+   "DW742-30",
+   "DW742-31"
+  ]
+ },
+ "rekoraj": {
+  "lat": 51.510864,
+  "lon": 19.639097,
+  "name": "Rękoraj",
+  "stop_ids": [
+   "DK91-018",
+   "DK91-019"
+  ]
+ },
+ "rekoraj-2": {
+  "lat": 51.50575,
+  "lon": 19.641649,
+  "name": "Rękoraj",
+  "stop_ids": [
+   "DK91-020",
+   "DK91-021"
+  ]
+ },
+ "rodrysin": {
+  "lat": 51.89296,
+  "lon": 18.929599,
+  "name": "Rodrysin",
+  "stop_ids": [
+   "DK72-239",
+   "DK72-240"
+  ]
+ },
+ "rogaszyn": {
+  "lat": 52.105798,
+  "lon": 19.483555,
+  "name": "Rogaszyn",
+  "stop_ids": [
+   "DW702-31",
+   "DW702-32"
+  ]
+ },
+ "rogow-dworzec-pkp": {
+  "lat": 51.817876,
+  "lon": 19.88675,
+  "name": "Rogów, Dworzec PKP",
+  "stop_ids": [
+   "BRZ-100",
+   "BRZ-101"
+  ]
+ },
+ "rogow-pgr": {
+  "lat": 51.80739,
+  "lon": 19.852761,
+  "name": "Rogów PGR",
+  "stop_ids": [
+   "DK72-007",
+   "DK72-008"
+  ]
+ },
+ "rogow-przejazd": {
+  "lat": 51.806657,
+  "lon": 19.875451,
+  "name": "Rogów Przejazd",
+  "stop_ids": [
+   "DK72-009",
+   "DK72-010"
+  ]
+ },
+ "rogow-strazacka": {
+  "lat": 51.817554,
+  "lon": 19.897019,
+  "name": "Rogów, Strażacka",
+  "stop_ids": [
+   "BRZ-102",
+   "BRZ-103"
+  ]
+ },
+ "rogozno": {
+  "lat": 51.97692,
+  "lon": 19.449338,
+  "name": "Rogóźno",
+  "stop_ids": [
+   "DW702-17",
+   "DW702-18"
+  ]
+ },
+ "rogozno-kapliczka": {
+  "lat": 51.976152,
+  "lon": 19.457127,
+  "name": "Rogóźno, kapliczka",
+  "stop_ids": [
+   "ZGR-606",
+   "ZGR-607"
+  ]
+ },
+ "rojna-kaczencowa-0959": {
+  "lat": 51.793625,
+  "lon": 19.385931,
+  "name": "Rojna/Kaczeńcowa 0959",
+  "stop_ids": [
+   "rojna-kaczencowa0959-dsb8h"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "rojna-rydzowa-0960": {
+  "lat": 51.794662,
+  "lon": 19.375109,
+  "name": "Rojna/Rydzowa 0960",
+  "stop_ids": [
+   "rojna-rydzowa0960-def8q"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "rojna-wici-0961": {
+  "lat": 51.79495,
+  "lon": 19.37156,
+  "name": "Rojna/Wici 0961",
+  "stop_ids": [
+   "rojna-wici0961-d9x7i"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "rojna-wiernej-rzeki-1311": {
+  "lat": 51.7938,
+  "lon": 19.37997,
+  "name": "Rojna/Wiernej Rzeki 1311",
+  "stop_ids": [
+   "rojna-wiernej-rzeki1311-dkq36"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "rokiciny-kolonia-lodzka-brzezinska": {
+  "lat": 51.666229,
+  "lon": 19.775036,
+  "name": "Rokiciny Kolonia, Łódzka-Brzezińska",
+  "stop_ids": [
+   "DW713-19"
+  ]
+ },
+ "rokiciny-kolonia-lodzka-brzezinska-motyl": {
+  "lat": 51.666196,
+  "lon": 19.777241,
+  "name": "Rokiciny Kolonia, Łódzka-Brzezińska (MOTYL)",
+  "stop_ids": [
+   "DW713-20"
+  ]
+ },
+ "rokiciny-rondo": {
+  "lat": 51.650208,
+  "lon": 19.802097,
+  "name": "Rokiciny rondo",
+  "stop_ids": [
+   "DW713-21",
+   "DW713-22"
+  ]
+ },
+ "rokszyce": {
+  "lat": 51.413463,
+  "lon": 19.606496,
+  "name": "Rokszyce",
+  "stop_ids": [
+   "DK74-201",
+   "DK74-202"
+  ]
+ },
+ "rokszyce-2": {
+  "lat": 51.413771,
+  "lon": 19.602535,
+  "name": "Rokszyce",
+  "stop_ids": [
+   "DK74-202"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "romanow-p-o-d": {
+  "lat": 51.653334,
+  "lon": 19.587166,
+  "name": "Romanów P.O.D.",
+  "stop_ids": [
+   "2912E-2E",
+   "2912E-2W"
+  ]
+ },
+ "romanow-petla": {
+  "lat": 51.647278,
+  "lon": 19.5834,
+  "name": "Romanów Pętla",
+  "stop_ids": [
+   "2909E-9N",
+   "2909E-9S"
+  ]
+ },
+ "romanow-trakt": {
+  "lat": 51.659777,
+  "lon": 19.59019,
+  "name": "Romanów Trakt.",
+  "stop_ids": [
+   "2912E-1WE"
+  ]
+ },
+ "rosanow-dluga-1-maja": {
+  "lat": 51.901285,
+  "lon": 19.394084,
+  "name": "Rosanów, Długa-1 Maja",
+  "stop_ids": [
+   "ZGR-613"
+  ]
+ },
+ "rosanow-dluga-33": {
+  "lat": 51.896954,
+  "lon": 19.393134,
+  "name": "Rosanów, Długa 33",
+  "stop_ids": [
+   "ZGR-611",
+   "ZGR-612"
+  ]
+ },
+ "rosanow-dluga-barbary": {
+  "lat": 51.900381,
+  "lon": 19.393983,
+  "name": "Rosanów, Długa-Barbary",
+  "stop_ids": [
+   "ZGR-614"
+  ]
+ },
+ "rosanow-dluga-smutna": {
+  "lat": 51.911651,
+  "lon": 19.382527,
+  "name": "Rosanów, Długa-Smutna",
+  "stop_ids": [
+   "ZGR-515"
+  ]
+ },
+ "rosanow-dluga-stadion": {
+  "lat": 51.906292,
+  "lon": 19.395148,
+  "name": "Rosanów, Długa-Stadion",
+  "stop_ids": [
+   "ZGR-513",
+   "ZGR-514"
+  ]
+ },
+ "rosanow-dluga-szafirowa": {
+  "lat": 51.893691,
+  "lon": 19.393437,
+  "name": "Rosanów, Długa-Szafirowa",
+  "stop_ids": [
+   "ZGR-609",
+   "ZGR-610"
+  ]
+ },
+ "rozyca-glowna-104": {
+  "lat": 51.729795,
+  "lon": 19.766541,
+  "name": "Różyca, Główna 104",
+  "stop_ids": [
+   "2914E-13-N"
+  ]
+ },
+ "rozyca-glowna-43": {
+  "lat": 51.732075,
+  "lon": 19.758166,
+  "name": "Różyca, Główna 43",
+  "stop_ids": [
+   "2914E-14-S"
+  ]
+ },
+ "rozyca-glowna-93": {
+  "lat": 51.729348,
+  "lon": 19.767699,
+  "name": "Różyca, Główna 93",
+  "stop_ids": [
+   "2914E-13-S"
+  ]
+ },
+ "rozyca-zagajnikowa-spokojna": {
+  "lat": 51.735487,
+  "lon": 19.784982,
+  "name": "Różyca, Zagajnikowa-Spokojna",
+  "stop_ids": [
+   "106259E-18-N",
+   "106259E-19-S"
+  ]
+ },
+ "ruda-bugaj-48": {
+  "lat": 51.833154,
+  "lon": 19.278368,
+  "name": "Ruda Bugaj 48",
+  "stop_ids": [
+   "ruda-bugaj-4801-9y7bf",
+   "ruda-bugaj-4802-9xy24"
+  ]
+ },
+ "ruda-bugaj-48-02": {
+  "lat": 51.833183,
+  "lon": 19.27827,
+  "name": "Ruda Bugaj 48 02",
+  "stop_ids": [
+   "ruda-bugaj-4802-9xy24"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "ruda-bugaj-na-wys-dz-nr-8-3": {
+  "lat": 51.845693,
+  "lon": 19.26119,
+  "name": "Ruda Bugaj na wys. dz. nr 8/3",
+  "stop_ids": [
+   "ruda-bugaj-na-wys-dz-nr-8-301-9bp88",
+   "ruda-bugaj-na-wys-dz-nr-8-302-9c7qy"
+  ]
+ },
+ "ruda-bugaj-na-wys-dz-nr-8-3-02": {
+  "lat": 51.845753,
+  "lon": 19.261374,
+  "name": "Ruda Bugaj na wys. dz. nr 8/3 02",
+  "stop_ids": [
+   "ruda-bugaj-na-wys-dz-nr-8-302-9c7qy"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "rybie": {
+  "lat": 52.156201,
+  "lon": 19.454516,
+  "name": "Rybie",
+  "stop_ids": [
+   "DW702-39",
+   "DW702-40"
+  ]
+ },
+ "rydzowa-lniana-0995": {
+  "lat": 51.79705,
+  "lon": 19.37519,
+  "name": "Rydzowa/Lniana 0995",
+  "stop_ids": [
+   "rydzowa-lniana0995-dejw3"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "rydzyny-biesaga": {
+  "lat": 51.610078,
+  "lon": 19.37753,
+  "name": "Rydzyny Biesaga",
+  "stop_ids": [
+   "PAB-935",
+   "PAB-936"
+  ]
+ },
+ "rydzyny-las-krancowka": {
+  "lat": 51.611476,
+  "lon": 19.415939,
+  "name": "Rydzyny – las (krańcówka)",
+  "stop_ids": [
+   "PAB-941"
+  ]
+ },
+ "rydzyny-sklep": {
+  "lat": 51.624256,
+  "lon": 19.399573,
+  "name": "Rydzyny – sklep",
+  "stop_ids": [
+   "PAB-939",
+   "PAB-940"
+  ]
+ },
+ "rydzyny-skrzyzowanie-na-jadwinin": {
+  "lat": 51.616332,
+  "lon": 19.385549,
+  "name": "Rydzyny – skrzyżowanie na Jadwinin",
+  "stop_ids": [
+   "PAB-937",
+   "PAB-938"
+  ]
+ },
+ "rzgow-grodziska-granica-miasta": {
+  "lat": 51.67024,
+  "lon": 19.512969,
+  "name": "Rzgów, Grodziska (granica miasta)",
+  "stop_ids": [
+   "2906E-05",
+   "2906E-06"
+  ]
+ },
+ "rzgow-grodziska-zielona": {
+  "lat": 51.665518,
+  "lon": 19.499502,
+  "name": "Rzgów, Grodziska-Zielona",
+  "stop_ids": [
+   "2906E-03",
+   "2906E-04"
+  ]
+ },
+ "rzgow-katowicka-babichy": {
+  "lat": 51.642743,
+  "lon": 19.494217,
+  "name": "Rzgów, Katowicka-Babichy",
+  "stop_ids": [
+   "DW488-01"
+  ]
+ },
+ "rzgow-katowicka-lodzka": {
+  "lat": 51.683172,
+  "lon": 19.476655,
+  "name": "Rzgów, Katowicka-Łódzka",
+  "stop_ids": [
+   "3421"
+  ]
+ },
+ "rzgow-katowicka-lodzka-2": {
+  "name": "Rzgów, Katowicka-Łódzka",
+  "stop_ids": [
+   "DW488-02"
+  ],
+  "zniknal": "2026-12-05"
+ },
+ "rzgow-pabianicka-51": {
+  "lat": 51.660753,
+  "lon": 19.479676,
+  "name": "Rzgów, Pabianicka 51/68",
+  "stop_ids": [
+   "2906E-01",
+   "2906E-02"
+  ]
+ },
+ "rzgow-pabianicka-68": {
+  "lat": 51.660692,
+  "lon": 19.478954,
+  "name": "Rzgów, Pabianicka 68",
+  "stop_ids": [
+   "2906E-02"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "rzgow-pabianicka-78": {
+  "lat": 51.661029,
+  "lon": 19.470007,
+  "name": "Rzgów, Pabianicka 78",
+  "stop_ids": [
+   "DK71-PAB78-N",
+   "DK71-PAB78-S"
+  ]
+ },
+ "rzgow-plac-500-lecia": {
+  "lat": 51.662703,
+  "lon": 19.490232,
+  "name": "Rzgów, Plac 500-lecia",
+  "stop_ids": [
+   "2906E-500",
+   "3321",
+   "3337"
+  ]
+ },
+ "rzgow-tuszynska-ch-ptak": {
+  "lat": 51.646862,
+  "lon": 19.493969,
+  "name": "Rzgów, Tuszyńska-CH PTAK",
+  "stop_ids": [
+   "3368",
+   "3384"
+  ]
+ },
+ "rzgow-tuszynska-kamienna": {
+  "lat": 51.656696,
+  "lon": 19.493021,
+  "name": "Rzgów, Tuszyńska-Kamienna",
+  "stop_ids": [
+   "3338",
+   "3339"
+  ]
+ },
+ "rzgow-tuszynska-rzemieslnicza": {
+  "lat": 51.651159,
+  "lon": 19.493513,
+  "name": "Rzgów, Tuszyńska-Rzemieślnicza",
+  "stop_ids": [
+   "2942E-26-E",
+   "3367"
+  ]
+ },
+ "sacin": {
+  "lat": 51.641444,
+  "lon": 20.562793,
+  "name": "Sacin",
+  "stop_ids": [
+   "NMP-109",
+   "NMP-110"
+  ]
+ },
+ "salkowszczyzna-skrzyzowanie": {
+  "lat": 51.267318,
+  "lon": 19.866595,
+  "name": "Salkowszczyzna-skrzyżowanie",
+  "stop_ids": [
+   "DW742-16",
+   "DW742-17"
+  ]
+ },
+ "sanborz-i-wierzchy": {
+  "lat": 51.676923,
+  "lon": 20.426612,
+  "name": "Sańbórz I-Wierzchy",
+  "stop_ids": [
+   "DW707-11",
+   "DW707-12"
+  ]
+ },
+ "sanborz-ii-wierzchy": {
+  "lat": 51.668412,
+  "lon": 20.438513,
+  "name": "Sańbórz II-Wierzchy",
+  "stop_ids": [
+   "DW707-09",
+   "DW707-10"
+  ]
+ },
+ "sangrodz": {
+  "lat": 51.579717,
+  "lon": 19.945445,
+  "name": "Sangrodz",
+  "stop_ids": [
+   "DW713-37",
+   "DW713-38"
+  ]
+ },
+ "sanie-28": {
+  "lat": 51.815363,
+  "lon": 19.240658,
+  "name": "Sanie 28",
+  "stop_ids": [
+   "sanie-2801-8ky16",
+   "sanie-2802-8m3p5"
+  ]
+ },
+ "sanie-28-02": {
+  "lat": 51.815285,
+  "lon": 19.24108,
+  "name": "Sanie 28 02",
+  "stop_ids": [
+   "sanie-2802-8m3p5"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "sanie-38": {
+  "lat": 51.820009,
+  "lon": 19.234718,
+  "name": "Sanie 38",
+  "stop_ids": [
+   "sanie-3801-8dqt3",
+   "sanie-3802-8e02h"
+  ]
+ },
+ "sanie-38-02": {
+  "lat": 51.820118,
+  "lon": 19.234816,
+  "name": "Sanie 38 02",
+  "stop_ids": [
+   "sanie-3802-8e02h"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "sanie-7": {
+  "lat": 51.81873,
+  "lon": 19.253365,
+  "name": "Sanie 7",
+  "stop_ids": [
+   "sanie-701-91sjf",
+   "sanie-702-921ss"
+  ]
+ },
+ "sanie-7-02": {
+  "lat": 51.8188,
+  "lon": 19.253468,
+  "name": "Sanie 7 02",
+  "stop_ids": [
+   "sanie-702-921ss"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "sarnowek": {
+  "lat": 51.859236,
+  "lon": 19.141334,
+  "name": "Sarnówek",
+  "stop_ids": [
+   "DK72-215",
+   "DK72-216"
+  ]
+ },
+ "scieki": {
+  "lat": 51.771351,
+  "lon": 20.220435,
+  "name": "Ścieki",
+  "stop_ids": [
+   "DK72-029",
+   "DK72-030"
+  ]
+ },
+ "scieki-2": {
+  "name": "Ścieki",
+  "stop_ids": [
+   "DK72-030"
+  ],
+  "zniknal": "2026-12-05"
+ },
+ "sierpow": {
+  "lat": 52.019685,
+  "lon": 19.230758,
+  "name": "Sierpów",
+  "stop_ids": [
+   "DK91-203",
+   "DK91-204"
+  ]
+ },
+ "sierpow-2": {
+  "lat": 52.02089,
+  "lon": 19.228481,
+  "name": "Sierpów",
+  "stop_ids": [
+   "DK91-204"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "skierniewice-dworcowa": {
+  "lat": 51.966361,
+  "lon": 20.150478,
+  "name": "Skierniewice, Dworcowa",
+  "stop_ids": [
+   "SKR-001",
+   "SKR-002"
+  ]
+ },
+ "skierniewice-kopernika": {
+  "lat": 51.951563,
+  "lon": 20.151629,
+  "name": "Skierniewice, Kopernika",
+  "stop_ids": [
+   "SKR-005",
+   "SKR-006"
+  ]
+ },
+ "skierniewice-prymasowska": {
+  "lat": 51.959569,
+  "lon": 20.142439,
+  "name": "Skierniewice, Prymasowska",
+  "stop_ids": [
+   "SKR-009",
+   "SKR-010"
+  ]
+ },
+ "skierniewice-reymonta-sad": {
+  "lat": 51.958047,
+  "lon": 20.14718,
+  "name": "Skierniewice, Reymonta-sąd",
+  "stop_ids": [
+   "SKR-003",
+   "SKR-004"
+  ]
+ },
+ "skierniewice-zadebie": {
+  "lat": 51.943141,
+  "lon": 20.143197,
+  "name": "Skierniewice, Zadębie",
+  "stop_ids": [
+   "SKR-007",
+   "SKR-008"
+  ]
+ },
+ "skrzeszewy-i": {
+  "lat": 52.277549,
+  "lon": 19.661738,
+  "name": "Skrzeszewy I",
+  "stop_ids": [
+   "DW583-19",
+   "DW583-20"
+  ]
+ },
+ "skrzeszewy-ii": {
+  "lat": 52.27261,
+  "lon": 19.682729,
+  "name": "Skrzeszewy II",
+  "stop_ids": [
+   "DW583-21",
+   "DW583-22"
+  ]
+ },
+ "slomkow-glowna-5-10": {
+  "lat": 51.958283,
+  "lon": 19.994036,
+  "name": "Słomków, Główna 5/10",
+  "stop_ids": [
+   "1310E_007",
+   "1310E_008"
+  ]
+ },
+ "slomkow-glowna-szkola": {
+  "lat": 51.951225,
+  "lon": 20.001025,
+  "name": "Słomków, Główna-szkoła",
+  "stop_ids": [
+   "1310E_009",
+   "1310E_010"
+  ]
+ },
+ "slowak-kapliczka": {
+  "lat": 51.80531,
+  "lon": 19.212633,
+  "name": "Słowak-kapliczka",
+  "stop_ids": [
+   "slowak-kapliczka01-7l2ae",
+   "slowak-kapliczka02-7lyp0"
+  ]
+ },
+ "slowak-kapliczka-02": {
+  "lat": 51.80521,
+  "lon": 19.212963,
+  "name": "Słowak/kapliczka 02",
+  "stop_ids": [
+   "slowak-kapliczka02-7lyp0"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "slowak-na-wys-dz-nr-320-1": {
+  "lat": 51.803536,
+  "lon": 19.220802,
+  "name": "Słowak na wys. dz. nr 320/1",
+  "stop_ids": [
+   "slowak-na-wys-dz-nr-320-101-7vlwk",
+   "slowak-na-wys-dz-nr-320-102-7wdoi"
+  ]
+ },
+ "slowak-na-wys-dz-nr-320-1-02": {
+  "lat": 51.803448,
+  "lon": 19.221079,
+  "name": "Słowak na wys. dz. nr 320/1 02",
+  "stop_ids": [
+   "slowak-na-wys-dz-nr-320-102-7wdoi"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "slowik": {
+  "lat": 51.936694,
+  "lon": 19.338519,
+  "name": "Słowik",
+  "stop_ids": [
+   "3130",
+   "3131"
+  ]
+ },
+ "slowik-szkola": {
+  "lat": 51.92922,
+  "lon": 19.352048,
+  "name": "Słowik (szkoła)",
+  "stop_ids": [
+   "3128",
+   "3129"
+  ]
+ },
+ "slupia-gaj-pos-nr-4": {
+  "lat": 51.865112,
+  "lon": 19.999504,
+  "name": "Słupia Gaj, pos. nr 4",
+  "stop_ids": [
+   "DW705-05"
+  ]
+ },
+ "slupia-gaj-pos-nr-8": {
+  "lat": 51.864587,
+  "lon": 19.996487,
+  "name": "Słupia Gaj, pos. nr 8",
+  "stop_ids": [
+   "DW705-06"
+  ]
+ },
+ "slupia-stacja-paliw": {
+  "lat": 51.853055,
+  "lon": 19.969369,
+  "name": "Słupia, stacja paliw",
+  "stop_ids": [
+   "DW705-04"
+  ]
+ },
+ "slupia-szkola": {
+  "lat": 51.85383,
+  "lon": 19.969677,
+  "name": "Słupia, szkoła",
+  "stop_ids": [
+   "DW705-03"
+  ]
+ },
+ "smardzew": {
+  "lat": 51.868545,
+  "lon": 19.468243,
+  "name": "Smardzew",
+  "stop_ids": [
+   "ZGR-530",
+   "ZGR-531"
+  ]
+ },
+ "solec": {
+  "lat": 51.284664,
+  "lon": 20.142316,
+  "name": "Solec",
+  "stop_ids": [
+   "DK74-039",
+   "DK74-040"
+  ]
+ },
+ "sosnowiec": {
+  "lat": 51.880367,
+  "lon": 19.581386,
+  "name": "Sosnowiec",
+  "stop_ids": [
+   "3191",
+   "3192"
+  ]
+ },
+ "soszyce": {
+  "lat": 51.773561,
+  "lon": 20.183242,
+  "name": "Soszyce",
+  "stop_ids": [
+   "DK72-027",
+   "DK72-028"
+  ]
+ },
+ "srock": {
+  "lat": 51.531664,
+  "lon": 19.629303,
+  "name": "Srock",
+  "stop_ids": [
+   "DK91-016",
+   "DK91-017"
+  ]
+ },
+ "stanislawow-stary-krancowka": {
+  "lat": 51.783026,
+  "lon": 19.240184,
+  "name": "Stanisławów Stary – Krańcówka",
+  "stop_ids": [
+   "LUT-67",
+   "LUT-68"
+  ]
+ },
+ "stanislawow-stary-wies": {
+  "lat": 51.789628,
+  "lon": 19.213134,
+  "name": "Stanisławów Stary – Wieś",
+  "stop_ids": [
+   "LUT-69",
+   "LUT-70"
+  ]
+ },
+ "stanislawow-stary-zdziechow-nowy": {
+  "lat": 51.789052,
+  "lon": 19.201141,
+  "name": "Stanisławów Stary – Zdziechów Nowy",
+  "stop_ids": [
+   "LUT-71",
+   "LUT-72"
+  ]
+ },
+ "starowa-gora-centralna-130": {
+  "lat": 51.692081,
+  "lon": 19.497542,
+  "name": "Starowa Góra, Centralna 130",
+  "stop_ids": [
+   "2941E-10-N",
+   "2941E-10-S"
+  ]
+ },
+ "starowa-gora-centralna-84": {
+  "lat": 51.691396,
+  "lon": 19.488852,
+  "name": "Starowa Góra, Centralna 84",
+  "stop_ids": [
+   "2941E-9-N",
+   "2941E-9-S"
+  ]
+ },
+ "starowa-gora-szeroka-centralna": {
+  "lat": 51.690859,
+  "lon": 19.477064,
+  "name": "Starowa Góra, Szeroka-Centralna",
+  "stop_ids": [
+   "3422",
+   "3423"
+  ]
+ },
+ "starowa-gora-szeroka-zagloby": {
+  "lat": 51.696192,
+  "lon": 19.478637,
+  "name": "Starowa Góra, Szeroka-Zagłoby",
+  "stop_ids": [
+   "3484"
+  ]
+ },
+ "stefanow-osp-stefanow": {
+  "lat": 51.692492,
+  "lon": 19.570841,
+  "name": "Stefanów",
+  "stop_ids": [
+   "DW714-03",
+   "DW714-04"
+  ]
+ },
+ "stefanow-pos-nr-1": {
+  "lat": 51.692107,
+  "lon": 19.57143,
+  "name": "Stefanów, pos. nr 1",
+  "stop_ids": [
+   "DW714-04"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "stobnica-pila": {
+  "lat": 51.246145,
+  "lon": 19.874634,
+  "name": "Stobnica-Piła",
+  "stop_ids": [
+   "DW742-20",
+   "DW742-21"
+  ]
+ },
+ "strykow-plac-lukasinskiego": {
+  "lat": 51.900715,
+  "lon": 19.601465,
+  "name": "Stryków, Plac Łukasińskiego",
+  "stop_ids": [
+   "3068",
+   "3263"
+  ]
+ },
+ "strykow-warszawska-legionow": {
+  "lat": 51.895488,
+  "lon": 19.597409,
+  "name": "Stryków, Warszawska-Legionów",
+  "stop_ids": [
+   "3253",
+   "3254"
+  ]
+ },
+ "strykow-warszawska-zacisze": {
+  "lat": 51.904716,
+  "lon": 19.609696,
+  "name": "Stryków, Warszawska-Zacisze",
+  "stop_ids": [
+   "DK14-001-E",
+   "DK14-001-W"
+  ]
+ },
+ "strzelna": {
+  "lat": 51.810168,
+  "lon": 19.928046,
+  "name": "Strzelna",
+  "stop_ids": [
+   "DK72-013",
+   "DK72-014"
+  ]
+ },
+ "strzyboga-stacja-paliw": {
+  "lat": 51.911666,
+  "lon": 20.200477,
+  "name": "Strzyboga, stacja paliw",
+  "stop_ids": [
+   "DW707-48",
+   "DW707-49"
+  ]
+ },
+ "studzianki": {
+  "lat": 51.509492,
+  "lon": 19.895155,
+  "name": "Studzianki",
+  "stop_ids": [
+   "S8-TP-05",
+   "S8-TP-06"
+  ]
+ },
+ "sulejow-dworcowa-01": {
+  "lat": 51.353834,
+  "lon": 19.886141,
+  "name": "Sulejów, Dworcowa (01)",
+  "stop_ids": [
+   "0544-T"
+  ]
+ },
+ "sulejow-dworcowa-02": {
+  "lat": 51.353875,
+  "lon": 19.886307,
+  "name": "Sulejów, Dworcowa (02)",
+  "stop_ids": [
+   "0544-P"
+  ]
+ },
+ "sulejow-klasztorna-7a": {
+  "lat": 51.354962,
+  "lon": 19.885606,
+  "name": "Sulejów, Klasztorna 7A",
+  "stop_ids": [
+   "0546-P"
+  ]
+ },
+ "sulejow-klasztorna-przy-radonce": {
+  "lat": 51.361673,
+  "lon": 19.882556,
+  "name": "Sulejów, Klasztorna przy Radońce",
+  "stop_ids": [
+   "0547-P",
+   "0547-T"
+  ]
+ },
+ "sulejow-piotrkowska-dk": {
+  "lat": 51.359779,
+  "lon": 19.867389,
+  "name": "Sulejów, Piotrkowska-DK",
+  "stop_ids": [
+   "DK74-015",
+   "DK74-016"
+  ]
+ },
+ "sulejow-piotrkowska-przychodnia": {
+  "lat": 51.356115,
+  "lon": 19.878435,
+  "name": "Sulejów, Piotrkowska-przychodnia",
+  "stop_ids": [
+   "DK74-017",
+   "DK74-018"
+  ]
+ },
+ "sulejow-piotrkowska-psarskiego": {
+  "lat": 51.363795,
+  "lon": 19.855271,
+  "name": "Sulejów, Piotrkowska-Psarskiego",
+  "stop_ids": [
+   "DK74-013",
+   "DK74-014"
+  ]
+ },
+ "sulejow-podklasztorze-01": {
+  "lat": 51.365988,
+  "lon": 19.87947,
+  "name": "Sulejów, Podklasztorze (01)",
+  "stop_ids": [
+   "0553-P"
+  ]
+ },
+ "sulejow-podklasztorze-02": {
+  "lat": 51.365951,
+  "lon": 19.879801,
+  "name": "Sulejów, Podklasztorze (02)",
+  "stop_ids": [
+   "0553-T"
+  ]
+ },
+ "sulejow-targowa-przy-placu-targowym": {
+  "lat": 51.354806,
+  "lon": 19.886549,
+  "name": "Sulejów, Targowa przy placu targowym",
+  "stop_ids": [
+   "0558-T"
+  ]
+ },
+ "sulejow-ustronna-skrzyzowanie-z-k-jagiellonczyka": {
+  "lat": 51.369552,
+  "lon": 19.885231,
+  "name": "Sulejów, Ustronna skrzyżowanie z K. Jagiellończyka",
+  "stop_ids": [
+   "0560-P",
+   "0560-T"
+  ]
+ },
+ "sulejow-wschodnia-01": {
+  "lat": 51.35284,
+  "lon": 19.891722,
+  "name": "Sulejów, Wschodnia (01)",
+  "stop_ids": [
+   "0562-T"
+  ]
+ },
+ "sulejow-wschodnia-02": {
+  "lat": 51.352815,
+  "lon": 19.89156,
+  "name": "Sulejów, Wschodnia (02)",
+  "stop_ids": [
+   "0562-P"
+  ]
+ },
+ "swiatniki-pos-nr-23": {
+  "lat": 51.707634,
+  "lon": 19.301071,
+  "name": "Świątniki, pos. nr 23/25",
+  "stop_ids": [
+   "DW475-09",
+   "DW475-10"
+  ]
+ },
+ "swiatniki-pos-nr-23-2": {
+  "lat": 51.707958,
+  "lon": 19.300673,
+  "name": "Świątniki, pos. nr 23",
+  "stop_ids": [
+   "DW475-10"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "swiatniki-pos-nr-25": {
+  "lat": 51.707311,
+  "lon": 19.30147,
+  "name": "Świątniki, pos. nr 25",
+  "stop_ids": [
+   "DW475-09"
+  ],
+  "zniknal": "2026-12-06"
+ },
+ "swierczyna": {
+  "lat": 51.53403,
+  "lon": 19.399797,
+  "name": "Świerczyna",
+  "stop_ids": [
+   "DW485-18",
+   "DW485-19"
+  ]
+ },
+ "szczawin-duzy": {
+  "lat": 51.901208,
+  "lon": 19.515444,
+  "name": "Szczawin Duży",
+  "stop_ids": [
+   "ZGR-516",
+   "ZGR-517"
+  ]
+ },
+ "szczawin-szkola": {
+  "lat": 51.900213,
+  "lon": 19.488213,
+  "name": "Szczawin, szkoła",
+  "stop_ids": [
+   "ZGR-520",
+   "ZGR-521"
+  ]
+ },
+ "szewce-nadolne-szkola-podstawowa": {
+  "lat": 52.178086,
+  "lon": 19.52704,
+  "name": "Szewce Nadolne, szkoła podstawowa",
+  "stop_ids": [
+   "2112E_006",
+   "2112E_007"
+  ]
+ },
+ "szewce-owsiane": {
+  "lat": 52.177954,
+  "lon": 19.520118,
+  "name": "Szewce Owsiane",
+  "stop_ids": [
+   "2112E_004",
+   "2112E_005"
+  ]
+ },
+ "szydlow": {
+  "lat": 51.787934,
+  "lon": 19.111096,
+  "name": "Szydłów",
+  "stop_ids": [
+   "LUT-05",
+   "LUT-06"
+  ]
+ },
+ "szydlow-szkola": {
+  "lat": 51.789828,
+  "lon": 19.123123,
+  "name": "Szydłów szkoła",
+  "stop_ids": [
+   "LUT-03",
+   "LUT-04"
+  ]
+ },
+ "szynkielew-osiedle-petrykozy": {
+  "lat": 51.681012,
+  "lon": 19.334813,
+  "name": "Szynkielew, Osiedle Petrykozy",
+  "stop_ids": [
+   "PAB-210"
+  ]
+ },
+ "szynkielew-pasterska": {
+  "lat": 51.68063,
+  "lon": 19.334947,
+  "name": "Szynkielew, Pasterska",
+  "stop_ids": [
+   "PAB-223"
+  ]
+ },
+ "szynkielew-pos-nr-51": {
+  "lat": 51.68573,
+  "lon": 19.330837,
+  "name": "Szynkielew, pos. nr 51",
+  "stop_ids": [
+   "DW475-14"
+  ]
+ },
+ "szynkielew-sklep": {
+  "lat": 51.684627,
+  "lon": 19.331479,
+  "name": "Szynkielew, sklep",
+  "stop_ids": [
+   "DW475-13"
+  ]
+ },
+ "tadzin": {
+  "lat": 51.834838,
+  "lon": 19.745421,
+  "name": "Tadzin",
+  "stop_ids": [
+   "BRZ-012",
+   "DW708-06"
+  ]
+ },
+ "tadzin-stacja-paliw": {
+  "lat": 51.84094,
+  "lon": 19.737979,
+  "name": "Tadzin, stacja paliw",
+  "stop_ids": [
+   "DW708-08",
+   "DW708-09"
+  ]
+ },
+ "taraska": {
+  "lat": 51.338393,
+  "lon": 19.95193,
+  "name": "Taraska",
+  "stop_ids": [
+   "DK74-019",
+   "DK74-020"
+  ]
+ },
+ "teolin": {
+  "lat": 51.79991,
+  "lon": 19.640255,
+  "name": "Teolin",
+  "stop_ids": [
+   "3440",
+   "3441"
+  ]
+ },
+ "terenin": {
+  "lat": 51.624043,
+  "lon": 19.340201,
+  "name": "Terenin",
+  "stop_ids": [
+   "PAB-919",
+   "PAB-920"
+  ]
+ },
+ "tobiasze-stacja-paliw-bp": {
+  "lat": 51.570261,
+  "lon": 19.955908,
+  "name": "Tobiasze, stacja paliw BP",
+  "stop_ids": [
+   "DW713-39",
+   "DW713-40"
+  ]
+ },
+ "tomaszow-mazowiecki-moscickiego-nowowiejska": {
+  "lat": 51.530241,
+  "lon": 20.019224,
+  "name": "Tomaszów Mazowiecki, Mościckiego-Nowowiejska",
+  "stop_ids": [
+   "TM-150"
+  ]
+ },
+ "tomaszow-mazowiecki-moscickiego-urzad-gminy": {
+  "lat": 51.53044,
+  "lon": 20.010943,
+  "name": "Tomaszów Mazowiecki, Mościckiego-Urząd Gminy",
+  "stop_ids": [
+   "TM-148"
+  ]
+ },
+ "tomaszow-mazowiecki-moscickiego-urzad-miasta": {
+  "lat": 51.530586,
+  "lon": 20.010471,
+  "name": "Tomaszów Mazowiecki, Mościckiego-Urząd Miasta",
+  "stop_ids": [
+   "TM-151"
+  ]
+ },
+ "tomaszow-mazowiecki-moscickiego-zus": {
+  "lat": 51.530133,
+  "lon": 20.018047,
+  "name": "Tomaszów Mazowiecki, Mościckiego-ZUS",
+  "stop_ids": [
+   "TM-149"
+  ]
+ },
+ "tomaszow-mazowiecki-pilsudskiego-ciesielska": {
+  "lat": 51.530736,
+  "lon": 19.997658,
+  "name": "Tomaszów Mazowiecki, Piłsudskiego-Ciesielska",
+  "stop_ids": [
+   "TM-89"
+  ]
+ },
+ "tomaszow-mazowiecki-pilsudskiego-legionow": {
+  "lat": 51.530431,
+  "lon": 19.997696,
+  "name": "Tomaszów Mazowiecki, Piłsudskiego-Legionów",
+  "stop_ids": [
+   "TM-90"
+  ]
+ },
+ "tomaszow-mazowiecki-plac-kosciuszki-arkady": {
+  "lat": 51.531245,
+  "lon": 20.005695,
+  "name": "Tomaszów Mazowiecki, Plac Kościuszki-Arkady",
+  "stop_ids": [
+   "TM-141"
+  ]
+ },
+ "tomaszow-mazowiecki-plac-kosciuszki-centrum": {
+  "lat": 51.530485,
+  "lon": 20.005347,
+  "name": "Tomaszów Mazowiecki, Plac Kościuszki-Centrum",
+  "stop_ids": [
+   "TM-136-1"
+  ]
+ },
+ "tomaszow-mazowiecki-ujezdzka-100": {
+  "lat": 51.55758,
+  "lon": 19.99932,
+  "name": "Tomaszów Mazowiecki, Ujezdzka 100",
+  "stop_ids": [
+   "TM-192"
+  ]
+ },
+ "tomaszow-mazowiecki-ujezdzka-41": {
+  "lat": 51.557118,
+  "lon": 20.000933,
+  "name": "Tomaszów Mazowiecki, Ujezdzka 41",
+  "stop_ids": [
+   "TM-194"
+  ]
+ },
+ "tomaszow-mazowiecki-warszawska-cmentarna": {
+  "lat": 51.543571,
+  "lon": 20.013051,
+  "name": "Tomaszów Mazowiecki, Warszawska-Cmentarna",
+  "stop_ids": [
+   "TM-199"
+  ]
+ },
+ "tomaszow-mazowiecki-warszawska-dzieci-polskich": {
+  "lat": 51.54437,
+  "lon": 20.013136,
+  "name": "Tomaszów Mazowiecki, Warszawska-Dzieci Polskich",
+  "stop_ids": [
+   "TM-208"
+  ]
+ },
+ "tomaszow-mazowiecki-warszawska-galeria": {
+  "lat": 51.533894,
+  "lon": 20.008364,
+  "name": "Tomaszów Mazowiecki, Warszawska-Galeria",
+  "stop_ids": [
+   "TM-210"
+  ]
+ },
+ "tomaszow-mazowiecki-warszawska-gen-grota-roweckiego": {
+  "lat": 51.539081,
+  "lon": 20.010997,
+  "name": "Tomaszów Mazowiecki, Warszawska-gen. Grota-Roweckiego",
+  "stop_ids": [
+   "TM-198"
+  ]
+ },
+ "tomaszow-mazowiecki-warszawska-glowna": {
+  "lat": 51.547534,
+  "lon": 20.014862,
+  "name": "Tomaszów Mazowiecki, Warszawska-Główna",
+  "stop_ids": [
+   "TM-200"
+  ]
+ },
+ "tomaszow-mazowiecki-warszawska-konstytucji-3-maja": {
+  "lat": 51.53521,
+  "lon": 20.009239,
+  "name": "Tomaszów Mazowiecki, Warszawska-Konstytucji 3 Maja",
+  "stop_ids": [
+   "TM-197"
+  ]
+ },
+ "tomaszow-mazowiecki-warszawska-mzk": {
+  "lat": 51.5505,
+  "lon": 20.016087,
+  "name": "Tomaszów Mazowiecki, Warszawska-Wspólna-MZK",
+  "stop_ids": [
+   "TM-201",
+   "TM-207"
+  ]
+ },
+ "tomaszow-mazowiecki-warszawska-starzyce": {
+  "lat": 51.552831,
+  "lon": 20.01719,
+  "name": "Tomaszów Mazowiecki, Warszawska-Starzyce",
+  "stop_ids": [
+   "TM-202",
+   "TM-206"
+  ]
+ },
+ "tomaszow-mazowiecki-warszawska-szeroka": {
+  "lat": 51.540818,
+  "lon": 20.011545,
+  "name": "Tomaszów Mazowiecki, Warszawska-Szeroka",
+  "stop_ids": [
+   "TM-209"
+  ]
+ },
+ "tomaszow-mazowiecki-warszawska-wspolna-mzk": {
+  "lat": 51.550438,
+  "lon": 20.016179,
+  "name": "Tomaszów Mazowiecki, Warszawska-Wspólna",
+  "stop_ids": [
+   "TM-201"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "trojanowice-skrzyzowanie": {
+  "lat": 51.259877,
+  "lon": 20.164339,
+  "name": "Trojanowice-skrzyżowanie",
+  "stop_ids": [
+   "DK74-043",
+   "DK74-044"
+  ]
+ },
+ "tuszyn-3-maja-prusa": {
+  "lat": 51.615163,
+  "lon": 19.516396,
+  "name": "Tuszyn, 3 Maja-Prusa",
+  "stop_ids": [
+   "TUSZ-19",
+   "TUSZ-20"
+  ]
+ },
+ "tuszyn-chmielna": {
+  "lat": 51.604222,
+  "lon": 19.542854,
+  "name": "Tuszyn, Chmielna",
+  "stop_ids": [
+   "TUSZ-01"
+  ]
+ },
+ "tuszyn-jana-pawla-ii-jagielly": {
+  "lat": 51.599559,
+  "lon": 19.543816,
+  "name": "Tuszyn, Jana Pawła II-Jagiełły",
+  "stop_ids": [
+   "DK91-009"
+  ]
+ },
+ "tuszyn-jana-pawla-ii-lelewela": {
+  "lat": 51.615887,
+  "lon": 19.523274,
+  "name": "Tuszyn, Jana Pawła II-Lelewela",
+  "stop_ids": [
+   "DK91-005",
+   "DK91-006"
+  ]
+ },
+ "tuszyn-jana-pawla-ii-poddebina": {
+  "lat": 51.622879,
+  "lon": 19.515817,
+  "name": "Tuszyn, Jana Pawła II-Poddębina",
+  "stop_ids": [
+   "DK91-003",
+   "DK91-004"
+  ]
+ },
+ "tuszyn-poddebina-brzozowa": {
+  "lat": 51.611275,
+  "lon": 19.50054,
+  "name": "Tuszyn, Poddębina-Brzozowa",
+  "stop_ids": [
+   "TUSZ-17",
+   "TUSZ-18"
+  ]
+ },
+ "tuszyn-poddebina-jana-pawla-ii": {
+  "lat": 51.622792,
+  "lon": 19.514768,
+  "name": "Tuszyn, Poddębina-Jana Pawła II",
+  "stop_ids": [
+   "TUSZ-15",
+   "TUSZ-16"
+  ]
+ },
+ "tuszyn-poddebina-szpital": {
+  "lat": 51.601497,
+  "lon": 19.502716,
+  "name": "Tuszyn, Poddębina (szpital)",
+  "stop_ids": [
+   "TUSZ-14"
+  ]
+ },
+ "tuszyn-poprzeczna-kocha": {
+  "lat": 51.600377,
+  "lon": 19.529663,
+  "name": "Tuszyn, Poprzeczna",
+  "stop_ids": [
+   "TUSZ-09",
+   "TUSZ-10"
+  ]
+ },
+ "tuszyn-poprzeczna-sciegiennego": {
+  "lat": 51.600389,
+  "lon": 19.529776,
+  "name": "Tuszyn, Poprzeczna-Ściegiennego",
+  "stop_ids": [
+   "TUSZ-10"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "tuszyn-rzgowska-25a": {
+  "lat": 51.606009,
+  "lon": 19.535053,
+  "name": "Tuszyn, Rzgowska",
+  "stop_ids": [
+   "TUSZ-02",
+   "TUSZ-03"
+  ]
+ },
+ "tuszyn-rzgowska-25a-2": {
+  "lat": 51.605835,
+  "lon": 19.53569,
+  "name": "Tuszyn, Rzgowska 25a",
+  "stop_ids": [
+   "TUSZ-03"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "tuszyn-rzgowska-cpn": {
+  "lat": 51.606183,
+  "lon": 19.534416,
+  "name": "Tuszyn, Rzgowska-CPN",
+  "stop_ids": [
+   "TUSZ-02"
+  ],
+  "zniknal": "2026-12-06"
+ },
+ "tuszyn-sciegiennego-szpitalna": {
+  "lat": 51.594673,
+  "lon": 19.509759,
+  "name": "Tuszyn, Ściegiennego-Szpitalna",
+  "stop_ids": [
+   "TUSZ-11",
+   "TUSZ-12"
+  ]
+ },
+ "ujazd-plac-wolnosci": {
+  "lat": 51.597768,
+  "lon": 19.922173,
+  "name": "Ujazd, Plac Wolności",
+  "stop_ids": [
+   "DW713-33",
+   "DW713-34"
+  ]
+ },
+ "ujazd-tomaszowska": {
+  "lat": 51.592022,
+  "lon": 19.929349,
+  "name": "Ujazd, Tomaszowska",
+  "stop_ids": [
+   "DW713-35",
+   "DW713-36"
+  ]
+ },
+ "uniejow-kilinskiego": {
+  "lat": 51.97311,
+  "lon": 18.794717,
+  "name": "Uniejów, Kilińskiego",
+  "stop_ids": [
+   "UNI-001"
+  ]
+ },
+ "uniejow-sienkiewicza": {
+  "lat": 51.945842,
+  "lon": 18.807545,
+  "name": "Uniejów, Sienkiewicza",
+  "stop_ids": [
+   "DK72-253",
+   "DK72-254"
+  ]
+ },
+ "uniejow-sienkiewicza-i": {
+  "lat": 51.956271,
+  "lon": 18.804697,
+  "name": "Uniejów, Sienkiewicza I",
+  "stop_ids": [
+   "DK72-255",
+   "DK72-256"
+  ]
+ },
+ "ustronie-gorna": {
+  "lat": 51.886091,
+  "lon": 19.300557,
+  "name": "Ustronie, Górna",
+  "stop_ids": [
+   "ZGR-600",
+   "ZGR-601"
+  ]
+ },
+ "ustronie-osp": {
+  "lat": 51.888075,
+  "lon": 19.305966,
+  "name": "Ustronie – OSP",
+  "stop_ids": [
+   "ZGR-598",
+   "ZGR-599"
+  ]
+ },
+ "ustronie-ozorkowska-pkp": {
+  "lat": 51.887107,
+  "lon": 19.310568,
+  "name": "Ustronie, Ozorkowska-PKP",
+  "stop_ids": [
+   "ZGR-605"
+  ]
+ },
+ "ustronie-parkowa": {
+  "lat": 51.882127,
+  "lon": 19.282074,
+  "name": "Ustronie, Parkowa",
+  "stop_ids": [
+   "ZGR-604"
+  ]
+ },
+ "ustronie-stara-droga": {
+  "lat": 51.883604,
+  "lon": 19.291414,
+  "name": "Ustronie, Stara Droga",
+  "stop_ids": [
+   "ZGR-602",
+   "ZGR-603"
+  ]
+ },
+ "uszczyn": {
+  "lat": 51.392685,
+  "lon": 19.768937,
+  "name": "Uszczyn",
+  "stop_ids": [
+   "DK74-001",
+   "DK74-002"
+  ]
+ },
+ "wadlew": {
+  "lat": 51.505776,
+  "lon": 19.404547,
+  "name": "Wadlew",
+  "stop_ids": [
+   "DW485-22",
+   "DW485-23"
+  ]
+ },
+ "wal": {
+  "lat": 51.642095,
+  "lon": 20.461908,
+  "name": "Wał",
+  "stop_ids": [
+   "NMP-107"
+  ]
+ },
+ "waly": {
+  "lat": 52.180765,
+  "lon": 19.415692,
+  "name": "Wały",
+  "stop_ids": [
+   "DW702-43",
+   "DW702-44"
+  ]
+ },
+ "wardzyn-osp": {
+  "lat": 51.65008,
+  "lon": 19.644185,
+  "name": "Wardzyn OSP",
+  "stop_ids": [
+   "2923E-02-E",
+   "2923E-02-W"
+  ]
+ },
+ "wardzyn-sosnowa-aleja": {
+  "lat": 51.649187,
+  "lon": 19.641695,
+  "name": "Wardzyn, Sosnowa Aleja",
+  "stop_ids": [
+   "106226E-66WE"
+  ]
+ },
+ "warszyce": {
+  "lat": 51.951154,
+  "lon": 19.448543,
+  "name": "Warszyce",
+  "stop_ids": [
+   "DW702-13",
+   "DW702-14"
+  ]
+ },
+ "warszyce-ii": {
+  "lat": 51.961248,
+  "lon": 19.448899,
+  "name": "Warszyce II",
+  "stop_ids": [
+   "DW702-15",
+   "DW702-16"
+  ]
+ },
+ "wielkopole-skrzyzowanie": {
+  "lat": 51.215637,
+  "lon": 19.881462,
+  "name": "Wielkopole-skrzyżowanie",
+  "stop_ids": [
+   "DW742-24",
+   "DW742-25"
+  ]
+ },
+ "wielopole": {
+  "lat": 51.404791,
+  "lon": 19.444817,
+  "name": "Wielopole",
+  "stop_ids": [
+   "DK74-213",
+   "DK74-214"
+  ]
+ },
+ "wladyslawow": {
+  "lat": 51.628919,
+  "lon": 19.349278,
+  "name": "Władysławów",
+  "stop_ids": [
+   "PAB-917",
+   "PAB-918"
+  ]
+ },
+ "wladyslawow-13r": {
+  "lat": 51.977261,
+  "lon": 19.512034,
+  "name": "Władysławów 13R",
+  "stop_ids": [
+   "ZGR-556"
+  ]
+ },
+ "wladyslawow-14": {
+  "lat": 51.977184,
+  "lon": 19.511743,
+  "name": "Władysławów 14",
+  "stop_ids": [
+   "ZGR-557"
+  ]
+ },
+ "wladyslawow-19": {
+  "lat": 51.977601,
+  "lon": 19.500931,
+  "name": "Władysławów 19",
+  "stop_ids": [
+   "ZGR-554",
+   "ZGR-555"
+  ]
+ },
+ "wladyslawow-30": {
+  "lat": 51.978367,
+  "lon": 19.48194,
+  "name": "Władysławów 30",
+  "stop_ids": [
+   "ZGR-552"
+  ]
+ },
+ "wladyslawow-33": {
+  "lat": 51.978247,
+  "lon": 19.482178,
+  "name": "Władysławów 33",
+  "stop_ids": [
+   "ZGR-553"
+  ]
+ },
+ "wladyslawow-38": {
+  "lat": 51.974939,
+  "lon": 19.476364,
+  "name": "Władysławów 38",
+  "stop_ids": [
+   "ZGR-551"
+  ]
+ },
+ "wladyslawow-39": {
+  "lat": 51.974946,
+  "lon": 19.476152,
+  "name": "Władysławów 39",
+  "stop_ids": [
+   "ZGR-550"
+  ]
+ },
+ "wladyslawow-9": {
+  "lat": 51.976926,
+  "lon": 19.520474,
+  "name": "Władysławów 9",
+  "stop_ids": [
+   "ZGR-558",
+   "ZGR-559"
+  ]
+ },
+ "wlodzimierzow-las": {
+  "lat": 51.348326,
+  "lon": 19.830047,
+  "name": "Włodzimierzów-las",
+  "stop_ids": [
+   "DW742-04",
+   "DW742-05"
+  ]
+ },
+ "wlodzimierzow-polanka": {
+  "lat": 51.367458,
+  "lon": 19.844324,
+  "name": "Włodzimierzów Polanka",
+  "stop_ids": [
+   "DK74-011",
+   "DK74-012"
+  ]
+ },
+ "wlodzimierzow-pos-nr-64": {
+  "lat": 51.358116,
+  "lon": 19.826527,
+  "name": "Włodzimierzów, pos. nr 64",
+  "stop_ids": [
+   "DW742-03"
+  ]
+ },
+ "wlodzimierzow-pos-nr-80": {
+  "lat": 51.359739,
+  "lon": 19.826246,
+  "name": "Włodzimierzów, pos. nr 80",
+  "stop_ids": [
+   "DW742-02"
+  ]
+ },
+ "wojciechowice": {
+  "lat": 52.195134,
+  "lon": 19.399131,
+  "name": "Wojciechowice",
+  "stop_ids": [
+   "DW702-49",
+   "DW702-50"
+  ]
+ },
+ "wojcin": {
+  "lat": 51.329204,
+  "lon": 20.035316,
+  "name": "Wójcin",
+  "stop_ids": [
+   "DK74-027",
+   "DK74-028"
+  ]
+ },
+ "wola-branicka": {
+  "lat": 51.945051,
+  "lon": 19.464168,
+  "name": "Wola Branicka",
+  "stop_ids": [
+   "DW708-38",
+   "DW708-39"
+  ]
+ },
+ "wola-branicka-skrzyzowanie-besiekierz": {
+  "lat": 51.942605,
+  "lon": 19.471283,
+  "name": "Wola Branicka, skrzyżowanie Besiekierz",
+  "stop_ids": [
+   "DW708-36",
+   "DW708-37"
+  ]
+ },
+ "wola-cyrusowa-kolonia-nr-39": {
+  "lat": 51.882573,
+  "lon": 19.739516,
+  "name": "Wola Cyrusowa Kolonia nr 39",
+  "stop_ids": [
+   "BRZ-013",
+   "BRZ-014"
+  ]
+ },
+ "wola-cyrusowa-nr-22": {
+  "lat": 51.873355,
+  "lon": 19.780409,
+  "name": "Wola Cyrusowa nr 22",
+  "stop_ids": [
+   "BRZ-019",
+   "BRZ-020"
+  ]
+ },
+ "wola-cyrusowa-nr-38": {
+  "lat": 51.875707,
+  "lon": 19.774197,
+  "name": "Wola Cyrusowa nr 38",
+  "stop_ids": [
+   "BRZ-017",
+   "BRZ-018"
+  ]
+ },
+ "wola-cyrusowa-nr-84": {
+  "lat": 51.878011,
+  "lon": 19.763519,
+  "name": "Wola Cyrusowa nr 84",
+  "stop_ids": [
+   "BRZ-015",
+   "BRZ-016"
+  ]
+ },
+ "wola-grzymkowa-1-a": {
+  "lat": 51.800043,
+  "lon": 19.276319,
+  "name": "Wola Grzymkowa 1A",
+  "stop_ids": [
+   "wola-grzymkowa-1-a01-9vd7l",
+   "wola-grzymkowa-naprzeciwko-pos-1a01-9vhu8"
+  ]
+ },
+ "wola-grzymkowa-35": {
+  "lat": 51.800748,
+  "lon": 19.266651,
+  "name": "Wola Grzymkowa 35",
+  "stop_ids": [
+   "wola-grzymkowa-3501-9ja14",
+   "wola-grzymkowa-3502-9imvr"
+  ]
+ },
+ "wola-grzymkowa-35-02": {
+  "lat": 51.800716,
+  "lon": 19.266397,
+  "name": "Wola Grzymkowa 35 02",
+  "stop_ids": [
+   "wola-grzymkowa-3502-9imvr"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "wola-grzymkowa-na-wysokosci-ul-makowej": {
+  "lat": 51.803688,
+  "lon": 19.284388,
+  "name": "Wola Grzymkowa, Makowa",
+  "stop_ids": [
+   "wola-grzymkowa-na-wysokosci-ul-makowej01-a5s8l"
+  ]
+ },
+ "wola-grzymkowa-na-wysokosci-ul-mietowej": {
+  "lat": 51.8034,
+  "lon": 19.28389,
+  "name": "Wola Grzymkowa, Miętowa",
+  "stop_ids": [
+   "wola-grzymkowa-na-wysokosci-ul-mietowej01-a5536"
+  ]
+ },
+ "wola-grzymkowa-naprzeciwko-pos-1a": {
+  "lat": 51.800022,
+  "lon": 19.276352,
+  "name": "Wola Grzymkowa (naprzeciwko pos. 1A) 01",
+  "stop_ids": [
+   "wola-grzymkowa-naprzeciwko-pos-1a01-9vhu8"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "wola-grzymkowa-naprzeciwko-pos-25a": {
+  "lat": 51.798002,
+  "lon": 19.274449,
+  "name": "Wola Grzymkowa, Wolska 106",
+  "stop_ids": [
+   "wola-grzymkowa-naprzeciwko-pos-25a01-9sepq",
+   "wola-grzymkowa-wolska-10601-9tkdm"
+  ]
+ },
+ "wola-grzymkowa-wolska-106": {
+  "lat": 51.79781,
+  "lon": 19.274921,
+  "name": "Wola Grzymkowa Wolska 106 01",
+  "stop_ids": [
+   "wola-grzymkowa-wolska-10601-9tkdm"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "wola-pacynska": {
+  "lat": 52.329172,
+  "lon": 19.752414,
+  "name": "Wola Pacyńska",
+  "stop_ids": [
+   "PACY-07",
+   "PACY-08"
+  ]
+ },
+ "wola-przedborska-pos-nr-5": {
+  "lat": 51.095581,
+  "lon": 19.873302,
+  "name": "Wola Przedborska, pos. nr 5",
+  "stop_ids": [
+   "DW742-45"
+  ]
+ },
+ "wola-przedborska-stacja-paliw": {
+  "lat": 51.096606,
+  "lon": 19.873995,
+  "name": "Wola Przedborska, stacja paliw",
+  "stop_ids": [
+   "DW742-44"
+  ]
+ },
+ "wola-puczniewska": {
+  "lat": 51.808127,
+  "lon": 19.036102,
+  "name": "Wola Puczniewska",
+  "stop_ids": [
+   "LUT-27",
+   "LUT-28"
+  ]
+ },
+ "wola-rakowa-cmentarz": {
+  "lat": 51.674079,
+  "lon": 19.607958,
+  "name": "Wola Rakowa, cmentarz",
+  "stop_ids": [
+   "DW714-10"
+  ]
+ },
+ "wola-rakowa-pos-nr-1": {
+  "lat": 51.669021,
+  "lon": 19.626536,
+  "name": "Wola Rakowa, pos. nr 1",
+  "stop_ids": [
+   "DW714-12"
+  ]
+ },
+ "wola-rakowa-pos-nr-20": {
+  "lat": 51.667422,
+  "lon": 19.636248,
+  "name": "Wola Rakowa, pos. nr 20",
+  "stop_ids": [
+   "DW714-13"
+  ]
+ },
+ "wola-rakowa-pos-nr-69": {
+  "lat": 51.678341,
+  "lon": 19.599351,
+  "name": "Wola Rakowa, pos. nr 69",
+  "stop_ids": [
+   "DW714-08"
+  ]
+ },
+ "wola-rakowa-pos-nr-80": {
+  "lat": 51.678917,
+  "lon": 19.598557,
+  "name": "Wola Rakowa, pos. nr 80",
+  "stop_ids": [
+   "DW714-07"
+  ]
+ },
+ "wola-rakowa-stacja-paliw-moya": {
+  "lat": 51.674578,
+  "lon": 19.607347,
+  "name": "Wola Rakowa, stacja paliw \"Moya\"",
+  "stop_ids": [
+   "DW714-09"
+  ]
+ },
+ "wola-zytowska-swietlica": {
+  "lat": 51.69303,
+  "lon": 19.256972,
+  "name": "Wola Żytowska (świetlica)",
+  "stop_ids": [
+   "PAB-907",
+   "PAB-908"
+  ]
+ },
+ "wolborz-poczta": {
+  "lat": 51.498852,
+  "lon": 19.831729,
+  "name": "Wolbórz, poczta",
+  "stop_ids": [
+   "WLB-02",
+   "WLB-03"
+  ]
+ },
+ "wolborz-rynek": {
+  "lat": 51.505691,
+  "lon": 19.831839,
+  "name": "Wolbórz, rynek",
+  "stop_ids": [
+   "WLB-01"
+  ]
+ },
+ "wolucza-pos-nr-67a": {
+  "lat": 51.843573,
+  "lon": 20.275705,
+  "name": "Wołucza, pos. nr 67A",
+  "stop_ids": [
+   "DW707-37"
+  ]
+ },
+ "wolucza-skrzyzowanie": {
+  "lat": 51.842128,
+  "lon": 20.276421,
+  "name": "Wołucza-skrzyżowanie",
+  "stop_ids": [
+   "DW707-36"
+  ]
+ },
+ "wozniki": {
+  "lat": 51.419092,
+  "lon": 19.528769,
+  "name": "Woźniki",
+  "stop_ids": [
+   "DK74-207",
+   "DK74-208"
+  ]
+ },
+ "wrzaca-cmentarz": {
+  "lat": 51.747164,
+  "lon": 19.223481,
+  "name": "Wrząca, cmentarz",
+  "stop_ids": [
+   "LUT-37",
+   "LUT-38"
+  ]
+ },
+ "wrzaca-pilsudskiego-27": {
+  "lat": 51.74124,
+  "lon": 19.231212,
+  "name": "Wrząca, Piłsudskiego 27",
+  "stop_ids": [
+   "LUT-39",
+   "LUT-40"
+  ]
+ },
+ "wygoda-mikolajewska": {
+  "lat": 51.728106,
+  "lon": 19.208687,
+  "name": "Wygoda Mikołajewska",
+  "stop_ids": [
+   "LUT-33",
+   "LUT-34"
+  ]
+ },
+ "wypychow": {
+  "lat": 51.994477,
+  "lon": 19.432797,
+  "name": "Wypychów",
+  "stop_ids": [
+   "ZGR-570",
+   "ZGR-571"
+  ]
+ },
+ "wyskoki": {
+  "lat": 51.943443,
+  "lon": 19.676268,
+  "name": "Wyskoki",
+  "stop_ids": [
+   "DK14-004-E",
+   "DK14-004-W"
+  ]
+ },
+ "zaborow-nr-96": {
+  "lat": 51.560175,
+  "lon": 19.984559,
+  "name": "Zaborów nr 96",
+  "stop_ids": [
+   "DW713-46"
+  ]
+ },
+ "zaborow-pos-nr-20": {
+  "lat": 51.560755,
+  "lon": 19.982467,
+  "name": "Zaborów, pos. nr 20",
+  "stop_ids": [
+   "DW713-45"
+  ]
+ },
+ "zaborow-pos-nr-53-sklep": {
+  "lat": 51.561611,
+  "lon": 19.976845,
+  "name": "Zaborów, pos. nr 53 (sklep)",
+  "stop_ids": [
+   "DW713-44"
+  ]
+ },
+ "zaborow-pos-nr-70": {
+  "lat": 51.562109,
+  "lon": 19.975085,
+  "name": "Zaborów, pos. nr 70",
+  "stop_ids": [
+   "DW713-43"
+  ]
+ },
+ "zaborow-pos-nr-94": {
+  "lat": 51.562852,
+  "lon": 19.971061,
+  "name": "Zaborów, pos. nr 94",
+  "stop_ids": [
+   "DW713-41"
+  ]
+ },
+ "zaborow-pos-nr-99": {
+  "lat": 51.562964,
+  "lon": 19.969563,
+  "name": "Zaborów, pos. nr 99",
+  "stop_ids": [
+   "DW713-42"
+  ]
+ },
+ "zakowice-piotrkowska-laczna": {
+  "lat": 51.736879,
+  "lon": 19.793282,
+  "name": "Żakowice, Piotrkowska-Łączna",
+  "stop_ids": [
+   "DW716-04",
+   "DW716-05"
+  ]
+ },
+ "zakowice-piotrkowska-wspolna": {
+  "lat": 51.742694,
+  "lon": 19.796306,
+  "name": "Żakowice, Piotrkowska-Wspólna",
+  "stop_ids": [
+   "DW716-02",
+   "DW716-03"
+  ]
+ },
+ "zakrzew": {
+  "lat": 51.911499,
+  "lon": 18.897465,
+  "name": "Zakrzew",
+  "stop_ids": [
+   "DK72-243",
+   "DK72-244"
+  ]
+ },
+ "zalesie": {
+  "lat": 51.779606,
+  "lon": 19.774819,
+  "name": "Zalesie",
+  "stop_ids": [
+   "DW715-05",
+   "DW715-06"
+  ]
+ },
+ "zalesie-skrzyzowanie-witkowice-rochna": {
+  "lat": 51.775507,
+  "lon": 19.778647,
+  "name": "Zalesie, skrzyżowanie Witkowice/Rochna",
+  "stop_ids": [
+   "DW715-07",
+   "DW715-08"
+  ]
+ },
+ "zalew": {
+  "lat": 51.732393,
+  "lon": 19.208758,
+  "name": "Zalew",
+  "stop_ids": [
+   "LUT-35",
+   "LUT-36"
+  ]
+ },
+ "zapady": {
+  "lat": 51.900003,
+  "lon": 20.064182,
+  "name": "Zapady",
+  "stop_ids": [
+   "GDZ-005",
+   "GDZ-006"
+  ]
+ },
+ "zarnow-pl-pilsudskiego-rynek": {
+  "lat": 51.248014,
+  "lon": 20.171671,
+  "name": "Żarnów, Pl. Piłsudskiego/Rynek",
+  "stop_ids": [
+   "DK74-045",
+   "DK74-046"
+  ]
+ },
+ "zawady": {
+  "lat": 51.392049,
+  "lon": 19.369956,
+  "name": "Zawady",
+  "stop_ids": [
+   "DW485-42",
+   "DW485-43"
+  ]
+ },
+ "zawodzie-5": {
+  "lat": 51.612451,
+  "lon": 19.685999,
+  "name": "Zawodzie 5/7",
+  "stop_ids": [
+   "CZRN-12-E",
+   "CZRN-13-W"
+  ]
+ },
+ "zawodzie-7": {
+  "lat": 51.612587,
+  "lon": 19.685961,
+  "name": "Zawodzie 7",
+  "stop_ids": [
+   "CZRN-13-W"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "zbylowice": {
+  "lat": 51.158112,
+  "lon": 19.871388,
+  "name": "Zbyłowice",
+  "stop_ids": [
+   "RECN-07",
+   "RECN-08"
+  ]
+ },
+ "zdzary": {
+  "lat": 51.658344,
+  "lon": 20.4614,
+  "name": "Żdżary",
+  "stop_ids": [
+   "DW707-07",
+   "DW707-08"
+  ]
+ },
+ "zdziechow": {
+  "lat": 51.775672,
+  "lon": 19.18735,
+  "name": "Zdziechów",
+  "stop_ids": [
+   "LUT-25",
+   "LUT-26"
+  ]
+ },
+ "zelazna": {
+  "lat": 51.866775,
+  "lon": 20.122038,
+  "name": "Żelazna",
+  "stop_ids": [
+   "1303E_013",
+   "1303E_014"
+  ]
+ },
+ "zgierz-1-maja-lodzka": {
+  "lat": 51.847561,
+  "lon": 19.413852,
+  "name": "Zgierz, 1 Maja-Łódzka",
+  "stop_ids": [
+   "ZGR-001"
+  ]
+ },
+ "zgierz-1-maja-pilsudskiego": {
+  "lat": 51.861272,
+  "lon": 19.416204,
+  "name": "Zgierz, 1 Maja-Piłsudskiego",
+  "stop_ids": [
+   "3262"
+  ]
+ },
+ "zgierz-1-maja-plac-kilinskiego": {
+  "lat": 51.854648,
+  "lon": 19.416465,
+  "name": "Zgierz, 1 Maja-Plac Kilińskiego",
+  "stop_ids": [
+   "ZGR-014",
+   "ZGR-015"
+  ]
+ },
+ "zgierz-3-maja-1-maja": {
+  "lat": 51.852745,
+  "lon": 19.414893,
+  "name": "Zgierz, 3 Maja-1 Maja",
+  "stop_ids": [
+   "ZGR-004",
+   "ZGR-005",
+   "zgierz-3-maja-1-maja01-ertgy"
+  ]
+ },
+ "zgierz-3-maja-1-maja-01": {
+  "lat": 51.85297,
+  "lon": 19.41352,
+  "name": "Zgierz 3 Maja/1 Maja 01",
+  "stop_ids": [
+   "zgierz-3-maja-1-maja01-ertgy"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "zgierz-3-maja-armii-krajowej": {
+  "lat": 51.854719,
+  "lon": 19.407236,
+  "name": "Zgierz, 3 Maja-Armii Krajowej",
+  "stop_ids": [
+   "ZGR-006",
+   "ZGR-007"
+  ]
+ },
+ "zgierz-3-maja-lodzka": {
+  "lat": 51.854731,
+  "lon": 19.407193,
+  "name": "Zgierz, 3 Maja-Łódzka",
+  "stop_ids": [
+   "zgierz-3-maja-lodzka01-ejz2q",
+   "zgierz-3-maja-lodzka02-ejgk4"
+  ]
+ },
+ "zgierz-3-maja-lodzka-02": {
+  "lat": 51.854828,
+  "lon": 19.407019,
+  "name": "Zgierz 3 Maja/Łódzka 02",
+  "stop_ids": [
+   "zgierz-3-maja-lodzka02-ejgk4"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "zgierz-aleksandrowska-126": {
+  "lat": 51.846581,
+  "lon": 19.371761,
+  "name": "Zgierz, Aleksandrowska 126/129",
+  "stop_ids": [
+   "zgierz-aleksandrowska-12602-d9sz5",
+   "zgierz-aleksandrowska-12901-dakr7"
+  ]
+ },
+ "zgierz-aleksandrowska-129": {
+  "lat": 51.846672,
+  "lon": 19.372065,
+  "name": "Zgierz Aleksandrowska 129 01",
+  "stop_ids": [
+   "zgierz-aleksandrowska-12901-dakr7"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "zgierz-aleksandrowska-skosna": {
+  "lat": 51.843828,
+  "lon": 19.364041,
+  "name": "Zgierz, Aleksandrowska-Skośna",
+  "stop_ids": [
+   "zgierz-aleksandrowska-skosna01-d16rs",
+   "zgierz-aleksandrowska-skosna02-cz9bo"
+  ]
+ },
+ "zgierz-aleksandrowska-skosna-02": {
+  "lat": 51.843605,
+  "lon": 19.363316,
+  "name": "Zgierz Aleksandrowska/Skośna 02",
+  "stop_ids": [
+   "zgierz-aleksandrowska-skosna02-cz9bo"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "zgierz-dluga-lagiewnicka": {
+  "lat": 51.850864,
+  "lon": 19.442118,
+  "name": "Zgierz, Długa-Łagiewnicka",
+  "stop_ids": [
+   "3022",
+   "3023"
+  ]
+ },
+ "zgierz-dluga-plac-kilinskiego": {
+  "lat": 51.854703,
+  "lon": 19.416537,
+  "name": "Zgierz, Długa-Plac Kilińskiego",
+  "stop_ids": [
+   "ZGR-016",
+   "ZGR-017"
+  ]
+ },
+ "zgierz-dluga-sierakowskiego": {
+  "lat": 51.851846,
+  "lon": 19.435541,
+  "name": "Zgierz, Długa-Sierakowskiego",
+  "stop_ids": [
+   "3024",
+   "3025"
+  ]
+ },
+ "zgierz-dluga-sklodowskiej-curie": {
+  "lat": 51.853968,
+  "lon": 19.421328,
+  "name": "Zgierz, Długa-Skłodowskiej-Curie",
+  "stop_ids": [
+   "3028",
+   "3029"
+  ]
+ },
+ "zgierz-dluga-spacerowa": {
+  "lat": 51.853183,
+  "lon": 19.426681,
+  "name": "Zgierz, Długa-Spacerowa",
+  "stop_ids": [
+   "3026",
+   "3027"
+  ]
+ },
+ "zgierz-galczynskiego": {
+  "lat": 51.861086,
+  "lon": 19.393923,
+  "name": "Zgierz, Gałczyńskiego-Parzęczewska",
+  "stop_ids": [
+   "zgierz-galczynskiego-delikatesty-centrum3043-e2qr6",
+   "zgierz-galczynskiego3042-e2m4j"
+  ]
+ },
+ "zgierz-galczynskiego-3042": {
+  "lat": 51.861137,
+  "lon": 19.393856,
+  "name": "Zgierz Gałczyńskiego 3042",
+  "stop_ids": [
+   "zgierz-galczynskiego3042-e2m4j"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "zgierz-galczynskiego-aleksandrowska": {
+  "lat": 51.853643,
+  "lon": 19.389844,
+  "name": "Zgierz, Gałczyńskiego-Aleksandrowska",
+  "stop_ids": [
+   "ZGR-035"
+  ]
+ },
+ "zgierz-galczynskiego-tuwima": {
+  "lat": 51.857777,
+  "lon": 19.390844,
+  "name": "Zgierz, Gałczyńskiego-Tuwima",
+  "stop_ids": [
+   "ZGR-037",
+   "zgierz-galczynskiego-tuwima3044-dyhyb",
+   "zgierz-galczynskiego-tuwima3045-dz53u"
+  ]
+ },
+ "zgierz-galczynskiego-tuwima-3044": {
+  "lat": 51.85791,
+  "lon": 19.390697,
+  "name": "Zgierz Gałczyńskiego/Tuwima 3044",
+  "stop_ids": [
+   "zgierz-galczynskiego-tuwima3044-dyhyb"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "zgierz-galczynskiego-tuwima-3045": {
+  "lat": 51.858604,
+  "lon": 19.391197,
+  "name": "Zgierz Gałczyńskiego/Tuwima 3045",
+  "stop_ids": [
+   "zgierz-galczynskiego-tuwima3045-dz53u"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "zgierz-galczynskiego-tuwima-policja": {
+  "lat": 51.858577,
+  "lon": 19.391227,
+  "name": "Zgierz, Gałczyńskiego-Tuwima (Policja)",
+  "stop_ids": [
+   "ZGR-039"
+  ]
+ },
+ "zgierz-kolejowa-dworzec-pkp": {
+  "lat": 51.849458,
+  "lon": 19.424817,
+  "name": "Zgierz, Kolejowa-Dworzec PKP",
+  "stop_ids": [
+   "ZGR-018"
+  ]
+ },
+ "zgierz-leczycka-musierowicza": {
+  "lat": 51.864454,
+  "lon": 19.399974,
+  "name": "Zgierz, Łęczycka-Musierowicza",
+  "stop_ids": [
+   "ZGR-010",
+   "ZGR-011"
+  ]
+ },
+ "zgierz-leczycka-orzeszkowej": {
+  "lat": 51.860375,
+  "lon": 19.403815,
+  "name": "Zgierz, Łęczycka-Orzeszkowej",
+  "stop_ids": [
+   "ZGR-008"
+  ]
+ },
+ "zgierz-leczycka-poczta": {
+  "lat": 51.859583,
+  "lon": 19.404456,
+  "name": "Zgierz, Łęczycka-poczta",
+  "stop_ids": [
+   "ZGR-009"
+  ]
+ },
+ "zgierz-ozorkowska-jabloniowa": {
+  "lat": 51.875909,
+  "lon": 19.392373,
+  "name": "Zgierz, Ozorkowska-Jabłoniowa",
+  "stop_ids": [
+   "ZGR-012",
+   "ZGR-013"
+  ]
+ },
+ "zgierz-parzeczewska-cmentarz": {
+  "lat": 51.859508,
+  "lon": 19.397764,
+  "name": "Zgierz, Parzęczewska-cmentarz",
+  "stop_ids": [
+   "ZGR-043"
+  ]
+ },
+ "zgierz-parzeczewska-galczynskiego": {
+  "lat": 51.860858,
+  "lon": 19.395294,
+  "name": "Zgierz, Parzęczewska-Gałczyńskiego",
+  "stop_ids": [
+   "ZGR-041"
+  ]
+ },
+ "zgierz-piatkowska-kasprowicza-rondo": {
+  "lat": 51.872491,
+  "lon": 19.408181,
+  "name": "Zgierz, Piątkowska-Kasprowicza (rondo)",
+  "stop_ids": [
+   "ZGR-023",
+   "ZGR-024"
+  ]
+ },
+ "zgierz-piatkowska-kasprowicza-rondo-2": {
+  "name": "Zgierz, Piątkowska-Kasprowicza (rondo)",
+  "stop_ids": [
+   "ZGR-024"
+  ],
+  "zniknal": "2026-12-05"
+ },
+ "zgierz-piatkowska-park": {
+  "lat": 51.859859,
+  "lon": 19.406569,
+  "name": "Zgierz, Piątkowska-park",
+  "stop_ids": [
+   "ZGR-019",
+   "ZGR-020"
+  ]
+ },
+ "zgierz-piatkowska-polnocna": {
+  "lat": 51.866034,
+  "lon": 19.407254,
+  "name": "Zgierz, Piątkowska-Północna",
+  "stop_ids": [
+   "ZGR-021",
+   "ZGR-022"
+  ]
+ },
+ "zgierz-pilsudskiego-szkola-nr-1": {
+  "lat": 51.86118,
+  "lon": 19.408771,
+  "name": "Zgierz, Piłsudskiego-szkoła nr 1",
+  "stop_ids": [
+   "3036",
+   "3037"
+  ]
+ },
+ "zgierz-targowa-plac-targowy": {
+  "lat": 51.856273,
+  "lon": 19.398868,
+  "name": "Zgierz, Targowa-plac Targowy",
+  "stop_ids": [
+   "ZGR-025"
+  ]
+ },
+ "zgierz-wiosny-ludow-aleksandrowska": {
+  "lat": 51.851765,
+  "lon": 19.381865,
+  "name": "Zgierz, Wiosny Ludów-Aleksandrowska",
+  "stop_ids": [
+   "ZGR-026",
+   "ZGR-027"
+  ]
+ },
+ "zgierz-wiosny-ludow-aniolowska": {
+  "lat": 51.853576,
+  "lon": 19.346261,
+  "name": "Zgierz, Wiosny Ludów-Aniołowska",
+  "stop_ids": [
+   "ZGR-033",
+   "ZGR-034"
+  ]
+ },
+ "zgierz-wiosny-ludow-cegielniana": {
+  "lat": 51.851371,
+  "lon": 19.373196,
+  "name": "Zgierz, Wiosny Ludów-Cegielniana",
+  "stop_ids": [
+   "ZGR-028",
+   "ZGR-029"
+  ]
+ },
+ "zgierz-wiosny-ludow-daleka": {
+  "lat": 51.85054,
+  "lon": 19.367759,
+  "name": "Zgierz, Wiosny Ludów-Daleka",
+  "stop_ids": [
+   "ZGR-030"
+  ]
+ },
+ "zgierz-wiosny-ludow-krogulec": {
+  "lat": 51.851644,
+  "lon": 19.35633,
+  "name": "Zgierz, Wiosny Ludów-Krogulec",
+  "stop_ids": [
+   "ZGR-031",
+   "ZGR-032"
+  ]
+ },
+ "zgnile-bloto-30b": {
+  "lat": 51.80665,
+  "lon": 19.229724,
+  "name": "Zgniłe Błoto 30B",
+  "stop_ids": [
+   "zgnile-bloto-30b01-87yde",
+   "zgnile-bloto-30b02-871yr"
+  ]
+ },
+ "zgnile-bloto-30b-02": {
+  "lat": 51.80668,
+  "lon": 19.229382,
+  "name": "Zgniłe Błoto 30B 02",
+  "stop_ids": [
+   "zgnile-bloto-30b02-871yr"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "zgnile-bloto-5": {
+  "lat": 51.804886,
+  "lon": 19.240467,
+  "name": "Zgniłe Błoto 5",
+  "stop_ids": [
+   "zgnile-bloto-501-8mm4w",
+   "zgnile-bloto-502-8k1jm"
+  ]
+ },
+ "zgnile-bloto-5-02": {
+  "lat": 51.80502,
+  "lon": 19.239466,
+  "name": "Zgniłe Błoto 5 02",
+  "stop_ids": [
+   "zgnile-bloto-502-8k1jm"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "zgnile-bloto-na-wys-dz-nr-61": {
+  "lat": 51.81335,
+  "lon": 19.200308,
+  "name": "Zgniłe Błoto, na wys. dz. nr 61",
+  "stop_ids": [
+   "zgnile-bloto-na-wys-dz-nr-6101-75w1w",
+   "zgnile-bloto-na-wys-dz-nr-6102-75djb"
+  ]
+ },
+ "zgnile-bloto-na-wys-dz-nr-61-02": {
+  "lat": 51.81352,
+  "lon": 19.200096,
+  "name": "Zgniłe Błoto na wys. Dz. nr 61 02",
+  "stop_ids": [
+   "zgnile-bloto-na-wys-dz-nr-6102-75djb"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "zlota-i": {
+  "lat": 51.771345,
+  "lon": 20.151385,
+  "name": "Złota I",
+  "stop_ids": [
+   "DK72-025",
+   "DK72-026"
+  ]
+ },
+ "zlota-ii": {
+  "lat": 51.776245,
+  "lon": 20.118679,
+  "name": "Złota II",
+  "stop_ids": [
+   "DK72-023",
+   "DK72-024"
+  ]
+ },
+ "zlota-ii-2": {
+  "name": "Złota II",
+  "stop_ids": [
+   "DK72-024"
+  ],
+  "zniknal": "2026-12-05"
+ },
+ "zlotniki": {
+  "lat": 51.872631,
+  "lon": 19.073131,
+  "name": "Złotniki",
+  "stop_ids": [
+   "DK72-221",
+   "DK72-222"
+  ]
+ },
+ "zlotniki-2": {
+  "name": "Złotniki",
+  "stop_ids": [
+   "DK72-222"
+  ],
+  "zniknal": "2026-12-05"
+ },
+ "zlotniki-kolonia": {
+  "lat": 51.875713,
+  "lon": 19.056499,
+  "name": "Złotniki Kolonia",
+  "stop_ids": [
+   "DK72-223",
+   "DK72-224"
+  ]
+ },
+ "zuski-skrzyzowanie": {
+  "lat": 51.688005,
+  "lon": 20.403385,
+  "name": "Zuski-skrzyżowanie",
+  "stop_ids": [
+   "DW707-13",
+   "DW707-14"
+  ]
+ },
+ "zychlin-narutowicza-osiedle": {
+  "lat": 52.234373,
+  "lon": 19.624076,
+  "name": "Żychlin, Narutowicza-osiedle",
+  "stop_ids": [
+   "DW583-12"
+  ]
+ },
+ "zychlin-narutowicza-szkola": {
+  "lat": 52.235755,
+  "lon": 19.62535,
+  "name": "Żychlin, Narutowicza-szkoła",
+  "stop_ids": [
+   "DW583-11"
+  ]
+ },
+ "zychlin-narutowicza-trzy-krzyze": {
+  "lat": 52.22855,
+  "lon": 19.620317,
+  "name": "Żychlin, Narutowicza (Trzy Krzyże)",
+  "stop_ids": [
+   "DW583-09",
+   "DW583-10"
+  ]
+ },
+ "zychlin-sarnicka-14": {
+  "lat": 52.248855,
+  "lon": 19.630352,
+  "name": "Żychlin, Sarnicka 14",
+  "stop_ids": [
+   "DW583-15"
+  ]
+ },
+ "zychlin-sarnicka-9": {
+  "lat": 52.248347,
+  "lon": 19.629392,
+  "name": "Żychlin, Sarnicka 9",
+  "stop_ids": [
+   "DW583-16"
+  ]
+ },
+ "zychlin-traugutta": {
+  "lat": 52.241309,
+  "lon": 19.627951,
+  "name": "Żychlin, Traugutta",
+  "stop_ids": [
+   "DW583-13"
+  ]
+ },
+ "zychlin-traugutta-bloki": {
+  "lat": 52.24133,
+  "lon": 19.627728,
+  "name": "Żychlin, Traugutta-bloki",
+  "stop_ids": [
+   "DW583-14"
+  ]
+ },
+ "zygmuntow": {
+  "lat": 51.784996,
+  "lon": 19.09914,
+  "name": "Zygmuntów",
+  "stop_ids": [
+   "LUT-07",
+   "LUT-08"
+  ]
+ },
+ "zytowice-20": {
+  "lat": 51.697202,
+  "lon": 19.247214,
+  "name": "Żytowice 20/20A",
+  "stop_ids": [
+   "PAB-909",
+   "PAB-910"
+  ]
+ },
+ "zytowice-20-2": {
+  "lat": 51.697101,
+  "lon": 19.247306,
+  "name": "Żytowice 20",
+  "stop_ids": [
+   "PAB-910"
+  ],
+  "zniknal": "2026-12-23"
+ },
+ "zytowice-20a": {
+  "lat": 51.697303,
+  "lon": 19.247123,
+  "name": "Żytowice 20A",
+  "stop_ids": [
+   "PAB-909"
+  ],
+  "zniknal": "2026-12-06"
+ },
+ "zytowice-kapliczka": {
+  "lat": 51.699182,
+  "lon": 19.237226,
+  "name": "Żytowice (kapliczka)",
+  "stop_ids": [
+   "PAB-911",
+   "PAB-912"
+  ]
+ }
+}

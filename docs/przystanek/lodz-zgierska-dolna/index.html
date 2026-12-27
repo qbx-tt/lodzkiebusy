@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pl" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Łódź, Zgierska-Dolna – odjazdy i rozkład jazdy</title>
+<meta name="description" content="Najbliższe odjazdy i rozkład jazdy z przystanku Łódź, Zgierska-Dolna. Linie: Łęczyca - Łódź.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href="../../zasoby/logo-znak.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../../zasoby/favicon-32.png">
+<link rel="apple-touch-icon" href="../../zasoby/apple-touch-icon.png">
+<meta name="theme-color" content="#034F9B">
+<link rel="stylesheet" href="../../zasoby/style.css">
+<script defer src="../../zasoby/app.js"></script>
+</head>
+<body>
+<header class="top"><a href="../../index.html"><img class="lg" src="../../zasoby/logo-znak.png" alt="" width="120" height="120">Łódzkie Busy</a></header>
+<main>
+<p class="crumb"><a id="wstecz" href="../../index.html">← Strona główna</a></p>
+<h1>Łódź, Zgierska-Dolna</h1>
+<div class="akcje"><button type="button" class="btn gw" data-fav="s" data-g="lodz-zgierska-dolna">☆ Dodaj do ulubionych</button><button type="button" class="btn udo">Udostępnij</button><span class="small udo-info" role="status"></span></div>
+<div id="kom" data-grupa="lodz-zgierska-dolna" data-lines="LEC1 LEC2"></div>
+<div class="komunikat" id="swieta" hidden><span class="txt"></span> <button type="button" class="btn" id="swieta-ok">OK</button></div>
+<p class="small"><a href="../../mapa/#p=lodz-zgierska-dolna">Pokaż przystanek na mapie</a></p>
+<div id="filtry" class="filtry" hidden></div>
+<div class="tabs" role="tablist"><button id="tab-odj" class="on" type="button">Odjazdy</button><button id="tab-lin" type="button">Linie</button></div>
+<section id="p-odj" data-grupa="lodz-zgierska-dolna">
+<h2 id="odj-tyt" class="tyt"></h2>
+<p class="small podp">Kliknij w godzinę odjazdu, aby zobaczyć szczegóły kursu.</p>
+<div class="ster"><button id="caly" class="btn" type="button">Cały dzień</button><button id="inny" class="btn" type="button">Wybierz inny dzień</button><button id="powrot" class="btn" type="button" hidden>Najbliższe odjazdy</button></div>
+<div class="ster" id="dzien-box" hidden><label>Dzień <input type="date" id="dzien"></label> <span class="small" id="dzien-info"></span></div>
+<div class="ster"><button id="wczesniej" class="btn" type="button" hidden>Wcześniejsze</button></div>
+<div id="lista"><noscript><p class="small">Najbliższe odjazdy wymagają włączonego JavaScriptu. Zobacz zakładkę „Linie”.</p></noscript></div>
+<div class="ster"><button id="pozniej" class="btn" type="button">Późniejsze</button></div>
+<p class="small">Czasy są liczone z rozkładu jazdy, a nie z pozycji pojazdów (to nie jest śledzenie na żywo). Rzeczywisty odjazd może się różnić.</p>
+</section>
+<section id="p-lin"><h2>Linie i kierunki</h2><p class="small">Wybierz linię, aby zobaczyć pełny rozkład jazdy dla danego kierunku.</p><div class="kafel" data-tile="0"><h3>kier. Łódź Lutomierska</h3><ul><li data-ag="Dynamic Travel"><a class="lin" href="lec1-lodz-lutomierska/"><span class="pill">Łęczyca - Łódź</span><span class="przew">Dynamic Travel</span><span class="kier">→ Łódź Lutomierska</span></a></li><li data-ag="Wicher Travel"><a class="lin" href="lec2-lodz-lutomierska/"><span class="pill">Łęczyca - Łódź</span><span class="przew">Wicher Travel</span><span class="kier">→ Łódź Lutomierska</span></a></li></ul></div><div class="kafel" data-tile="1"><h3>kier. Łęczyca</h3><ul><li data-ag="Dynamic Travel"><a class="lin" href="lec1-leczyca/"><span class="pill">Łęczyca - Łódź</span><span class="przew">Dynamic Travel</span><span class="kier">→ Łęczyca</span></a></li><li data-ag="Wicher Travel"><a class="lin" href="lec2-leczyca/"><span class="pill">Łęczyca - Łódź</span><span class="przew">Wicher Travel</span><span class="kier">→ Łęczyca</span></a></li></ul></div></section>
+<section><h2>Pobliskie przystanki</h2><ul class="blisko"><li><a href="../lodz-zachodnia-limanowskiego/">Łódź, Zachodnia-Limanowskiego</a> <span class="small">405 m</span></li><li><a href="../lodz-zachodnia-lutomierska/">Łódź, Zachodnia-Lutomierska</a> <span class="small">772 m</span></li><li><a href="../lodz-lutomierska-zachodnia/">Łódź, Lutomierska-Zachodnia</a> <span class="small">773 m</span></li></ul></section>
+<dialog id="kurs" class="kurs" aria-labelledby="kurs-tyt"><div class="dh"><strong id="kurs-tyt"></strong><button type="button" class="btn" id="kurs-x">Zamknij</button></div><div id="kurs-body"></div></dialog>
+</main>
+<nav class="bottom" aria-label="Główne"><a href="../../index.html" class=""><b>⌂</b>Start</a><a href="../../rozklady/" class=""><b>≡</b>Rozkłady</a><a href="../../mapa/" class=""><b>◉</b>Mapa</a><a href="../../komunikaty/" class=""><b>!</b>Komunikaty</a><a href="../../wiecej/" class=""><b>⋯</b>Więcej</a></nav>
+</body>
+</html>

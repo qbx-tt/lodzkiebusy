@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pl" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Brzeziny, Wojska Polskiego-Modrzewskiego – odjazdy i rozkład jazdy</title>
+<meta name="description" content="Najbliższe odjazdy i rozkład jazdy z przystanku Brzeziny, Wojska Polskiego-Modrzewskiego. Linie: Brzeziny - Jeżów, Brzeziny - Osiny, Koluszki - Brzeziny.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href="../../zasoby/logo-znak.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../../zasoby/favicon-32.png">
+<link rel="apple-touch-icon" href="../../zasoby/apple-touch-icon.png">
+<meta name="theme-color" content="#034F9B">
+<link rel="stylesheet" href="../../zasoby/style.css">
+<script defer src="../../zasoby/app.js"></script>
+</head>
+<body>
+<header class="top"><a href="../../index.html"><img class="lg" src="../../zasoby/logo-znak.png" alt="" width="120" height="120">Łódzkie Busy</a></header>
+<main>
+<p class="crumb"><a id="wstecz" href="../../index.html">← Strona główna</a></p>
+<h1>Brzeziny, Wojska Polskiego-Modrzewskiego</h1>
+<div class="akcje"><button type="button" class="btn gw" data-fav="s" data-g="brzeziny-wojska-polskiego-modrzewskiego">☆ Dodaj do ulubionych</button><button type="button" class="btn udo">Udostępnij</button><span class="small udo-info" role="status"></span></div>
+<div id="kom" data-grupa="brzeziny-wojska-polskiego-modrzewskiego" data-lines="BRZ1 BRZ2 KOL2"></div>
+<div class="komunikat" id="swieta" hidden><span class="txt"></span> <button type="button" class="btn" id="swieta-ok">OK</button></div>
+<p class="small"><a href="../../mapa/#p=brzeziny-wojska-polskiego-modrzewskiego">Pokaż przystanek na mapie</a></p>
+<div id="filtry" class="filtry" hidden></div>
+<div class="tabs" role="tablist"><button id="tab-odj" class="on" type="button">Odjazdy</button><button id="tab-lin" type="button">Linie</button></div>
+<section id="p-odj" data-grupa="brzeziny-wojska-polskiego-modrzewskiego">
+<h2 id="odj-tyt" class="tyt"></h2>
+<p class="small podp">Kliknij w godzinę odjazdu, aby zobaczyć szczegóły kursu.</p>
+<div class="ster"><button id="caly" class="btn" type="button">Cały dzień</button><button id="inny" class="btn" type="button">Wybierz inny dzień</button><button id="powrot" class="btn" type="button" hidden>Najbliższe odjazdy</button></div>
+<div class="ster" id="dzien-box" hidden><label>Dzień <input type="date" id="dzien"></label> <span class="small" id="dzien-info"></span></div>
+<div class="ster"><button id="wczesniej" class="btn" type="button" hidden>Wcześniejsze</button></div>
+<div id="lista"><noscript><p class="small">Najbliższe odjazdy wymagają włączonego JavaScriptu. Zobacz zakładkę „Linie”.</p></noscript></div>
+<div class="ster"><button id="pozniej" class="btn" type="button">Późniejsze</button></div>
+<p class="small">Czasy są liczone z rozkładu jazdy, a nie z pozycji pojazdów (to nie jest śledzenie na żywo). Rzeczywisty odjazd może się różnić.</p>
+</section>
+<section id="p-lin"><h2>Linie i kierunki</h2><p class="small">Wybierz linię, aby zobaczyć pełny rozkład jazdy dla danego kierunku.</p><div class="kafel" data-tile="0"><h3>kier. Brzeziny, Koluszki</h3><ul><li data-ag="Lak Auto"><a class="lin" href="brz2-brzeziny/"><span class="pill">Brzeziny - Osiny</span><span class="przew">Lak Auto</span><span class="kier">→ Brzeziny</span></a></li><li data-ag="Kasz-Bus"><a class="lin" href="kol2-koluszki/"><span class="pill">Koluszki - Brzeziny</span><span class="przew">Kasz-Bus</span><span class="kier">→ Koluszki</span></a></li></ul></div><div class="kafel" data-tile="1"><h3>kier. Brzeziny, Osiny</h3><ul><li data-ag="Handy Bus"><a class="lin" href="brz1-brzeziny/"><span class="pill">Brzeziny - Jeżów</span><span class="przew">Handy Bus</span><span class="kier">→ Brzeziny</span></a></li><li data-ag="Lak Auto"><a class="lin" href="brz2-osiny/"><span class="pill">Brzeziny - Osiny</span><span class="przew">Lak Auto</span><span class="kier">→ Osiny</span></a></li><li data-ag="Kasz-Bus"><a class="lin" href="kol2-brzeziny/"><span class="pill">Koluszki - Brzeziny</span><span class="przew">Kasz-Bus</span><span class="kier">→ Brzeziny</span></a></li></ul></div></section>
+<section><h2>Pobliskie przystanki</h2><ul class="blisko"><li><a href="../brzeziny-modrzewskiego-biedronka/">Brzeziny, Modrzewskiego-Biedronka</a> <span class="small">338 m</span></li><li><a href="../brzeziny-lasockich-2-10/">Brzeziny, Lasockich 2/10</a> <span class="small">460 m</span></li><li><a href="../brzeziny-glowackiego/">Brzeziny, Głowackiego</a> <span class="small">501 m</span></li><li><a href="../brzeziny-bohaterow-warszawy/">Brzeziny, Bohaterów Warszawy</a> <span class="small">530 m</span></li><li><a href="../brzeziny-traugutta/">Brzeziny, Traugutta</a> <span class="small">530 m</span></li></ul></section>
+<dialog id="kurs" class="kurs" aria-labelledby="kurs-tyt"><div class="dh"><strong id="kurs-tyt"></strong><button type="button" class="btn" id="kurs-x">Zamknij</button></div><div id="kurs-body"></div></dialog>
+</main>
+<nav class="bottom" aria-label="Główne"><a href="../../index.html" class=""><b>⌂</b>Start</a><a href="../../rozklady/" class=""><b>≡</b>Rozkłady</a><a href="../../mapa/" class=""><b>◉</b>Mapa</a><a href="../../komunikaty/" class=""><b>!</b>Komunikaty</a><a href="../../wiecej/" class=""><b>⋯</b>Więcej</a></nav>
+</body>
+</html>
