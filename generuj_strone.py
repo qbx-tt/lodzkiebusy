@@ -5,7 +5,7 @@ Użycie: python generuj_strone.py wyjscie [--url https://uzytkownik.github.io/re
 Podgląd: cd wyjscie && python -m http.server 8000  ->  http://localhost:8000"""
 import sys
 if sys.version_info < (3, 8): sys.exit("Wymagany Python 3.8 lub nowszy.")
-import argparse, html, json, os, re, shutil
+import argparse, hashlib, html, json, os, re, shutil
 from urllib.parse import urlparse, quote
 
 ap = argparse.ArgumentParser()
@@ -21,11 +21,13 @@ DAYN = {"RB": "Dzień roboczy", "SB": "Sobota", "ND": "Niedziela i święta"}
 NAV = [("start", "Start", "⌂", "index.html"), ("rozklady", "Rozkłady", "≡", "rozklady/"), ("mapa", "Mapa", "◉", "mapa/"),
        ("komunikaty", "Komunikaty", "!", "komunikaty/"), ("wiecej", "Więcej", "⋯", "wiecej/")]
 NAME = "Łódzkie Busy"
+# numer wersji plików CSS/JS w adresie (?v=...) – przeglądarki nie używają starej kopii po aktualizacji strony
+ASSET_V = hashlib.md5(b"".join(open(os.path.join(HERE, "zasoby", f), "rb").read() for f in ("style.css", "app.js"))).hexdigest()[:8]
 LSLUG = {l["route"]: l["slug"] for l in lines_idx}
 
 for p in ("przystanek", "zasoby", "faq", "linia", "rozklady"):
     shutil.rmtree(os.path.join(OUT, p), ignore_errors=True)
-for p in ("index.html", "404.html", "sitemap.xml", "robots.txt"):
+for p in ("index.html", "404.html", "sitemap.xml", "robots.txt", "sw.js", "manifest.webmanifest"):
     if os.path.exists(os.path.join(OUT, p)): os.remove(os.path.join(OUT, p))
 shutil.copytree(os.path.join(HERE, "zasoby"), os.path.join(OUT, "zasoby"))
 open(os.path.join(OUT, ".nojekyll"), "w").close()   # GitHub Pages: wyłącza przetwarzanie Jekyll (strona jest gotowym HTML)
@@ -39,6 +41,7 @@ DIALOG = '''<dialog id="kurs" class="kurs" aria-labelledby="kurs-tyt"><div class
 def page(title, desc, body, root, active="", noindex=False):
     has_dialog = ("data-board" in body) or ('id="lista"' in body) or ('id="ulub"' in body) or ('id="w-ulub"' in body)
     nav = "".join((f'<a href="{root}{h}" class="{"on" if k == active else ""}"><b>{ic}</b>{t}</a>' if h else f'<span class="off" title="wkrótce"><b>{ic}</b>{t}</span>') for k, t, ic, h in NAV)
+    hnav = "".join(f'<a href="{root}{h}" class="{"on" if k == active else ""}">{t}</a>' for k, t, ic, h in NAV if h)
     robots = '<meta name="robots" content="noindex, nofollow">' if (noindex or A.noindex) else ""
     return f'''<!DOCTYPE html>
 <html lang="pl" data-root="{root}">
@@ -48,15 +51,17 @@ def page(title, desc, body, root, active="", noindex=False):
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 {robots}
-<link rel="icon" type="image/svg+xml" href="{root}zasoby/logo-znak.png">
 <link rel="icon" type="image/png" sizes="32x32" href="{root}zasoby/favicon-32.png">
 <link rel="apple-touch-icon" href="{root}zasoby/apple-touch-icon.png">
 <meta name="theme-color" content="#034F9B">
-<link rel="stylesheet" href="{root}zasoby/style.css">
-<script defer src="{root}zasoby/app.js"></script>
+<link rel="manifest" href="{root}manifest.webmanifest">
+<link rel="stylesheet" href="{root}zasoby/style.css?v={ASSET_V}">
+<script defer src="{root}zasoby/app.js?v={ASSET_V}"></script>
 </head>
 <body>
-<header class="top"><a href="{root}index.html"><img class="lg" src="{root}zasoby/logo-znak.png" alt="" width="120" height="120">{NAME}</a></header>
+<header class="top"><div class="hd-in"><a class="brand" href="{root}index.html"><img class="lg" src="{root}zasoby/logo-znak.png" alt="" width="72" height="72"><span class="bn"><b class="bn1">{NAME}</b><small class="bn2">rozkłady jazdy · komunikacja podmiejska</small></span></a>
+<nav class="hd-nav" aria-label="Menu główne">{hnav}</nav>
+<div class="hd-czas"><div id="zegar" class="zegar" aria-live="off">--:--</div><div id="data" class="data"></div></div></div></header>
 <main>
 {body}
 {DIALOG if has_dialog else ""}
@@ -145,7 +150,7 @@ def group_page(g):
     bys = {b["slug"]: b for b in g["boards"]}
     tiles = ""
     for ti, t in enumerate(g["tiles"]):
-        lis = "".join(f'<li data-ag="{e(bys[bs]["agency"])}"><a class="lin" href="{bs}/">{line_label(bys[bs])}<span class="kier">→ {e(bys[bs]["headsign"])}</span></a></li>' for _, _, bs in t["lines"])
+        lis = "".join(f'<li data-ag="{e(bys[bs]["agency"])}" data-r="{e(bys[bs]["route"])}" data-d="{e(str(bys[bs]["dir"]))}"><a class="lin" href="{bs}/">{line_label(bys[bs])}<span class="kier">→ {e(bys[bs]["headsign"])}</span></a></li>' for _, _, bs in t["lines"])
         if lis: tiles += f'<div class="kafel" data-tile="{ti}"><h3>{e(t["label"])}</h3><ul>{lis}</ul></div>'
     near = "".join(f'<li><a href="../{sl}/">{e(dn)}</a> <span class="small">{m} m</span></li>' for sl, dn, m in g.get("near", []))
     body = f'''<p class="crumb"><a id="wstecz" href="../../index.html">← Strona główna</a></p>
@@ -155,6 +160,7 @@ def group_page(g):
 <div class="komunikat" id="swieta" hidden><span class="txt"></span> <button type="button" class="btn" id="swieta-ok">OK</button></div>
 <p class="small"><a href="../../mapa/#p={g["slug"]}">Pokaż przystanek na mapie</a></p>
 <div id="filtry" class="filtry" hidden></div>
+<div id="filtr-linia" class="fl-bar" hidden></div>
 <div class="tabs" role="tablist"><button id="tab-odj" class="on" type="button">Odjazdy</button><button id="tab-lin" type="button">Linie</button></div>
 <section id="p-odj" data-grupa="{g["slug"]}">
 <h2 id="odj-tyt" class="tyt"></h2>
@@ -174,8 +180,8 @@ def group_page(g):
     if g["boards"]: urls.append(rel[:-10])
     for b in g["boards"]: board_page(g, b)
 
-def stop_li(nm, sl, off, first, nr):
-    name = f'<a href="../../przystanek/{sl}/">{e(nm)}</a>' if sl else e(nm)
+def stop_li(nm, sl, off, first, nr, route="", dr=""):
+    name = f'<a href="../../przystanek/{sl}/#l={quote(str(route))}&amp;d={quote(str(dr))}">{e(nm)}</a>' if sl else e(nm)
     return f'<li data-sl="{sl}"><span class="nr">{nr}</span><span class="kor" aria-hidden="true"></span><span class="nm">{name}</span><span class="off-t">{"" if first else "+%d min" % off}</span></li>'
 
 def line_page(ln):
@@ -199,7 +205,7 @@ def line_page(ln):
         else: seen[t] = v["key"]
     def lbl(v): return labels[v["key"]]
     btns = "".join(f'<button type="button" class="btn dir{" on" if i == 0 else ""}" data-v="{e(v["key"])}" data-d="{v["dir"]}" data-h="{e(v["headsign"])}">{e(lbl(v))}</button>' for i, v in enumerate(vs))
-    lists = "".join(f'<ol class="trasa" data-v="{e(v["key"])}"{"" if i == 0 else " hidden"}>' + "".join(stop_li(nm, sl, off, i_ == 0, i_ + 1) for i_, (sid, nm, sl, off, la, lo) in enumerate(v["stops"])) + "</ol>" for i, v in enumerate(vs))
+    lists = "".join(f'<ol class="trasa" data-v="{e(v["key"])}"{"" if i == 0 else " hidden"}>' + "".join(stop_li(nm, sl, off, i_ == 0, i_ + 1, ln["route"], v["dir"]) for i_, (sid, nm, sl, off, la, lo) in enumerate(v["stops"])) + "</ol>" for i, v in enumerate(vs))
     b = {"source": ln["source"], "agencyUrl": ln["agencyUrl"]}
     body = f'''<p class="crumb"><a href="../../rozklady/">← Wszystkie linie</a></p>
 <h1>{e(ln["name"])}</h1>
@@ -240,8 +246,23 @@ write("ulubione/index.html", page(f"Ulubione – {NAME}", "Ulubione przystanki, 
 urls.append("ulubione/")
 write("wiecej/index.html", page(f"Więcej – {NAME}", "Ulubione, informacje o stronie i pomoc.", '''<h1>Więcej</h1>
 <ul class="lista-linii"><li><a class="lin" href="../ulubione/"><span class="pill">★ Ulubione</span><span class="kier">Zapisane przystanki, tabliczki i linie z najbliższymi odjazdami</span></a></li>
-<li><a class="lin" href="../faq/"><span class="pill">O stronie i FAQ</span><span class="kier">Skąd pochodzą dane, nieoficjalny charakter projektu, kontakt</span></a></li></ul>''', "../", "wiecej"))
+<li id="pwa" hidden><button type="button" class="lin" id="pwa-btn" style="width:100%;text-align:left;font:inherit"><span class="pill">⬇ Zainstaluj aplikację</span><span class="kier">Dodaj stronę do ekranu głównego – działa jak aplikacja</span></button></li>
+<li><a class="lin" href="../faq/"><span class="pill">O stronie i FAQ</span><span class="kier">Skąd pochodzą dane, nieoficjalny charakter projektu, kontakt</span></a></li></ul>
+<p id="pwa-ios" class="small" hidden>Na iPhonie i iPadzie: w Safari kliknij „Udostępnij”, a potem „Do ekranu początkowego”, aby dodać stronę jak aplikację.</p>''', "../", "wiecej"))
 urls.append("wiecej/")
+# ---------- PWA: manifest i service worker ----------
+write("manifest.webmanifest", json.dumps({
+    "id": "./", "name": NAME + " – rozkłady jazdy", "short_name": NAME, "description": "Nieoficjalne rozkłady jazdy autobusów podmiejskich wokół Łodzi.",
+    "lang": "pl", "start_url": "./", "scope": "./", "display": "standalone", "orientation": "any", "categories": ["travel", "transportation"],
+    "theme_color": "#034F9B", "background_color": "#E2ECFA",
+    "icons": [{"src": "zasoby/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+              {"src": "zasoby/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+              {"src": "zasoby/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}],
+    "shortcuts": [{"name": "Mapa", "url": "mapa/"}, {"name": "Komunikaty", "url": "komunikaty/"}, {"name": "Ulubione", "url": "ulubione/"}]}, ensure_ascii=False, indent=1))
+_dv = hashlib.md5(b"".join(open(os.path.join(OUT, "dane", f), "rb").read() for f in ("meta.json", "przystanki.json", "kalendarz.json", "komunikaty.json", "swieta.json") if os.path.exists(os.path.join(OUT, "dane", f)))).hexdigest()[:8]
+_pre = ["./", "mapa/", "rozklady/", "komunikaty/", "ulubione/", "wiecej/", "faq/", "zasoby/style.css?v=" + ASSET_V, "zasoby/app.js?v=" + ASSET_V,
+        "zasoby/logo-znak.png", "zasoby/icon-192.png", "dane/meta.json", "dane/przystanki.json", "dane/kalendarz.json", "dane/komunikaty.json", "dane/swieta.json"]
+write("sw.js", open(os.path.join(HERE, "zasoby", "sw-szablon.js"), encoding="utf-8").read().replace("__V__", ASSET_V + "-" + _dv).replace("__PRE__", json.dumps(_pre)))
 write("mapa/index.html", page(f"Mapa przystanków – {NAME}", "Mapa przystanków autobusowych podmiejskich wokół Łodzi z wyszukiwarką i lokalizacją.", '''<h1>Mapa przystanków</h1>
 <input id="m-szukaj" class="szukaj" type="search" autocomplete="off" placeholder="Szukaj przystanku na mapie" aria-controls="m-wyniki">
 <ul id="m-wyniki" class="wyniki"></ul>
@@ -249,9 +270,7 @@ write("mapa/index.html", page(f"Mapa przystanków – {NAME}", "Mapa przystankó
 <div id="mapa-wsz" class="mapa mapa-duza"><p class="small">Mapa wymaga JavaScriptu i połączenia z internetem.</p></div>
 <ul id="m-blisko" class="blisko"></ul>''', "../", "mapa"))
 urls.append("mapa/")
-write("index.html", page(f"{NAME} – rozkłady jazdy autobusów podmiejskich wokół Łodzi", "Nieoficjalne rozkłady jazdy i najbliższe odjazdy autobusów podmiejskich wokół Łodzi.", '''<div id="zegar" class="zegar" aria-live="off">--:--</div>
-<p id="data" class="data"></p>
-<div id="kom-start"></div>
+write("index.html", page(f"{NAME} – rozkłady jazdy autobusów podmiejskich wokół Łodzi", "Nieoficjalne rozkłady jazdy i najbliższe odjazdy autobusów podmiejskich wokół Łodzi.", '''<div id="kom-start"></div>
 <div id="w-ulub" hidden></div>
 <div id="w-blisko" hidden></div>
 <label class="etykieta" for="szukaj">Wyszukaj przystanek</label>

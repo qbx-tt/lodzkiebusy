@@ -200,8 +200,10 @@
       setTimeout(() => { q("l").textContent = v; q("fu").textContent = v; d.classList.remove("go"); }, 650);
     };
     const tick = () => { const n = now(), t = n.hh + n.mm; if (t === last) return; zegar.setAttribute("role", "img"); zegar.setAttribute("aria-label", "Godzina " + n.hh + ":" + n.mm); t.split("").forEach((ch, i) => setD(digs[i], ch, last !== "")); last = t; };
-    tick(); setInterval(tick, 5000);
-    $("#data").textContent = new Intl.DateTimeFormat("pl-PL", { timeZone: TZ, weekday: "long", day: "numeric", month: "long" }).format(new Date());
+    const dt = $("#data"), setDate = () => { if (dt) dt.textContent = new Intl.DateTimeFormat("pl-PL", { timeZone: TZ, weekday: "long", day: "numeric", month: "long" }).format(new Date()); };
+    tick(); setDate(); setInterval(() => { tick(); setDate(); }, 5000);
+  }
+  if ($("#szukaj")) {
     const inp = $("#szukaj"), out = $("#wyniki"); let list = null;
     const load = () => list ? Promise.resolve(list) : getJSON("dane/przystanki.json").then(l => (list = l));
     const show = items => { out.innerHTML = items.map(s => `<li><a href="${root}przystanek/${s[0]}/">${esc(s[1])}</a></li>`).join(""); };
@@ -270,24 +272,40 @@
     pOdj.hidden = false; pLin.hidden = true;
     tabs.forEach(b => b.addEventListener("click", () => { tabs.forEach(x => x.classList.toggle("on", x === b)); const odj = b.id === "tab-odj"; pOdj.hidden = !odj; pLin.hidden = odj; }));
     Promise.all([getJSON("dane/grupy/" + pOdj.dataset.grupa + ".json"), getJSON("dane/kalendarz.json"), getJSON("dane/swieta.json").catch(() => [])]).then(([g, cal, sw]) => {
-      let mode = "next", start = null, count = 6, day = null, fTile = null, fAg = null;
+      let drawChips = null, mode = "next", start = null, count = 6, day = null, fTile = null, fAg = null, fLine = null, fDir = null, preset = false;
+      { const hp = new URLSearchParams(location.hash.slice(1)), l = hp.get("l"), d = hp.get("d");   // wejście z widoku linii: #l=<linia>&d=<kierunek>
+        const bs0 = g.boards.filter(b => b.route === l && (!d || String(b.dir) === d));
+        if (l && bs0.length) { fLine = l; fDir = d || null; preset = true; if (bs0.every(b => b.tileIdx === bs0[0].tileIdx)) fTile = String(bs0[0].tileIdx); if (bs0.every(b => b.agency === bs0[0].agency)) fAg = bs0[0].agency || null; } }
       const fest = festBanner($("#swieta"), $("#swieta-ok"), false);
       const ags = [...new Set(g.boards.map(b => b.agency).filter(Boolean))].sort();
       const shortLbl = l => { const t = l.replace(/^kier\.\s*/, "→ "); return t.length > 34 ? t.slice(0, 33) + "…" : t; };
-      const fb = $("#filtry");
+      const fb = $("#filtry"), lb = $("#filtr-linia");
+      const paintTiles = () => {
+        $$(".kafel").forEach(k => k.hidden = fTile !== null && k.dataset.tile !== fTile);
+        $$(".kafel li").forEach(li => li.hidden = (fAg !== null && li.dataset.ag !== fAg) || (fLine !== null && li.dataset.r !== fLine) || (fDir !== null && li.dataset.d !== fDir));
+        $$(".kafel").forEach(k => { if (!k.hidden) k.hidden = $$("li:not([hidden])", k).length === 0; });
+      };
+      const dropLine = reset => { fLine = null; fDir = null; if (reset && preset) { fTile = null; fAg = null; } preset = false;
+        try { history.replaceState(null, "", location.pathname + location.search); } catch (er) {} };
+      const drawBar = () => {
+        if (fLine === null) { lb.hidden = true; return; }
+        const bs = g.boards.filter(b => b.route === fLine && (fDir === null || String(b.dir) === fDir));
+        lb.innerHTML = `<p>Pokazano odjazdy tylko linii <b>${esc(bs[0].routeName)}</b>${fDir !== null ? " w tym kierunku" : ""}. <a href="#" data-x="l">Pokaż wszystkie linie</a></p>`;
+        lb.hidden = false;
+      };
+      lb.addEventListener("click", e => { const x = e.target.closest("[data-x]"); if (!x) return; e.preventDefault(); dropLine(true); start = null; if (typeof drawChips === "function") drawChips(); paintTiles(); drawBar(); render(); });
+      paintTiles(); drawBar();
       if (g.tiles.length > 1 || ags.length > 1) {
         const chips = (arr, cur, key) => `<span class="grp">${arr.map(([v, t]) => `<button type="button" class="chip${v === cur ? " on" : ""}" data-f="${key}" data-v="${v === null ? "" : esc(v)}">${esc(t)}</button>`).join("")}</span>`;
-        const draw = () => {
+        const draw = drawChips = () => {
           fb.innerHTML = (g.tiles.length > 1 ? chips([[null, "Wszystkie kierunki"], ...g.tiles.map((t, i) => [String(i), shortLbl(t.label)])], fTile, "tile") : "") +
                          (ags.length > 1 ? chips([[null, "Wszyscy przewoźnicy"], ...ags.map(a => [a, a])], fAg, "ag") : "");
-          $$(".kafel").forEach(k => k.hidden = fTile !== null && k.dataset.tile !== fTile);
-          $$(".kafel li").forEach(li => li.hidden = fAg !== null && li.dataset.ag !== fAg);
-          $$(".kafel").forEach(k => { if (!k.hidden) k.hidden = $$("li:not([hidden])", k).length === 0; });
+          paintTiles();
         };
         fb.hidden = false; draw();
-        fb.addEventListener("click", e => { const b = e.target.closest(".chip"); if (!b) return; const v = b.dataset.v === "" ? null : b.dataset.v; if (b.dataset.f === "tile") fTile = v; else fAg = v; start = null; draw(); render(); });
+        fb.addEventListener("click", e => { const b = e.target.closest(".chip"); if (!b) return; const v = b.dataset.v === "" ? null : b.dataset.v; if (fLine !== null) { dropLine(false); drawBar(); } if (b.dataset.f === "tile") fTile = v; else fAg = v; start = null; draw(); render(); });
       }
-      const okB = b => (fTile === null || String(b.tileIdx) === fTile) && (fAg === null || b.agency === fAg);
+      const okB = b => (fTile === null || String(b.tileIdx) === fTile) && (fAg === null || b.agency === fAg) && (fLine === null || b.route === fLine) && (fDir === null || String(b.dir) === fDir);
       const itemsFor = ymd => itemsOn(g, ymd, cal, okB), row = rowHtml;
       lista.addEventListener("click", e => { const r = e.target.closest("[data-tr]"); if (r) openTrip(r.dataset.route, r.dataset.tr, { ymd: r.dataset.day, here: g.slug, group: g.slug, bslug: r.dataset.b }); });
       let render = () => {
@@ -508,4 +526,13 @@
       document.head.appendChild(sc);
     }).catch(() => { mapa.innerHTML = '<p class="small">Nie udało się wczytać danych trasy.</p>'; });
   }
+  // ---------- PWA: service worker, przycisk instalacji, komunikat o braku sieci ----------
+  if ("serviceWorker" in navigator && window.isSecureContext) navigator.serviceWorker.register(root + "sw.js").catch(() => {});
+  let instPrompt = null; const pwa = $("#pwa"), pwaIos = $("#pwa-ios"), standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+  window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); instPrompt = e; if (pwa) pwa.hidden = false; });
+  window.addEventListener("appinstalled", () => { instPrompt = null; if (pwa) pwa.hidden = true; });
+  if (pwa) $("#pwa-btn").addEventListener("click", () => { if (instPrompt) { instPrompt.prompt(); instPrompt = null; pwa.hidden = true; } });
+  if (pwaIos && !standalone && /iphone|ipad|ipod/i.test(navigator.userAgent)) pwaIos.hidden = false;
+  const offBar = document.createElement("div"); offBar.className = "offline-bar"; offBar.setAttribute("role", "status"); offBar.hidden = true; offBar.textContent = "Brak połączenia z internetem – wyświetlane są zapisane dane; mapa i aktualizacje mogą być niedostępne.";
+  document.body.prepend(offBar); const sync = () => { offBar.hidden = navigator.onLine !== false; }; window.addEventListener("online", sync); window.addEventListener("offline", () => { offBar.hidden = false; }); sync();
 })();

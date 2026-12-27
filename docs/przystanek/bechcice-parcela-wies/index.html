@@ -6,15 +6,17 @@
 <title>Bechcice Parcela – Wieś – odjazdy i rozkład jazdy</title>
 <meta name="description" content="Najbliższe odjazdy i rozkład jazdy z przystanku Bechcice Parcela – Wieś. Linie: Lutomiersk - Konstantynów Łódzki przez Prusinowice.">
 <meta name="robots" content="noindex, nofollow">
-<link rel="icon" type="image/svg+xml" href="../../zasoby/logo-znak.png">
 <link rel="icon" type="image/png" sizes="32x32" href="../../zasoby/favicon-32.png">
 <link rel="apple-touch-icon" href="../../zasoby/apple-touch-icon.png">
 <meta name="theme-color" content="#034F9B">
-<link rel="stylesheet" href="../../zasoby/style.css">
-<script defer src="../../zasoby/app.js"></script>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../zasoby/style.css?v=cd13742f">
+<script defer src="../../zasoby/app.js?v=cd13742f"></script>
 </head>
 <body>
-<header class="top"><a href="../../index.html"><img class="lg" src="../../zasoby/logo-znak.png" alt="" width="120" height="120">Łódzkie Busy</a></header>
+<header class="top"><div class="hd-in"><a class="brand" href="../../index.html"><img class="lg" src="../../zasoby/logo-znak.png" alt="" width="72" height="72"><span class="bn"><b class="bn1">Łódzkie Busy</b><small class="bn2">rozkłady jazdy · komunikacja podmiejska</small></span></a>
+<nav class="hd-nav" aria-label="Menu główne"><a href="../../index.html" class="">Start</a><a href="../../rozklady/" class="">Rozkłady</a><a href="../../mapa/" class="">Mapa</a><a href="../../komunikaty/" class="">Komunikaty</a><a href="../../wiecej/" class="">Więcej</a></nav>
+<div class="hd-czas"><div id="zegar" class="zegar" aria-live="off">--:--</div><div id="data" class="data"></div></div></div></header>
 <main>
 <p class="crumb"><a id="wstecz" href="../../index.html">← Strona główna</a></p>
 <h1>Bechcice Parcela – Wieś</h1>
@@ -23,6 +25,7 @@
 <div class="komunikat" id="swieta" hidden><span class="txt"></span> <button type="button" class="btn" id="swieta-ok">OK</button></div>
 <p class="small"><a href="../../mapa/#p=bechcice-parcela-wies">Pokaż przystanek na mapie</a></p>
 <div id="filtry" class="filtry" hidden></div>
+<div id="filtr-linia" class="fl-bar" hidden></div>
 <div class="tabs" role="tablist"><button id="tab-odj" class="on" type="button">Odjazdy</button><button id="tab-lin" type="button">Linie</button></div>
 <section id="p-odj" data-grupa="bechcice-parcela-wies">
 <h2 id="odj-tyt" class="tyt"></h2>
@@ -34,7 +37,7 @@
 <div class="ster"><button id="pozniej" class="btn" type="button">Późniejsze</button></div>
 <p class="small">Czasy są liczone z rozkładu jazdy, a nie z pozycji pojazdów (to nie jest śledzenie na żywo). Rzeczywisty odjazd może się różnić.</p>
 </section>
-<section id="p-lin"><h2>Linie i kierunki</h2><p class="small">Wybierz linię, aby zobaczyć pełny rozkład jazdy dla danego kierunku.</p><div class="kafel" data-tile="0"><h3>kier. Konstantynów Łódzki przez Prusinowice</h3><ul><li data-ag="P.H.U „OLA”"><a class="lin" href="lut3-konstantynow-lodzki-przez-prusinowice/"><span class="pill">Lutomiersk - Konstantynów Łódzki przez Prusinowice</span><span class="przew">P.H.U „OLA”</span><span class="kier">→ Konstantynów Łódzki przez Prusinowice</span></a></li></ul></div><div class="kafel" data-tile="1"><h3>kier. Lutomiersk przez Prusinowice</h3><ul><li data-ag="P.H.U „OLA”"><a class="lin" href="lut3-lutomiersk-przez-prusinowice/"><span class="pill">Lutomiersk - Konstantynów Łódzki przez Prusinowice</span><span class="przew">P.H.U „OLA”</span><span class="kier">→ Lutomiersk przez Prusinowice</span></a></li></ul></div></section>
+<section id="p-lin"><h2>Linie i kierunki</h2><p class="small">Wybierz linię, aby zobaczyć pełny rozkład jazdy dla danego kierunku.</p><div class="kafel" data-tile="0"><h3>kier. Konstantynów Łódzki przez Prusinowice</h3><ul><li data-ag="P.H.U „OLA”" data-r="LUT3" data-d="0"><a class="lin" href="lut3-konstantynow-lodzki-przez-prusinowice/"><span class="pill">Lutomiersk - Konstantynów Łódzki przez Prusinowice</span><span class="przew">P.H.U „OLA”</span><span class="kier">→ Konstantynów Łódzki przez Prusinowice</span></a></li></ul></div><div class="kafel" data-tile="1"><h3>kier. Lutomiersk przez Prusinowice</h3><ul><li data-ag="P.H.U „OLA”" data-r="LUT3" data-d="1"><a class="lin" href="lut3-lutomiersk-przez-prusinowice/"><span class="pill">Lutomiersk - Konstantynów Łódzki przez Prusinowice</span><span class="przew">P.H.U „OLA”</span><span class="kier">→ Lutomiersk przez Prusinowice</span></a></li></ul></div></section>
 <section><h2>Pobliskie przystanki</h2><ul class="blisko"><li><a href="../bechcice-parcela/">Bechcice Parcela</a> <span class="small">728 m</span></li></ul></section>
 <dialog id="kurs" class="kurs" aria-labelledby="kurs-tyt"><div class="dh"><strong id="kurs-tyt"></strong><button type="button" class="btn" id="kurs-x">Zamknij</button></div><div id="kurs-body"></div></dialog>
 </main>

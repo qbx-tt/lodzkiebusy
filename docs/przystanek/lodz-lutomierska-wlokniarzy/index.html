@@ -6,15 +6,17 @@
 <title>Łódź, Lutomierska-Włókniarzy – odjazdy i rozkład jazdy</title>
 <meta name="description" content="Najbliższe odjazdy i rozkład jazdy z przystanku Łódź, Lutomierska-Włókniarzy. Linie: Poddębice - Łódź, Uniejów - Łódź.">
 <meta name="robots" content="noindex, nofollow">
-<link rel="icon" type="image/svg+xml" href="../../zasoby/logo-znak.png">
 <link rel="icon" type="image/png" sizes="32x32" href="../../zasoby/favicon-32.png">
 <link rel="apple-touch-icon" href="../../zasoby/apple-touch-icon.png">
 <meta name="theme-color" content="#034F9B">
-<link rel="stylesheet" href="../../zasoby/style.css">
-<script defer src="../../zasoby/app.js"></script>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../zasoby/style.css?v=cd13742f">
+<script defer src="../../zasoby/app.js?v=cd13742f"></script>
 </head>
 <body>
-<header class="top"><a href="../../index.html"><img class="lg" src="../../zasoby/logo-znak.png" alt="" width="120" height="120">Łódzkie Busy</a></header>
+<header class="top"><div class="hd-in"><a class="brand" href="../../index.html"><img class="lg" src="../../zasoby/logo-znak.png" alt="" width="72" height="72"><span class="bn"><b class="bn1">Łódzkie Busy</b><small class="bn2">rozkłady jazdy · komunikacja podmiejska</small></span></a>
+<nav class="hd-nav" aria-label="Menu główne"><a href="../../index.html" class="">Start</a><a href="../../rozklady/" class="">Rozkłady</a><a href="../../mapa/" class="">Mapa</a><a href="../../komunikaty/" class="">Komunikaty</a><a href="../../wiecej/" class="">Więcej</a></nav>
+<div class="hd-czas"><div id="zegar" class="zegar" aria-live="off">--:--</div><div id="data" class="data"></div></div></div></header>
 <main>
 <p class="crumb"><a id="wstecz" href="../../index.html">← Strona główna</a></p>
 <h1>Łódź, Lutomierska-Włókniarzy</h1>
@@ -23,6 +25,7 @@
 <div class="komunikat" id="swieta" hidden><span class="txt"></span> <button type="button" class="btn" id="swieta-ok">OK</button></div>
 <p class="small"><a href="../../mapa/#p=lodz-lutomierska-wlokniarzy">Pokaż przystanek na mapie</a></p>
 <div id="filtry" class="filtry" hidden></div>
+<div id="filtr-linia" class="fl-bar" hidden></div>
 <div class="tabs" role="tablist"><button id="tab-odj" class="on" type="button">Odjazdy</button><button id="tab-lin" type="button">Linie</button></div>
 <section id="p-odj" data-grupa="lodz-lutomierska-wlokniarzy">
 <h2 id="odj-tyt" class="tyt"></h2>
@@ -34,7 +37,7 @@
 <div class="ster"><button id="pozniej" class="btn" type="button">Późniejsze</button></div>
 <p class="small">Czasy są liczone z rozkładu jazdy, a nie z pozycji pojazdów (to nie jest śledzenie na żywo). Rzeczywisty odjazd może się różnić.</p>
 </section>
-<section id="p-lin"><h2>Linie i kierunki</h2><p class="small">Wybierz linię, aby zobaczyć pełny rozkład jazdy dla danego kierunku.</p><div class="kafel" data-tile="0"><h3>kier. Poddębice, Uniejów</h3><ul><li data-ag="Dynamic Travel"><a class="lin" href="pdd1-poddebice/"><span class="pill">Poddębice - Łódź</span><span class="przew">Dynamic Travel</span><span class="kier">→ Poddębice</span></a></li><li data-ag="Maltrans"><a class="lin" href="uni1-uniejow/"><span class="pill">Uniejów - Łódź</span><span class="przew">Maltrans</span><span class="kier">→ Uniejów</span></a></li></ul></div><div class="kafel" data-tile="1"><h3>kier. Łódź Lutomierska</h3><ul><li data-ag="Dynamic Travel"><a class="lin" href="pdd1-lodz-lutomierska/"><span class="pill">Poddębice - Łódź</span><span class="przew">Dynamic Travel</span><span class="kier">→ Łódź Lutomierska</span></a></li><li data-ag="Maltrans"><a class="lin" href="uni1-lodz-lutomierska/"><span class="pill">Uniejów - Łódź</span><span class="przew">Maltrans</span><span class="kier">→ Łódź Lutomierska</span></a></li></ul></div></section>
+<section id="p-lin"><h2>Linie i kierunki</h2><p class="small">Wybierz linię, aby zobaczyć pełny rozkład jazdy dla danego kierunku.</p><div class="kafel" data-tile="0"><h3>kier. Poddębice, Uniejów</h3><ul><li data-ag="Dynamic Travel" data-r="PDD1" data-d="1"><a class="lin" href="pdd1-poddebice/"><span class="pill">Poddębice - Łódź</span><span class="przew">Dynamic Travel</span><span class="kier">→ Poddębice</span></a></li><li data-ag="Maltrans" data-r="UNI1" data-d="1"><a class="lin" href="uni1-uniejow/"><span class="pill">Uniejów - Łódź</span><span class="przew">Maltrans</span><span class="kier">→ Uniejów</span></a></li></ul></div><div class="kafel" data-tile="1"><h3>kier. Łódź Lutomierska</h3><ul><li data-ag="Dynamic Travel" data-r="PDD1" data-d="0"><a class="lin" href="pdd1-lodz-lutomierska/"><span class="pill">Poddębice - Łódź</span><span class="przew">Dynamic Travel</span><span class="kier">→ Łódź Lutomierska</span></a></li><li data-ag="Maltrans" data-r="UNI1" data-d="0"><a class="lin" href="uni1-lodz-lutomierska/"><span class="pill">Uniejów - Łódź</span><span class="przew">Maltrans</span><span class="kier">→ Łódź Lutomierska</span></a></li></ul></div></section>
 <section><h2>Pobliskie przystanki</h2><ul class="blisko"><li><a href="../lodz-lutomierska-klonowa/">Łódź, Lutomierska-Klonowa</a> <span class="small">340 m</span></li><li><a href="../lodz-limanowskiego-pulaskiego/">Łódź, Limanowskiego-Pułaskiego</a> <span class="small">494 m</span></li></ul></section>
 <dialog id="kurs" class="kurs" aria-labelledby="kurs-tyt"><div class="dh"><strong id="kurs-tyt"></strong><button type="button" class="btn" id="kurs-x">Zamknij</button></div><div id="kurs-body"></div></dialog>
 </main>
