@@ -147,9 +147,9 @@ button.odj{font:inherit;color:inherit;text-align:left;width:100%;cursor:pointer}
 .dni .chip b{display:block;font-weight:600}.dni .chip i{display:block;font-style:normal;font-size:.75rem;opacity:.8}
 @media(max-width:759px){.okres{display:none}.ukryty-tel{display:none}}
 @media(min-width:760px){.dni{display:none!important}}
-.kurs{border:1px solid var(--ln);border-radius:10px;background:var(--sf);color:var(--tx);width:min(44rem,96vw);padding:1rem;max-height:88vh}
+.kurs{border:1px solid var(--ln);border-radius:10px;background:var(--sf);color:var(--tx);width:min(44rem,96vw);padding:0;max-height:min(92vh,50rem);max-height:min(92dvh,50rem);overflow:hidden}
 .kurs::backdrop{background:rgba(0,0,0,.45)}
-.przebieg{list-style:none;margin:.6rem 0;padding:0;max-height:52vh;overflow:auto}
+.przebieg{list-style:none;margin:.6rem 0;padding:0}
 .przebieg li{display:flex;gap:.6rem;align-items:baseline;padding:.35rem 0}
 .przebieg time{flex:none;width:2.8rem;font-weight:700;font-variant-numeric:tabular-nums}
 .przebieg .nm{flex:1;min-width:0;overflow-wrap:anywhere}
@@ -160,7 +160,7 @@ button.odj{font:inherit;color:inherit;text-align:left;width:100%;cursor:pointer}
 .dzis.nk{color:var(--bad);font-weight:700}
 .dni .chip u{display:block;text-decoration:none;font-size:.7rem;color:var(--bad);font-weight:600}
 .trasa .off-t{flex:none;min-width:4.6rem;text-align:right;white-space:nowrap;color:var(--mu);font-size:.85rem;font-variant-numeric:tabular-nums}
-.mapa-duza{height:60vh;min-height:20rem}
+.mapa-duza{height:60vh;min-height:17rem}
 
 .trasa .nm{flex:1;min-width:0;overflow-wrap:anywhere}
 .trasa .nr{flex:none}
@@ -221,3 +221,12 @@ a.btn{display:inline-block;text-decoration:none}
 @media(min-width:900px){.hd-czas .data{font-size:1.05rem;letter-spacing:.02em}}
 .offline-bar{background:var(--kz-bg);color:var(--kz-fg);padding:.4rem 1rem;font-size:.85rem;text-align:center}
 #pwa button.lin{cursor:pointer;background:var(--sf);border:1px solid var(--ln);border-radius:8px}
+
+.kurs[open]{display:flex;flex-direction:column}
+.kurs .dh{display:flex;justify-content:space-between;align-items:center;gap:.6rem;padding:.7rem 1rem;border-bottom:1px solid var(--ln);flex:none}
+#kurs-body{flex:1 1 auto;min-height:0;overflow:auto;padding:0 1rem;overscroll-behavior:contain}
+.kurs-linki{position:sticky;bottom:0;margin:0;padding:.6rem 0 .8rem;background:var(--sf);border-top:1px solid var(--ln)}
+.filtry .grp+.grp{border-top:1px solid var(--ln);margin-top:.55rem;padding-top:.65rem}
+.sekcja{font-size:1rem;color:var(--mu);margin:1.4rem 0 .4rem;text-transform:uppercase;letter-spacing:.05em}
+.inst-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;padding:.55rem 1rem;background:var(--hi);border-bottom:1px solid var(--ln);font-size:.9rem}
+.inst-bar span{flex:1 1 14rem}

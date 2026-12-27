@@ -245,10 +245,12 @@ write("ulubione/index.html", page(f"Ulubione – {NAME}", "Ulubione przystanki, 
 <div id="ulub"><noscript><p class="small">Ulubione wymagają włączonego JavaScriptu.</p></noscript></div>''', "../", "wiecej"))
 urls.append("ulubione/")
 write("wiecej/index.html", page(f"Więcej – {NAME}", "Ulubione, informacje o stronie i pomoc.", '''<h1>Więcej</h1>
+<ul class="lista-linii"><li><a class="lin" href="../faq/"><span class="pill">O stronie i FAQ</span><span class="kier">Skąd pochodzą dane, nieoficjalny charakter projektu, kontakt</span></a></li></ul>
+<h2 class="sekcja">Ustawienia</h2>
 <ul class="lista-linii"><li><a class="lin" href="../ulubione/"><span class="pill">★ Ulubione</span><span class="kier">Zapisane przystanki, tabliczki i linie z najbliższymi odjazdami</span></a></li>
-<li id="pwa" hidden><button type="button" class="lin" id="pwa-btn" style="width:100%;text-align:left;font:inherit"><span class="pill">⬇ Zainstaluj aplikację</span><span class="kier">Dodaj stronę do ekranu głównego – działa jak aplikacja</span></button></li>
-<li><a class="lin" href="../faq/"><span class="pill">O stronie i FAQ</span><span class="kier">Skąd pochodzą dane, nieoficjalny charakter projektu, kontakt</span></a></li></ul>
-<p id="pwa-ios" class="small" hidden>Na iPhonie i iPadzie: w Safari kliknij „Udostępnij”, a potem „Do ekranu początkowego”, aby dodać stronę jak aplikację.</p>''', "../", "wiecej"))
+<li id="pwa" hidden><button type="button" class="lin" id="pwa-btn" style="width:100%;text-align:left;font:inherit"><span class="pill">⬇ Zainstaluj aplikację</span><span class="kier">Dodaj stronę do ekranu głównego – działa jak aplikacja</span></button></li></ul>
+<p id="pwa-ios" class="small" hidden>Na iPhonie i iPadzie: w Safari kliknij „Udostępnij”, a potem „Do ekranu początkowego”, aby dodać stronę jak aplikację.</p>
+<p id="pwa-ff" class="small" hidden>W Firefoksie na Androidzie: menu przeglądarki (⋮) → „Zainstaluj” lub „Dodaj do ekranu głównego”. Firefox nie pokazuje własnego przycisku instalacji.</p>''', "../", "wiecej"))
 urls.append("wiecej/")
 # ---------- PWA: manifest i service worker ----------
 write("manifest.webmanifest", json.dumps({

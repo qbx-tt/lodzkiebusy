@@ -73,7 +73,7 @@
     $("#kurs-tyt").textContent = d.name + " → " + t.h;
     const rows = t.s.map(([name, slug, time, fl]) => `<li class="${run && isToday && mins(time) < n.min ? "past " : ""}${slug && slug === o.here ? "here" : ""}"><time>${time}</time><span class="kor" aria-hidden="true"></span><span class="nm">${esc(name)}${fl === "w" ? " <em>(tylko wysiadanie)</em>" : fl === "z" ? " <em>(tylko wsiadanie)</em>" : ""}</span></li>`).join("");
     const link = `${root}linia/${d.slug}/#` + (t.v ? `v=${encodeURIComponent(t.v)}&` : "") + `d=${t.d}&h=${encodeURIComponent(t.h)}&p=${o.here || ""}`;
-    $("#kurs-body").innerHTML = `<p class="small">${esc(d.agency)}</p><p class="${run ? "" : "nie"}">${esc(st)}</p><ol class="przebieg">${rows}</ol><p class="small">Czasy według rozkładu jazdy, a nie z pozycji pojazdu.</p><p><a href="${link}">Przebieg linii i mapa trasy</a>${o.bslug ? ` · <a href="${root}przystanek/${o.group}/${o.bslug}/">Pełny rozkład na tym przystanku</a>` : ""}</p>`;
+    $("#kurs-body").innerHTML = `<p class="small">${esc(d.agency)}</p><p class="${run ? "" : "nie"}">${esc(st)}</p><ol class="przebieg">${rows}</ol><p class="small">Czasy według rozkładu jazdy, a nie z pozycji pojazdu.</p><p class="kurs-linki"><a href="${link}">Przebieg linii i mapa trasy</a>${o.bslug ? ` · <a href="${root}przystanek/${o.group}/${o.bslug}/">Pełny rozkład na tym przystanku</a>` : ""}</p>`;
     if (!dlg.open) dlg.showModal(); const h = $(".przebieg .here", dlg); if (h) h.scrollIntoView({ block: "center" });
   }
 
@@ -449,8 +449,12 @@
   if (mw) {
     getJSON("dane/przystanki.json").then(list => {
       const stops = list.filter(s => s[4]), cs = getComputedStyle(document.documentElement).getPropertyValue("--map").trim() || "#034F9B", mk = {};
+      let mapRef = null;
+      const fit = () => { const top = mw.getBoundingClientRect().top + window.scrollY, nav = $("nav.bottom"), nh = nav && getComputedStyle(nav).display !== "none" ? nav.offsetHeight : 0;
+        mw.style.height = Math.max(280, window.innerHeight - (top - window.scrollY) - nh - 12) + "px"; if (mapRef) mapRef.invalidateSize(); };
+      window.addEventListener("resize", fit); window.addEventListener("orientationchange", () => setTimeout(fit, 300)); fit();
       const init = () => {
-        mw.innerHTML = ""; const map = L.map(mw).setView([51.76, 19.46], 10);
+        mw.innerHTML = ""; const map = mapRef = L.map(mw).setView([51.76, 19.46], 10);
         L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 18, attribution: "© współtwórcy <a href='https://www.openstreetmap.org/copyright'>OpenStreetMap</a>" }).addTo(map);
         const cl = L.markerClusterGroup ? L.markerClusterGroup({ maxClusterRadius: 45, disableClusteringAtZoom: 15, showCoverageOnHover: false, spiderfyOnMaxZoom: false }).addTo(map) : map;
         stops.forEach(s => { const m = L.circleMarker([s[2], s[3]], { radius: 5, weight: 3, color: cs, fillColor: "#fff", fillOpacity: 1 }).addTo(cl); m.bindPopup(`<b>${esc(s[1])}</b><br><a href="${root}przystanek/${s[0]}/" data-s="${s[0]}">Odjazdy i rozkład</a>`); mk[s[0]] = m; });
@@ -533,6 +537,19 @@
   window.addEventListener("appinstalled", () => { instPrompt = null; if (pwa) pwa.hidden = true; });
   if (pwa) $("#pwa-btn").addEventListener("click", () => { if (instPrompt) { instPrompt.prompt(); instPrompt = null; pwa.hidden = true; } });
   if (pwaIos && !standalone && /iphone|ipad|ipod/i.test(navigator.userAgent)) pwaIos.hidden = false;
+  const pwaFf = $("#pwa-ff"); if (pwaFf && !standalone && /android/i.test(navigator.userAgent) && /firefox/i.test(navigator.userAgent)) pwaFf.hidden = false;
+  let instOff = false; try { instOff = Date.now() < Number(localStorage.getItem("qbx-inst-nie") || 0); } catch (er) {}
+  const showInstBar = () => {
+    if (!instPrompt || instOff || standalone || $(".inst-bar")) return;
+    const bar = document.createElement("div"); bar.className = "inst-bar"; bar.setAttribute("role", "region"); bar.setAttribute("aria-label", "Instalacja aplikacji");
+    bar.innerHTML = '<span>Zainstaluj <b>Łódzkie Busy</b> na ekranie głównym – szybszy dostęp i praca offline.</span><button type="button" class="btn" data-i="t">Zainstaluj</button><button type="button" class="btn" data-i="n">Nie teraz</button>';
+    bar.addEventListener("click", e => { const b = e.target.closest("[data-i]"); if (!b) return;
+      if (b.dataset.i === "t" && instPrompt) { instPrompt.prompt(); instPrompt = null; if (pwa) pwa.hidden = true; }
+      else { try { localStorage.setItem("qbx-inst-nie", String(Date.now() + 30 * 864e5)); } catch (er) {} }
+      bar.remove(); });
+    const h = $("header.top"); h.parentNode.insertBefore(bar, h.nextSibling);
+  };
+  window.addEventListener("beforeinstallprompt", () => setTimeout(showInstBar, 3000));
   const offBar = document.createElement("div"); offBar.className = "offline-bar"; offBar.setAttribute("role", "status"); offBar.hidden = true; offBar.textContent = "Brak połączenia z internetem – wyświetlane są zapisane dane; mapa i aktualizacje mogą być niedostępne.";
   document.body.prepend(offBar); const sync = () => { offBar.hidden = navigator.onLine !== false; }; window.addEventListener("online", sync); window.addEventListener("offline", () => { offBar.hidden = false; }); sync();
 })();
