@@ -36,7 +36,7 @@ def write(rel, content):
     path = os.path.join(OUT, rel); os.makedirs(os.path.dirname(path) or OUT, exist_ok=True)
     with open(path, "w", encoding="utf-8") as f: f.write(content)
 
-DIALOG = '''<dialog id="kurs" class="kurs" aria-labelledby="kurs-tyt"><div class="dh"><strong id="kurs-tyt"></strong><button type="button" class="btn" id="kurs-x">Zamknij</button></div><div id="kurs-body"></div></dialog>'''
+DIALOG = '''<dialog id="kurs" class="kurs" aria-labelledby="kurs-tyt"><div class="dh"><div class="dh1"><strong id="kurs-tyt"></strong><button type="button" class="btn" id="kurs-x">Zamknij</button></div><p class="small" id="kurs-przew"></p><p id="kurs-st"></p></div><div id="kurs-body"></div><div class="kurs-stopka"><p class="small">Czasy według rozkładu jazdy, a nie z pozycji pojazdu.</p><p class="kurs-linki" id="kurs-linki"></p></div></dialog>'''
 
 def page(title, desc, body, root, active="", noindex=False):
     has_dialog = ("data-board" in body) or ('id="lista"' in body) or ('id="ulub"' in body) or ('id="w-ulub"' in body)
@@ -59,7 +59,7 @@ def page(title, desc, body, root, active="", noindex=False):
 <script defer src="{root}zasoby/app.js?v={ASSET_V}"></script>
 </head>
 <body>
-<header class="top"><div class="hd-in"><a class="brand" href="{root}index.html"><img class="lg" src="{root}zasoby/logo-znak.png" alt="" width="72" height="72"><span class="bn"><b class="bn1">{NAME}</b><small class="bn2">rozkłady jazdy · komunikacja podmiejska</small></span></a>
+<header class="top"><div class="hd-in"><a class="brand" href="{root}index.html"><img class="lg" src="{root}zasoby/logo-znak.png" alt="" width="72" height="72"><span class="bn"><b class="bn1">{NAME}</b><small class="bn2">rozkłady jazdy · komunikacja podmiejska i regionalna</small></span></a>
 <nav class="hd-nav" aria-label="Menu główne">{hnav}</nav>
 <div class="hd-czas"><div id="zegar" class="zegar" aria-live="off">--:--</div><div id="data" class="data"></div></div></div></header>
 <main>
@@ -106,6 +106,8 @@ def line_label(b, small=True):
     return f'<span class="pill">{e(b["routeName"])}</span>' + (f'<span class="przew">{e(b["agency"])}</span>' if b.get("agency") else "")
 
 FEST = "W okresie świąt, dni wolnych od zajęć szkolnych oraz podczas długich weekendów pojazdy mogą kursować według specjalnego rozkładu jazdy. Wiążące są komunikaty przewoźnika."
+_MG = ["stycznia", "lutego", "marca", "kwietnia", "maja", "czerwca", "lipca", "sierpnia", "września", "października", "listopada", "grudnia"]
+def fmt_pl(iso): return f"{int(iso[8:10])} {_MG[int(iso[5:7]) - 1]} {iso[:4]}" if iso else ""
 def fmt_d(d): return f"{d[6:]}.{d[4:6]}.{d[:4]}"
 
 def board_page(g, b):
@@ -133,7 +135,6 @@ def board_page(g, b):
                    f'<div class="rows">{minutes(s_["deps"], hmin, hmax)}</div><p class="nie" hidden>Nie kursuje</p><div class="leg sek"><div class="nota" data-spdates>Obowiązuje w dniach: {", ".join(fmt_d(d) for d in s_["dates"])}.</div><div data-dyn></div>{legend_html(s_["legend"])}</div></div></details>')
         spec_notes += f'<div class="nota">W dniach: {", ".join(fmt_d(d) for d in s_["dates"])} obowiązuje rozkład specjalny („{e(s_["title"])}”).</div>'
     shared = ("".join(f'<div class="nota">{e(n)}</div>' for n in sh_notes) + (f'<div class="nota" data-auto>{e(sh_auto)}</div>' if sh_auto else "") + spec_notes + legend_html(sh_leg))
-    ver = f' Wersja rozkładu: {e(meta["wersja"])}.' if meta.get("wersja") else ""
     body = f'''<p class="crumb"><a href="../">← {e(g["display"])}</a></p>
 <h1>{e(g["display"])}</h1>
 <p class="sub">{line_label(b)}<span class="kier-l">kierunek: <b>{e(b["headsign"])}</b></span></p>
@@ -151,7 +152,7 @@ def board_page(g, b):
 <div class="days{" cztery" if sps else ""}" data-board data-route="{e(b["route"])}" data-grupa="{g["slug"]}" data-bslug="{b["slug"]}" data-spec="{" ".join(sorted(set(spec_dates)))}">{blocks}</div>
 <div class="nota" id="o-pelny-info" hidden>Pełny rozkład nie uwzględnia okresów specjalnych (święta, dni wolne od zajęć szkolnych, długie weekendy). W takich okresach wybierz konkretny tydzień powyżej i zapoznaj się z bieżącymi komunikatami przewoźnika.</div>
 <div class="leg wspolna">{shared}</div>
-<p class="zrodlo">{source_html(b)}<br>Opracowanie własne; dane mają charakter informacyjny, wiążący jest rozkład przewoźnika ({e(b["agency"])}).{ver}<br>{FEST}</p>
+<p class="zrodlo">{source_html(b)}<br>Opracowanie własne; dane mają charakter informacyjny, wiążący jest rozkład przewoźnika ({e(b["agency"])}).<br>{FEST}</p>
 <p class="small">Wyróżnienie najbliższego kursu jest wyliczane z rozkładu jazdy, a nie z pozycji pojazdu.</p>'''
     rel = f'przystanek/{g["slug"]}/{b["slug"]}/index.html'
     write(rel, page(f'{g["display"]} – {b["routeName"]} → {b["headsign"]} – rozkład jazdy',
@@ -277,11 +278,17 @@ write("ulubione/index.html", page(f"Ulubione – {NAME}", "Ulubione przystanki, 
 <p class="small">Ulubione są zapisane tylko w tej przeglądarce (nie wymagają konta) i pokazują najbliższe odjazdy.</p>
 <div id="ulub"><noscript><p class="small">Ulubione wymagają włączonego JavaScriptu.</p></noscript></div>''', "../", "wiecej"))
 urls.append("ulubione/")
+def _st(k, v): return f'<div><dt>{k}</dt><dd>{e(str(v))}</dd></div>' if v not in ("", None) else ""
+STAT_HTML = ('<h2 class="sekcja">Dane w liczbach</h2><dl class="stat">' + _st("Dane zaktualizowano", fmt_pl(meta.get("zbudowano", ""))) +
+    _st("Wersja danych", meta.get("wersja", "")) +
+    _st("Rozkłady w danych obowiązują", (fmt_d(meta["od"]) + " – " + fmt_d(meta["do"])) if meta.get("od") and meta.get("do") else "") +
+    _st("Linie", meta.get("linii", "")) + _st("Przewoźnicy", meta.get("przewoznikow", "")) + _st("Przystanki (zespoły)", meta.get("zespolow", "")) +
+    _st("Słupki przystankowe", meta.get("slupkow", "")) + _st("Kursy w danych", meta.get("kursow", "")) + '</dl>')
 write("wiecej/index.html", page(f"Więcej – {NAME}", "Ulubione, informacje o stronie i pomoc.", '''<h1>Więcej</h1>
 <ul class="lista-linii"><li><a class="lin" href="../faq/"><span class="pill">O stronie i FAQ</span><span class="kier">Informacje na temat strony, charakteru projektu, skąd pochodzą dane i jak je odczytywać oraz kontakt.</span></a></li></ul>
 <h2 class="sekcja">Ustawienia</h2>
 <ul class="lista-linii"><li><a class="lin" href="../ulubione/"><span class="pill">★ Ulubione</span><span class="kier">Zapisane przystanki, tabliczki i linie z najbliższymi odjazdami</span></a></li>
-<li id="pwa"><button type="button" class="lin" id="pwa-btn" style="width:100%;text-align:left;font:inherit;cursor:pointer;background:none;border:0;padding:.55rem 0"><span class="pill">⬇ Zainstaluj aplikację</span><span class="kier" id="pwa-opis">Dodaj stronę do ekranu głównego – działa jak aplikacja.</span></button></li></ul>''', "../", "wiecej"))
+<li id="pwa"><button type="button" class="lin" id="pwa-btn" style="width:100%;text-align:left;font:inherit;cursor:pointer;background:none;border:0;padding:.55rem 0"><span class="pill">⬇ Zainstaluj aplikację</span><span class="kier" id="pwa-opis">Dodaj stronę do ekranu głównego – działa jak aplikacja.</span></button></li></ul>''' + STAT_HTML, "../", "wiecej"))
 urls.append("wiecej/")
 # ---------- PWA: manifest i service worker ----------
 write("manifest.webmanifest", json.dumps({
@@ -303,8 +310,9 @@ write("mapa/index.html", page(f"Mapa przystanków – {NAME}", "Mapa przystankó
 <div id="mapa-wsz" class="mapa mapa-duza"><p class="small">Mapa wymaga JavaScriptu i połączenia z internetem.</p></div>
 <ul id="m-blisko" class="blisko"></ul>''', "../", "mapa"))
 urls.append("mapa/")
+AKT_TXT = (" Dane zaktualizowano: " + fmt_pl(meta["zbudowano"]) + ".") if meta.get("zbudowano") else ""
 WITAMY_OPIS = ("Strona prezentuje informacje o odjazdach komunikacji podmiejskiej i wybranych połączeniach autobusowych w regionie łódzkim, "
-               "na podstawie publicznie dostępnych rozkładów jazdy. Celem projektu jest zebranie danych z różnych źródeł i udostępnianie ich wspólnie, w jednym miejscu.")  # <- tu zmieniasz tekst powitalny (dozwolone <b>, <a>)
+               "na podstawie publicznie dostępnych rozkładów jazdy. Naszym celem jest zebranie danych z różnych źródeł i udostępnianie ich wspólnie, w jednym miejscu.")  # <- tu zmieniasz tekst powitalny (dozwolone <b>, <a>)
 write("index.html", page(f"{NAME} – rozkłady jazdy autobusów podmiejskich wokół Łodzi", "Nieoficjalne rozkłady jazdy i najbliższe odjazdy autobusów podmiejskich wokół Łodzi.", f'''<section class="hero"><h1>Witamy!</h1><p>{WITAMY_OPIS}</p></section>
 <section class="szuk-blok"><label class="szuk-tyt" for="szukaj">Sprawdź odjazdy – wybierz przystanek:</label>
 <input id="szukaj" class="szukaj" type="search" autocomplete="off" placeholder="np. Tuszyn Chmielna" aria-controls="wyniki">
@@ -313,7 +321,7 @@ write("index.html", page(f"{NAME} – rozkłady jazdy autobusów podmiejskich wo
 <div id="w-ulub" hidden></div>
 <div id="w-blisko" hidden></div>
 <section id="kom-start-blok" hidden><h2 class="sekcja">Komunikaty</h2><div id="kom-start"></div></section>
-<p class="small centr">Nieoficjalny projekt. Dane mają charakter informacyjny, wiążący jest rozkład przewoźnika.</p>''', "", "start"))
+<p class="small centr">Nieoficjalny projekt. Dane mają charakter informacyjny, wiążący jest rozkład przewoźnika.{AKT_TXT}</p>''', "", "start"))
 urls.insert(0, "")
 
 def md(text):

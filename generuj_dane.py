@@ -4,7 +4,7 @@ Użycie: python generuj_dane.py gtfs.zip GTFS_Builder_Template.xlsx docs [--reje
 Wymaga: Python 3 + openpyxl (pip install openpyxl)."""
 import sys
 if sys.version_info < (3, 8): sys.exit("Wymagany Python 3.8 lub nowszy.")
-import argparse, csv, datetime as dt, difflib, io, itertools, json, math, os, re, zipfile
+import unicodedata, argparse, csv, datetime as dt, difflib, io, itertools, json, math, os, re, zipfile
 from collections import Counter, defaultdict
 import openpyxl
 from openpyxl.styles import Font, PatternFill, Alignment
@@ -589,6 +589,30 @@ save(DANE + "/linie.json", sorted(lines_idx, key=lambda x: (x["agency"].lower(),
 
 wbr = openpyxl.load_workbook(os.path.join(A.raporty, "raport.xlsx")); wsr = wbr["1 Legendy"]
 KOM_ERR, kom = [], []
+
+# ---------- kategorie komunikatów: kategoria (z Excela) -> kolor karty + etykieta ----------
+# kolory: utrudnienie = czerwony, zmiana = żółty, pozytywny = zielony, informacja = niebieski
+_KATEG = {
+    "remont": ("utrudnienie", "Remont i objazd"), "objazd": ("utrudnienie", "Remont i objazd"), "utrudnienie": ("utrudnienie", "Utrudnienia"),
+    "zawieszenie": ("utrudnienie", "Linia nie kursuje"), "zawieszona": ("utrudnienie", "Linia nie kursuje"),
+    "likwidacja": ("utrudnienie", "Likwidacja linii"),
+    "zmiana_rozkladu": ("zmiana", "Zmiana rozkładu"), "zmiana": ("zmiana", "Zmiana rozkładu"), "rozklad": ("zmiana", "Zmiana rozkładu"),
+    "powrot": ("pozytywny", "Powrót po remoncie"), "po_remoncie": ("pozytywny", "Powrót po remoncie"),
+    "nowa_linia": ("pozytywny", "Nowa linia"), "nowa": ("pozytywny", "Nowa linia"),
+    "wiecej_kursow": ("pozytywny", "Dodatkowe kursy"), "dodatkowe_kursy": ("pozytywny", "Dodatkowe kursy"), "pozytywny": ("pozytywny", "Dobra wiadomość"),
+    "okresowy": ("informacja", "Rozkład okresowy"), "rozklad_okresowy": ("informacja", "Rozkład okresowy"), "swieta": ("informacja", "Rozkład okresowy"), "wakacje": ("informacja", "Rozkład okresowy"),
+    "informacja": ("informacja", ""),
+}
+def _knorm(v):
+    k = unicodedata.normalize("NFKD", str(v or "informacja").strip().lower().replace("ł", "l")).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "_", k).strip("_") or "informacja"
+for _v in list(_KATEG.values()):                    # pełne etykiety (np. „Powrót po remoncie”) też są rozpoznawane
+    if _v[1]: _KATEG.setdefault(_knorm(_v[1]), _v)
+def _kat(v, kid):
+    k = _knorm(v)
+    if k in _KATEG: return _KATEG[k]
+    KOM_ERR.append((kid, "nieznana kategoria „" + str(v) + "” (użyto: informacja); dozwolone: " + ", ".join(sorted(_KATEG)), "")); return _KATEG["informacja"]
+
 route_ci = {r_.lower(): r_ for r_ in {t_["route_id"] for t_ in trips.values()}}
 gname_ci = {c_["name"].lower(): c_["slug"] for c_ in groups_}; gslugs = {c_["slug"] for c_ in groups_}
 for r_ in sh("Komunikaty"):
@@ -610,7 +634,7 @@ for r_ in sh("Komunikaty"):
     if (str(r_.get("linie") or "").strip() or str(r_.get("przystanki") or "").strip()) and not (lines_ or stops_):
         KOM_ERR.append((kid_, "wiersz pominięty: żadna linia ani przystanek nie została rozpoznana", "")); continue
     kom.append({"id": kid_, "tytul": ttl_, "tresc": body_, "od": pdate(r_.get("od")) or "", "do": pdate(r_.get("do")) or "", "linie": lines_, "przystanki": stops_,
-                "typ": (str(r_.get("typ") or "informacja").strip().lower() or "informacja"), "start": str(r_.get("na_start") or "").strip().lower() in ("tak", "t", "1", "true", "yes"), "link": str(r_.get("link") or "").strip()})
+                "typ": _kat(r_.get("typ"), kid_)[0], "kat": _kat(r_.get("typ"), kid_)[1], "start": str(r_.get("na_start") or "").strip().lower() in ("tak", "t", "1", "true", "yes"), "link": str(r_.get("link") or "").strip()})
 save(DANE + "/komunikaty.json", sorted(kom, key=lambda k_: (k_["od"] or "0", k_["id"]), reverse=True))
 for kid_, kind_, x_ in KOM_ERR: wsr.append(["BŁĄD W ARKUSZU Komunikaty", "", "", "", x_, "", "", "", f"komunikat „{kid_}”: {('nie znaleziono (' + kind_ + ')') if x_ else kind_}"])
 ovl_ = defaultdict(list)
@@ -684,13 +708,40 @@ for (r_, d_, h_), ts_ in sorted(grp_.items()):
 for c_ in ws4[1]: c_.font = Font(name="Arial", bold=True, color="FFFFFF"); c_.fill = PatternFill("solid", fgColor="0B6B78")
 for col_ in ws4.columns: ws4.column_dimensions[col_[0].column_letter].width = min(max(max((len(str(c.value)) for c in col_ if c.value is not None), default=8) + 2, 10), 60)
 ws4.freeze_panes = "A2"; ws4.auto_filter.ref = ws4.dimensions
+# ---------- arkusz 5: zespoły złożone z jednego słupka (nie udało się z niczym powiązać) ----------
+ws5 = wbr.create_sheet("5 Zespoły 1-słupkowe")
+ws5.append(["Typ", "Przystanek", "adres (slug)", "stop_id", "Linie i kierunki", "Inne słupki tej nazwy", "Najbliższy słupek tej nazwy [m]", "Najbliższy słupek INNEJ nazwy", "Mapa (OSM)", "Podpowiedź"])
+_pr = {"KANDYDAT DO PARY (ta sama nazwa, tylko dalej niż próg)": 0, "MOŻLIWA PARA POD INNĄ NAZWĄ (blisko)": 1, "INNY SŁUPEK TEJ NAZWY JEST DALEKO": 2, "BLISKO, RÓŻNY NUMER ADRESOWY (zapewne celowo osobne)": 3, "JEDYNY SŁUPEK O TEJ NAZWIE (pętla, jeden kierunek?)": 4}
+_rows5 = []
+for c_ in groups_:
+    if len(c_["stop_ids"]) != 1 or c_.get("manual"): continue
+    s_ = c_["stop_ids"][0]; p_ = pos[s_]
+    same = sorted((hav(p_, pos[o_]), o_) for o_ in byname[c_["name"]] if o_ != s_)
+    _base = lambda n_: re.sub(r"\s+", " ", re.sub(r"\d+\w*", "", n_)).strip(" ,-").lower()
+    other = min(((hav(p_, pos[o_]), o_) for o_ in used if stops[o_]["stop_name"] != c_["name"] and hav(p_, pos[o_]) <= 80), default=None)
+    _num = bool(other) and _base(stops[other[1]]["stop_name"]) == _base(c_["name"])
+    if other and not _num and difflib.SequenceMatcher(None, _base(stops[other[1]]["stop_name"]), _base(c_["name"])).ratio() < .7: other = None
+    if same and same[0][0] <= 600: typ_, hint_ = "KANDYDAT DO PARY (ta sama nazwa, tylko dalej niż próg)", "jeśli to dwie strony tej samej drogi: dodaj oba stop_id do arkusza StopGroups"
+    elif _num: typ_, hint_ = "BLISKO, RÓŻNY NUMER ADRESOWY (zapewne celowo osobne)", "przystanki nazwane numerem domu – bez działania, chyba że to ten sam słupek"
+    elif other and not same: typ_, hint_ = "MOŻLIWA PARA POD INNĄ NAZWĄ (blisko)", "sprawdź, czy to ten sam przystanek zapisany inaczej (poprawić nazwę w stops.txt lub StopGroups)"
+    elif same: typ_, hint_ = "INNY SŁUPEK TEJ NAZWY JEST DALEKO", "zwykle dwie różne miejscowości o tej samej nazwie – bez działania"
+    else: typ_, hint_ = "JEDYNY SŁUPEK O TEJ NAZWIE (pętla, jeden kierunek?)", "zwykle pętla lub przystanek jednokierunkowy – bez działania, chyba że brakuje drugiego słupka"
+    lin_ = "; ".join(sorted({f"{(routes.get(r_, {}).get('route_short_name') or r_) if 'routes' in globals() else r_} → {h_}" for t_ in c_["tiles"] for r_, d_, h_ in t_["lines"]})) or "tylko wysiadanie / koniec kursów"
+    _rows5.append([typ_, c_["name"], c_["slug"], s_, lin_, len(same), f"{same[0][0]:.0f} ({same[0][1]})" if same else "", f"{other[0]:.0f} m: {stops[other[1]]['stop_name']}" if other else "", osm(p_), hint_])
+for r_ in sorted(_rows5, key=lambda r: (_pr[r[0]], r[1])): ws5.append(r_)
+for c_ in ws5[1]: c_.font = Font(name="Arial", bold=True, color="FFFFFF"); c_.fill = PatternFill("solid", fgColor="0B6B78")
+for col_ in ws5.columns: ws5.column_dimensions[col_[0].column_letter].width = min(max(max((len(str(c.value)) for c in col_ if c.value is not None), default=8) + 2, 10), 60)
+ws5.freeze_panes = "A2"; ws5.auto_filter.ref = ws5.dimensions
+_c5 = Counter(r[0] for r in _rows5)
+print(f"Zespoły 1-słupkowe: {len(_rows5)} z {len(groups_)} (arkusz '5 Zespoły 1-słupkowe' w raporcie):", dict(_c5))
 wbr.save(os.path.join(A.raporty, "raport.xlsx"))
 save(DANE + "/stop-groups.json", [{k: v for k, v in c.items() if k != "_cen"} for c in groups_])
 save(DANE + "/przystanki.json", sorted(search, key=lambda x: x[1].lower()))
 save(DANE + "/kalendarz.json", {s_: {"d": "".join(cal[s_][x] for x in DAYS), "od": cal[s_]["start_date"], "do": cal[s_]["end_date"],
                                      "a": sorted(exc[s_]["1"]), "r": sorted(exc[s_]["2"])} for s_ in cal})
 save(DANE + "/meta.json", {"wersja": finfo.get("feed_version", ""), "od": finfo.get("feed_start_date", ""), "do": finfo.get("feed_end_date", ""),
-                           "kontakt": finfo.get("feed_contact_email", ""), "zbudowano": today.isoformat()})
+                           "kontakt": finfo.get("feed_contact_email", ""), "zbudowano": today.isoformat(),
+                           "linii": len(lines_idx), "przewoznikow": len({l_["agency"] for l_ in lines_idx}), "zespolow": len(groups_), "slupkow": len(used), "kursow": len(trips)})
 NOTICE = "pojazdy mogą kursować według specjalnego rozkładu jazdy. Wiążące są komunikaty przewoźnika."
 y_lo = min(today.year, int((finfo.get("feed_start_date") or str(today.year))[:4])); y_hi = int(feed_end[:4]) + 1
 notices, covered = {}, set()

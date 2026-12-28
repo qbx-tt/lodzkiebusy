@@ -5,27 +5,31 @@ description: Nieoficjalne rozkłady jazdy autobusów podmiejskich i regionalnych
 
 # O stronie i najczęstsze pytania
 
-Rozkłady jazdy autobusów podmiejskich i regionalnych z Łodzi i okolic, zebrane w jednym miejscu.
+**Rozkłady jazdy autobusów podmiejskich i regionalnych z Łodzi i okolic, zebrane w jednym miejscu.**
 
-> **To nieoficjalny projekt.** Nie jest to strona żadnego przewoźnika ani organizatora przewozów. Dane mają charakter informacyjny. W razie rozbieżności wiążący jest zawsze rozkład opublikowany przez przewoźnika.
+## O czym jest strona i jaki jest jej cel?
 
-## Czy to strona przewoźnika?
+Strona prezentuje informacje dotyczące kursowania komunikacji podmiejskiej z Łodzi i okolic oraz wybranych połączeń autobusowych w regionie łódzkim, bazując na publicznie dostępnych rozkładach jazdy publikowanych przez poszczególnych przewoźników. Jej głównym celem jest zebranie i uporządkowanie informacji pochodzących z różnych źródeł oraz udostępnienie ich w jednym, łatwo dostępnym miejscu. Obecnie informacja o rozkładach jazdy połączeń podmiejskich czy regionalnych jest dość rozproszona. Serwis ma na celu ułatwienie dostępu do rozkładów różnych przewoźników bez konieczności przeszukiwania wielu niezależnych źródeł.
 
-Nie. To niezależny, hobbystyczny projekt. Autor nie jest przewoźnikiem ani organizatorem przewozów i nie odpowiada za zmiany w kursowaniu. Serwis nie jest powiązany z żadnym przewoźnikiem ani zarządcą transportu publicznego, których połączenia pokazuje.
+> **To nieoficjalny projekt.** Nie jest to strona żadnego przewoźnika ani organizatora przewozów. Dane mają charakter informacyjny. W razie rozbieżności czy wątpliwości wiążący jest zawsze rozkład opublikowany przez przewoźnika.
 
 ## Skąd pochodzą rozkłady?
 
 To opracowanie własne na podstawie rozkładów jazdy udostępnionych publicznie przez przewoźników i organizatorów przewozów: z ich stron internetowych, plików z rozkładami (PDF, JPG), tablic przystankowych i oficjalnych profili w mediach społecznościowych. Rozkłady są przepisywane i porządkowane do ujednoliconego formatu GTFS, z którego korzysta ta strona.
 
-Pod każdym rozkładem podajemy źródło, na którym się opieramy, a także nazwę przewoźnika obsługującego dane połączenie oraz link do jego strony internetowej (jeżeli posiada).
+Pod każdym rozkładem podajemy źródło, na którym się opieramy, a także nazwę przewoźnika obsługującego dane połączenie oraz link do jego strony internetowej (jeżeli posiada) bądź do innego oficjalnego źródła (np. stron urzędów gmin/miast publikujących rozkłady).
 
 ## Czy dane są aktualne?
 
-Dokładamy starań, by aktualizować dane na bieżąco, gdy pojawiają się nowe rozkłady lub zmiany w istniejących. Mogą jednak wystąpić błędy lub opóźnienia w aktualizacji. Dane nie muszą jednak uwzględniać doraźnych zmian, objazdów, odwołanych kursów ani opóźnień. Data ostatniej aktualizacji jest podana na stronie głównej.
+Dokładamy starań, by aktualizować dane na bieżąco, gdy pojawiają się nowe dane lub zmiany w istniejących rozkładach. Mogą jednak wystąpić błędy lub opóźnienia w aktualizacji. Dane nie muszą jednak uwzględniać doraźnych zmian, objazdów, odwołanych kursów ani opóźnień. Data ostatniej aktualizacji jest podana na dole strony głównej oraz w zakładce „Więcej”, w sekcji „Dane w liczbach”.
+
+## Czy to strona przewoźnika?
+
+Nie. To niezależny, hobbystyczny projekt. Autor nie jest przewoźnikiem ani organizatorem przewozów i nie odpowiada za zmiany w kursowaniu. Serwis nie jest powiązany z żadnym przewoźnikiem ani zarządcą transportu publicznego, których połączenia pokazuje.
 
 ## Rozkład na stronie różni się od rozkładu przewoźnika. Który jest prawidłowy?
 
-Zawsze wiążący jest rozkład lub informacja opublikowana przez właściwego przewoźnika lub organizatora przewozów. Jeśli zauważysz różnicę, napisz do nas, a poprawimy dane.
+W przypadku rozbieżności zawsze **wiążący jest rozkład lub informacja opublikowana przez właściwego przewoźnika lub organizatora przewozów**. Jeśli zauważysz różnicę, napisz do nas, a poprawimy dane.
 
 ## Czy „za 5 min” oznacza, że autobus jest śledzony na żywo?
 
@@ -33,7 +37,7 @@ Nie. Czasy w zakładce „Najbliższe odjazdy”, takie jak „za 2 min” czy �
 
 ## Jak zgłosić błąd, problem lub sugestię?
 
-Napisz na adres [qbx.timetables@gmail.com](mailto:qbx.timetables@gmail.com). Najbardziej pomocne jest podanie linii, przystanku, dnia oraz tego, co według Ciebie jest błędne. Możesz również dołączyć zdjęcie rozkładu na przystanku lub inne materiały, które mogą przyspieszyć weryfikację zgłoszenia. Chętnie przyjmujemy też propozycje nowych linii i usprawnień strony.
+Napisz na adres [lodzkiebusy@gmail.com](mailto:lodzkiebusy@gmail.com). Najbardziej pomocne jest podanie linii, przystanku, dnia oraz tego, co według Ciebie jest błędne. Możesz również dołączyć zdjęcie rozkładu na przystanku lub inne materiały, które mogą przyspieszyć weryfikację zgłoszenia. Chętnie przyjmujemy też propozycje nowych linii i usprawnień strony.
 
 ## Co oznaczają litery przy godzinach odjazdów?
 
@@ -41,15 +45,11 @@ Niektóre kursy jadą inną trasą lub mają dodatkowe warunki kursowania. Takie
 
 ## Dlaczego linie nie mają numerów?
 
-Większość linii podmiejskich nie ma krótkich oznaczeń numerycznych, podobnych do tych w komunikacji miejskiej. Nazywamy je więc według jednej porzyjętej nazwy, odpowiadającej np. relacji miejscowość A – miejscowość B. Nazwa jest jedna np. "Tuszyn - Łódź", bez względu na to, czy relacja jest docelowa czy powrotna. Poza informacją o nazwie linii prezentujemy też kierunek jazdy.
+Większość linii podmiejskich nie ma krótkich oznaczeń numerycznych, podobnych do tych w komunikacji miejskiej. Nazywamy je więc według jednej przyjętej nazwy, odpowiadającej relacji (miejscowość A – miejscowość B). Nazwa jest jedna np. "Tuszyn - Łódź", bez względu na to, czy relacja jest docelowa czy powrotna. Poza informacją o nazwie linii prezentujemy też kierunek jazdy.
 
 ## Jakie linie i miejscowości obejmuje strona?
 
 Wybrane połączenia autobusowe z Łodzi do miejscowości i gmin w jej otoczeniu oraz wybrane dalsze połączenia regionalne do Łodzi oraz pomiędzy mniejszymi ośrodkami miejskimi. Projekt rozwija się stopniowo i zakres będzie się zmieniał.
-
-## Czy mogę wykorzystać dane w swojej aplikacji?
-
-Dane są dostępne w formacie GTFS Schedule jako plik ZIP w repozytorium projektu: [github.com/qbx-tt/gtfs-lodz-suburban](https://github.com/qbx-tt/gtfs-lodz-suburban). Warunki wykorzystania opisuje plik LICENSE w repozytorium. Pamiętaj, że dane powstały na podstawie materiałów przewoźników i organizatorów, które mogą podlegać własnym warunkom.
 
 ## Skąd pochodzą mapy?
 
@@ -57,8 +57,8 @@ Mapy wykorzystują dane geograficzne społeczności OpenStreetMap na licencji Op
 
 ## Czy strona zapisuje moje dane?
 
-Ulubione przystanki i linie oraz ustawienia (np. motyw jasny lub ciemny) są zapisywane wyłącznie w Twojej przeglądarce. Nie wymagamy konta ani logowania. Lokalizacja jest używana tylko po Twojej zgodzie, do wskazania najbliższych przystanków.
+Ulubione przystanki i linie oraz niektóre ustawienia (np. motyw jasny lub ciemny) są zapisywane wyłącznie w Twojej przeglądarce. Nie wymagamy konta ani logowania. Lokalizacja jest używana tylko po Twojej zgodzie i w Twojej przeglądarce, do wskazania najbliższych przystanków.
 
 ## Kontakt
 
-[qbx.timetables@gmail.com](mailto:qbx.timetables@gmail.com)
+Jeżeli masz ochotę możesz się skontaktować poprzez e-mail: [lodzkiebusy@gmail.com](mailto:lodzkiebusy@gmail.com) lub znaleźć nas w mediach społecznośiowych: "Łódzkie Busy".

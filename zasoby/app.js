@@ -73,7 +73,9 @@
     $("#kurs-tyt").textContent = d.name + " → " + t.h;
     const rows = t.s.map(([name, slug, time, fl]) => `<li class="${run && isToday && mins(time) < n.min ? "past " : ""}${slug && slug === o.here ? "here" : ""}"><time>${time}</time><span class="kor" aria-hidden="true"></span><span class="nm">${esc(name)}${fl === "w" ? " <em>(tylko wysiadanie)</em>" : fl === "z" ? " <em>(tylko wsiadanie)</em>" : ""}</span></li>`).join("");
     const link = `${root}linia/${d.slug}/#` + (t.v ? `v=${encodeURIComponent(t.v)}&` : "") + `d=${t.d}&h=${encodeURIComponent(t.h)}&p=${o.here || ""}`;
-    $("#kurs-body").innerHTML = `<p class="small">${esc(d.agency)}</p><p class="${run ? "" : "nie"}">${esc(st)}</p><ol class="przebieg">${rows}</ol><p class="small">Czasy według rozkładu jazdy, a nie z pozycji pojazdu.</p><p class="kurs-linki"><a href="${link}">Przebieg linii i mapa trasy</a>${o.bslug ? ` · <a href="${root}przystanek/${o.group}/${o.bslug}/">Pełny rozkład na tym przystanku</a>` : ""}</p>`;
+    $("#kurs-przew").textContent = d.agency || ""; const stEl = $("#kurs-st"); stEl.textContent = st; stEl.className = !run ? "nie" : (isToday && n.min >= first && n.min <= last) ? "jedzie" : "";
+    $("#kurs-body").innerHTML = `<ol class="przebieg">${rows}</ol>`; $("#kurs-body").scrollTop = 0;
+    $("#kurs-linki").innerHTML = `<a href="${link}">Przebieg linii i mapa trasy</a>${o.bslug ? ` · <a href="${root}przystanek/${o.group}/${o.bslug}/">Pełny rozkład na tym przystanku</a>` : ""}`;
     if (!dlg.open) dlg.showModal(); const h = $(".przebieg .here", dlg); if (h) h.scrollIntoView({ block: "center" });
   }
 
@@ -107,8 +109,8 @@
     const t = i.t + off, diff = t - n.min;
     const big = off === 0 && dayLbl === null ? (diff < 0 ? i.time : diff === 0 ? "teraz" : diff < 60 ? "za " + diff + " min" : i.time) : i.time;
     const small = (off === 0 && dayLbl === null && diff > 0 && diff < 60 ? i.time : "") + (off > 0 ? " " + (dayLbl || "jutro") : "");
-    const past = dayLbl === null && off === 0 && diff < 0;
-    return `<button type="button" class="odj ${past ? "past" : ""}" data-route="${esc(i.b.route)}" data-tr="${esc(i.tids)}" data-day="${i.day}" data-b="${esc(i.b.slug)}"><span><span class="pill">${esc(i.b.routeName)}</span>${i.b.agency ? '<span class="przew">' + esc(i.b.agency) + "</span>" : ""}</span><span class="cz"><b>${big}</b><i>${small}</i></span><span class="kier">→ ${esc(i.head)}</span></button>`;
+    const past = dayLbl === null && off === 0 && diff < 0, soon = dayLbl === null && off === 0 && diff >= 0 && diff <= 15;
+    return `<button type="button" class="odj ${past ? "past" : ""}${soon ? "soon" : ""}" data-route="${esc(i.b.route)}" data-tr="${esc(i.tids)}" data-day="${i.day}" data-b="${esc(i.b.slug)}"><span><span class="pill">${esc(i.b.routeName)}</span>${i.b.agency ? '<span class="przew">' + esc(i.b.agency) + "</span>" : ""}</span><span class="cz"><b>${big}</b><i>${small}</i></span><span class="kier">→ ${esc(i.head)}</span></button>`;
   };
 
   // ---------- ulubione (zapisywane tylko w tej przeglądarce) i udostępnianie ----------
@@ -157,14 +159,23 @@
   }
 
   // ---------- komunikaty (arkusz Komunikaty): strona główna, strona komunikatów, linia, przystanek, tabliczka ----------
+  const KS = "qbx-kom-widziane";
+  const seenGet = () => { try { return JSON.parse(localStorage.getItem(KS) || "[]"); } catch (e) { return []; } };
+  const seenSet = ids => { try { localStorage.setItem(KS, JSON.stringify(ids)); } catch (e) { /* ignoruj */ } };
+  let seenNow = seenGet(); let komList = null; const komLoad = () => komList || (komList = getJSON("dane/komunikaty.json"));
   const komHtml = k => {
     const f = d => d ? shortZ(d) + "." + d.slice(0, 4) : "";
     const per = k.od || k.do ? `<span class="small">${k.od ? "od " + f(k.od) : ""}${k.do ? " do " + f(k.do) : ""}</span>` : "";
-    return `<article class="kom-karta typ-${esc(k.typ)}" id="k-${esc(k.id)}"><h3 class="kom-tyt">${esc(k.tytul)}</h3><div class="kom-tresc">${k.tresc ? esc(k.tresc).replace(/\n/g, "<br>") : ""}${k.link ? ` <a href="${esc(k.link)}" rel="noopener" target="_blank">Źródło</a>` : ""}${per ? "<br>" + per : ""}</div></article>`;
+    return `<article class="kom-karta typ-${esc(k.typ)}" id="k-${esc(k.id)}"><h3 class="kom-tyt">${seenNow.includes(k.id) ? "" : '<span class="kom-nowe">NOWE</span>'}${k.kat ? `<span class="kom-kat">${esc(k.kat)}</span>` : ""}${esc(k.tytul)}</h3><div class="kom-tresc">${k.tresc ? esc(k.tresc).replace(/\n/g, "<br>") : ""}${k.link ? ` <a href="${esc(k.link)}" rel="noopener" target="_blank">Źródło</a>` : ""}${per ? "<br>" + per : ""}</div></article>`;
   };
   const komCtx = $("#kom"), komStart = $("#kom-start"), komPage = $("#kom-lista");
+  const dotUpdate = (list, today) => {
+    const n = list.filter(k => (!k.od || k.od <= today) && (!k.do || k.do >= today) && !seenGet().includes(k.id)).length;
+    $$('nav.bottom a[href$="komunikaty/"], .hd-nav a[href$="komunikaty/"]').forEach(a => { const o = a.querySelector(".kdot"); if (o) o.remove(); if (n) { const i = document.createElement("i"); i.className = "kdot"; i.textContent = n; i.setAttribute("aria-label", n + " nowych komunikatów"); a.appendChild(i); } });
+  };
+  komLoad().then(list => dotUpdate(list, now().ymd)).catch(() => {});
   if (komCtx || komStart || komPage) {
-    getJSON("dane/komunikaty.json").then(list => {
+    komLoad().then(list => {
       const today = now().ymd, act = k => (!k.od || k.od <= today) && (!k.do || k.do >= today);
       if (komCtx) {
         const lines = (komCtx.dataset.lines || "").split(" ").filter(Boolean), g = komCtx.dataset.grupa || "";
@@ -187,6 +198,7 @@
         $$(".kom-kafel").forEach(b => b.addEventListener("click", () => { v = b.dataset.v; draw(); }));
         $("#kom-arch").addEventListener("click", () => { v = v === "arch" ? "akt" : "arch"; draw(); window.scrollTo({ top: 0 }); });
         draw();
+        seenSet([...new Set([...seenGet(), ...list.map(k => k.id)])]); dotUpdate(list, today);
       }
     }).catch(e => { console.error(e); });
   }
@@ -512,9 +524,9 @@
         if (!stopLayer || !curV) return; const num = map.getZoom() >= NUM_ZOOM; stopLayer.clearLayers(); numShown = num;
         curV.stops.forEach((s, i) => {
           const ll = [s[4], s[5]], on = s[2] === here;
-          const m = num ? L.marker(ll, { icon: L.divIcon({ className: "", html: `<span class="nr-m${on ? " here" : ""}">${i + 1}</span>`, iconSize: [24, 24], iconAnchor: [12, 12], popupAnchor: [0, -12] }) })
-                        : L.circleMarker(ll, { radius: on ? 7 : 5, weight: 3, color: curCs, fillColor: "#fff", fillOpacity: 1 });
-          m.addTo(stopLayer); m.bindPopup((i + 1) + ". " + (s[2] ? `<a href="${root}przystanek/${s[2]}/">${esc(s[1])}</a>` : esc(s[1])));
+          const m = num ? L.marker(ll, { zIndexOffset: on ? 2000 : 0, icon: L.divIcon({ className: "", html: `<span class="nr-m${on ? " here" : ""}">${i + 1}</span>`, iconSize: [24, 24], iconAnchor: [12, 12], popupAnchor: [0, -12] }) })
+                        : L.circleMarker(ll, { radius: on ? 7 : 5, weight: 3, color: curCs, fillColor: on ? "#EC2A32" : "#fff", fillOpacity: 1 });
+          m.addTo(stopLayer); if (on && m.bringToFront) m.bringToFront(); m.bindPopup((i + 1) + ". " + (s[2] ? `<a href="${root}przystanek/${s[2]}/">${esc(s[1])}</a>` : esc(s[1])));
         });
       };
       const draw = k => {
