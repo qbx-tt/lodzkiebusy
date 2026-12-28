@@ -6018,11 +6018,12 @@
   ]
  },
  "rokiciny-kolonia-lodzka-brzezinska": {
-  "lat": 51.666229,
-  "lon": 19.775036,
+  "lat": 51.666213,
+  "lon": 19.776139,
   "name": "Rokiciny Kolonia, Łódzka-Brzezińska",
   "stop_ids": [
-   "DW713-19"
+   "DW713-19",
+   "DW713-20"
   ]
  },
  "rokiciny-kolonia-lodzka-brzezinska-motyl": {
@@ -6031,7 +6032,8 @@
   "name": "Rokiciny Kolonia, Łódzka-Brzezińska (MOTYL)",
   "stop_ids": [
    "DW713-20"
-  ]
+  ],
+  "zniknal": "2026-12-28"
  },
  "rokiciny-rondo": {
   "lat": 51.650208,
