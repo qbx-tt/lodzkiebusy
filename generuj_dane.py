@@ -509,7 +509,7 @@ for gi, c in enumerate(groups_):
                 secs[key] = {"deps": cells, "notes": [], "auto": "", "legend": leg, "title": ttl, "dates": Dw}
             boards.append({"slug": bslug, "route": r, "routeName": rx.get("route_long_name") or r, "short": rx.get("route_short_name") or "",
                            "dir": d, "headsign": main_eff, "heads": heads, "tile": label, "tileIdx": ti, "stop_ids": sids,
-                           "agency": ag.get("agency_name", ""), "agencyUrl": ag.get("agency_url", ""),
+                           "agency": ag.get("agency_name", ""), "agencyUrl": ag.get("agency_url", ""), "agencyPhone": ag.get("agency_phone", ""), "agencyEmail": ag.get("agency_email", ""),
                            "source": (rx.get("timetable_source") or "").replace("{agency_name}", ag.get("agency_name", "")), "sections": secs})
         tiles.append({"label": label, "stop_ids": sids, "lines": lines})
     save(f"{DANE}/grupy/{c['slug']}.json", {"slug": c["slug"], "name": c["name"], "display": c["display"], "lat": c["lat"], "lon": c["lon"],
@@ -572,7 +572,7 @@ for r_id in sorted({t["route_id"] for t in trips.values()}):
         shp = sorted(shapes[max(sorted(pool), key=lambda k_: pool[k_])]) if pool else []
         variants.append({"key": vkey, "dir": d, "headsign": hs, "n": len(tids), "from": stops[seq[0]]["stop_name"], "to": stops[seq[-1]]["stop_name"], "stops": stl, "shape": thin([(a_, b_) for _, a_, b_ in shp]) if shp else []})
     save(f"{DANE}/linie/{r_id}.json", {"route": r_id, "slug": lslug, "name": name, "short": rx.get("route_short_name") or "", "agency": ag.get("agency_name", ""),
-                                       "agencyUrl": ag.get("agency_url", ""), "source": (rx.get("timetable_source") or "").replace("{agency_name}", ag.get("agency_name", "")), "variants": variants})
+                                       "agencyUrl": ag.get("agency_url", ""), "agencyPhone": ag.get("agency_phone", ""), "agencyEmail": ag.get("agency_email", ""), "source": (rx.get("timetable_source") or "").replace("{agency_name}", ag.get("agency_name", "")), "variants": variants})
     lines_idx.append({"route": r_id, "slug": lslug, "name": name, "agency": ag.get("agency_name", ""), "heads": list(dict.fromkeys(v["headsign"] for v in variants))})
 json.dump(lreg, open(lreg_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
 by_route = defaultdict(dict)

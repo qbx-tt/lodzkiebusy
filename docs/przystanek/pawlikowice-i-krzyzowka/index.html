@@ -10,8 +10,8 @@
 <link rel="apple-touch-icon" href="../../zasoby/apple-touch-icon.png">
 <meta name="theme-color" content="#034F9B">
 <link rel="manifest" href="../../manifest.webmanifest">
-<link rel="stylesheet" href="../../zasoby/style.css?v=fd5d74b5">
-<script defer src="../../zasoby/app.js?v=fd5d74b5"></script>
+<link rel="stylesheet" href="../../zasoby/style.css?v=46e8eafd">
+<script defer src="../../zasoby/app.js?v=46e8eafd"></script>
 </head>
 <body>
 <header class="top"><div class="hd-in"><a class="brand" href="../../index.html"><img class="lg" src="../../zasoby/logo-znak.png" alt="" width="72" height="72"><span class="bn"><b class="bn1">Łódzkie Busy</b><small class="bn2">rozkłady jazdy · komunikacja podmiejska i regionalna</small></span></a>
@@ -20,12 +20,12 @@
 <main>
 <p class="crumb"><a id="wstecz" href="../../index.html">← Strona główna</a></p>
 <h1>Pawlikowice I – krzyżówka</h1>
-<div class="akcje"><button type="button" class="btn gw" data-fav="s" data-g="pawlikowice-i-krzyzowka">☆ Dodaj do ulubionych</button><button type="button" class="btn udo">Udostępnij</button><span class="small udo-info" role="status"></span></div>
+<div class="akcje"><button type="button" class="btn gw" data-fav="s" data-g="pawlikowice-i-krzyzowka">☆ Dodaj do ulubionych</button><button type="button" class="btn udo">Udostępnij</button><a class="btn" href="../../mapa/#p=pawlikowice-i-krzyzowka">Pokaż na mapie</a><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=walking&amp;destination=51.613974%2C19.339449" target="_blank" rel="noopener">Jak dotrzeć?</a><span class="small udo-info" role="status"></span></div>
 <div id="kom" data-grupa="pawlikowice-i-krzyzowka" data-lines="PAB3"></div>
 <div class="komunikat" id="swieta" hidden><span class="txt"></span> <button type="button" class="btn" id="swieta-ok">OK</button></div>
-<p class="small"><a href="../../mapa/#p=pawlikowice-i-krzyzowka">Pokaż przystanek na mapie</a></p>
+<button type="button" id="filtr-btn" class="btn fbtn" hidden></button>
+<div id="filtr-tlo" hidden></div>
 <div id="filtry" class="filtry" hidden></div>
-<div id="filtr-linia" class="fl-bar" hidden></div>
 <div class="tabs" role="tablist"><button id="tab-odj" class="on" type="button">Odjazdy</button><button id="tab-lin" type="button">Linie</button></div>
 <section id="p-odj" data-grupa="pawlikowice-i-krzyzowka">
 <h2 id="odj-tyt" class="tyt"></h2>

@@ -262,9 +262,10 @@
     const askPos = () => {
       if (!navigator.geolocation) { out.innerHTML = '<li class="small">Ta przeglądarka nie obsługuje lokalizacji.</li>'; return; }
       navigator.geolocation.getCurrentPosition(p => { pos = { lat: p.coords.latitude, lon: p.coords.longitude }; try { localStorage.setItem("qbx-lok", "1"); } catch (e) {} drawBlisko().catch(() => serverMsg(out)); },
-        () => { out.innerHTML = '<li class="small">Nie udało się ustalić lokalizacji. Sprawdź zgodę w ustawieniach przeglądarki albo wyszukaj przystanek po nazwie.</li>'; }, { maximumAge: 60000, timeout: 15000 });
+        () => { out.innerHTML = '<li class="small">Nie udało się ustalić lokalizacji. Sprawdź zgodę w ustawieniach przeglądarki albo wyszukaj przystanek po nazwie.</li>'; }, { maximumAge: 10000, timeout: 15000 });
     };
     $("#blisko").addEventListener("click", askPos);
+    document.addEventListener("visibilitychange", () => { if (!document.hidden && pos) askPos(); });
     $("#blisko").textContent = "Najbliższy przystanek";
     // jeśli zgoda na lokalizację była już udzielona – pokaż widżet od razu
     try { if (navigator.permissions) navigator.permissions.query({ name: "geolocation" }).then(r => { if (r.state === "granted") askPos(); }).catch(() => {}); } catch (e) {}
@@ -292,39 +293,56 @@
     pOdj.hidden = false; pLin.hidden = true;
     tabs.forEach(b => b.addEventListener("click", () => { tabs.forEach(x => x.classList.toggle("on", x === b)); const odj = b.id === "tab-odj"; pOdj.hidden = !odj; pLin.hidden = odj; }));
     Promise.all([getJSON("dane/grupy/" + pOdj.dataset.grupa + ".json"), getJSON("dane/kalendarz.json"), getJSON("dane/swieta.json").catch(() => [])]).then(([g, cal, sw]) => {
-      let drawChips = null, mode = "next", start = null, count = 6, day = null, fTile = null, fAg = null, fLine = null, fDir = null, preset = false;
+      let mode = "next", start = null, count = 6, day = null, fTile = null, fAg = null, fLine = null, fDir = null;
       { const hp = new URLSearchParams(location.hash.slice(1)), l = hp.get("l"), d = hp.get("d");   // wejście z widoku linii: #l=<linia>&d=<kierunek>
         const bs0 = g.boards.filter(b => b.route === l && (!d || String(b.dir) === d));
-        if (l && bs0.length) { fLine = l; fDir = d || null; preset = true; if (bs0.every(b => b.tileIdx === bs0[0].tileIdx)) fTile = String(bs0[0].tileIdx); if (bs0.every(b => b.agency === bs0[0].agency)) fAg = bs0[0].agency || null; } }
+        if (l && bs0.length) { fLine = l; fDir = d || null; if (bs0.every(b => b.tileIdx === bs0[0].tileIdx)) fTile = String(bs0[0].tileIdx); } }
       const fest = festBanner($("#swieta"), $("#swieta-ok"), false);
       const ags = [...new Set(g.boards.map(b => b.agency).filter(Boolean))].sort();
-      const shortLbl = l => { const t = l.replace(/^kier\.\s*/, "→ "); return t.length > 34 ? t.slice(0, 33) + "…" : t; };
-      const fb = $("#filtry"), lb = $("#filtr-linia");
+      const lineIds = [...new Set(g.boards.map(b => b.route))];
+      const lineLbl = r => { const b = g.boards.find(x => x.route === r); const n = (b.routeName || r).replace(/\s*\(\s*[^)]{1,6}\)\s*$/, ""); return b.short && !n.includes(b.short) ? b.short + " · " + n : n; };
+      const tileLbl = l => l.replace(/^kier\.\s*/, "→ ");
+      const fb = $("#filtry"), fbtn = $("#filtr-btn"), fclear = () => { try { history.replaceState(null, "", location.pathname + location.search); } catch (er) {} };
       const paintTiles = () => {
         $$(".kafel").forEach(k => k.hidden = fTile !== null && k.dataset.tile !== fTile);
         $$(".kafel li").forEach(li => li.hidden = (fAg !== null && li.dataset.ag !== fAg) || (fLine !== null && li.dataset.r !== fLine) || (fDir !== null && li.dataset.d !== fDir));
         $$(".kafel").forEach(k => { if (!k.hidden) k.hidden = $$("li:not([hidden])", k).length === 0; });
       };
-      const dropLine = reset => { fLine = null; fDir = null; if (reset && preset) { fTile = null; fAg = null; } preset = false;
-        try { history.replaceState(null, "", location.pathname + location.search); } catch (er) {} };
-      const drawBar = () => {
-        if (fLine === null) { lb.hidden = true; return; }
-        const bs = g.boards.filter(b => b.route === fLine && (fDir === null || String(b.dir) === fDir));
-        lb.innerHTML = `<p>Pokazano odjazdy tylko linii <b>${esc(bs[0].routeName)}</b>${fDir !== null ? " w tym kierunku" : ""}. <a href="#" data-x="l">Pokaż wszystkie linie</a></p>`;
-        lb.hidden = false;
+      // odjazdy dostępne przy bieżących filtrach, z pominięciem jednego z nich (żeby przyciski pokazywały tylko sensowne opcje)
+      const pool = skip => g.boards.filter(b => (skip === "tile" || fTile === null || String(b.tileIdx) === fTile) && (skip === "ln" || fLine === null || b.route === fLine) && (skip === "ag" || fAg === null || b.agency === fAg));
+      const opts = { tile: () => [...new Set(pool("tile").map(b => String(b.tileIdx)))].sort((x, y) => x - y), ln: () => [...new Set(pool("ln").map(b => b.route))], ag: () => [...new Set(pool("ag").map(b => b.agency).filter(Boolean))].sort() };
+      const fix = () => { for (let k = 0; k < 2; k++) { if (fTile !== null && !opts.tile().includes(fTile)) fTile = null; if (fLine !== null && !opts.ln().includes(fLine)) fLine = null; if (fAg !== null && !opts.ag().includes(fAg)) fAg = null; } };
+      const grpOn = { tile: g.tiles.length > 1, ln: lineIds.length > 1, ag: ags.length > 1 };
+      let sheetOpen = false;
+      const draw = () => {
+        const chip = (key, v, t, cur) => `<button type="button" class="chip${v === cur ? " on" : ""}${key === "tile" ? " dl" : ""}" data-f="${key}" data-v="${v === null ? "" : esc(v)}" title="${esc(t)}">${esc(t)}</button>`;
+        const grp = (key, all, items, cur) => `<span class="grp">${chip(key, null, all, null === cur ? null : undefined)}${items.map(([v, t]) => chip(key, v, t, cur)).join("")}</span>`;
+        const tl = opts.tile(), ll = opts.ln(), al = opts.ag();
+        const parts = [];
+        if (grpOn.tile) parts.push(grp("tile", "Wszystkie kierunki", tl.map(i => [i, tileLbl(g.tiles[Number(i)].label)]), fTile));
+        if (grpOn.ln) parts.push(grp("ln", "Wszystkie linie", ll.map(r => [r, lineLbl(r)]), fLine));
+        if (grpOn.ag) parts.push(grp("ag", "Wszyscy przewoźnicy", al.map(x => [x, x]), fAg));
+        const total = (grpOn.tile ? tl.length : 0) + (grpOn.ln ? ll.length : 0) + (grpOn.ag ? al.length : 0);
+        const sheet = matchMedia("(max-width:599px)").matches && total > 4;
+        fb.classList.toggle("fs", sheet); fb.classList.toggle("fs-open", sheet && sheetOpen);
+        const tlo = $("#filtr-tlo"); if (tlo) tlo.hidden = !(sheet && sheetOpen);
+        fb.innerHTML = parts.join("") + (sheet ? '<button type="button" class="btn fs-ok" data-ok="1">OK</button>' : "");
+        const act = [fTile !== null ? tileLbl(g.tiles[Number(fTile)].label) : "", fLine !== null ? lineLbl(fLine) : "", fAg !== null ? fAg : ""].filter(Boolean);
+        fbtn.hidden = !sheet; fbtn.innerHTML = "⚙ Filtry: <b>" + esc(act.length ? act.join(" · ") : "wszystkie") + "</b>";
+        paintTiles();
       };
-      lb.addEventListener("click", e => { const x = e.target.closest("[data-x]"); if (!x) return; e.preventDefault(); dropLine(true); start = null; if (typeof drawChips === "function") drawChips(); paintTiles(); drawBar(); render(); });
-      paintTiles(); drawBar();
-      if (g.tiles.length > 1 || ags.length > 1) {
-        const chips = (arr, cur, key) => `<span class="grp">${arr.map(([v, t]) => `<button type="button" class="chip${v === cur ? " on" : ""}" data-f="${key}" data-v="${v === null ? "" : esc(v)}">${esc(t)}</button>`).join("")}</span>`;
-        const draw = drawChips = () => {
-          fb.innerHTML = (g.tiles.length > 1 ? chips([[null, "Wszystkie kierunki"], ...g.tiles.map((t, i) => [String(i), shortLbl(t.label)])], fTile, "tile") : "") +
-                         (ags.length > 1 ? chips([[null, "Wszyscy przewoźnicy"], ...ags.map(a => [a, a])], fAg, "ag") : "");
-          paintTiles();
-        };
-        fb.hidden = false; draw();
-        fb.addEventListener("click", e => { const b = e.target.closest(".chip"); if (!b) return; const v = b.dataset.v === "" ? null : b.dataset.v; if (fLine !== null) { dropLine(false); drawBar(); } if (b.dataset.f === "tile") fTile = v; else fAg = v; start = null; draw(); render(); });
-      }
+      if (grpOn.tile || grpOn.ln || grpOn.ag) {
+        fb.hidden = false; fix(); draw();
+        fb.addEventListener("click", e => {
+          if (e.target.closest("[data-ok]")) { sheetOpen = false; draw(); return; }
+          const b = e.target.closest(".chip"); if (!b) return; const v = b.dataset.v === "" ? null : b.dataset.v;
+          if (b.dataset.f === "tile") fTile = v; else if (b.dataset.f === "ln") fLine = v; else fAg = v;
+          fDir = null; fclear(); fix(); start = null; draw(); render();
+        });
+        fbtn.addEventListener("click", () => { sheetOpen = true; draw(); });
+        const tlo = $("#filtr-tlo"); if (tlo) tlo.addEventListener("click", () => { sheetOpen = false; draw(); });
+        matchMedia("(max-width:599px)").addEventListener("change", () => { sheetOpen = false; draw(); });
+      } else paintTiles();
       const okB = b => (fTile === null || String(b.tileIdx) === fTile) && (fAg === null || b.agency === fAg) && (fLine === null || b.route === fLine) && (fDir === null || String(b.dir) === fDir);
       const itemsFor = ymd => itemsOn(g, ymd, cal, okB), row = rowHtml;
       lista.addEventListener("click", e => { const r = e.target.closest("[data-tr]"); if (r) openTrip(r.dataset.route, r.dataset.tr, { ymd: r.dataset.day, here: g.slug, group: g.slug, bslug: r.dataset.b }); });
@@ -488,13 +506,22 @@
           out.innerHTML = stops.filter(s => q.every(w => norm(s[1]).includes(w))).slice(0, 8).map(s => `<li><a href="#p=${s[0]}" data-s="${s[0]}">${esc(s[1])}</a></li>`).join("");
         });
         out.addEventListener("click", e => { const a = e.target.closest("a[data-s]"); if (a) { e.preventDefault(); focusStop(a.dataset.s); out.innerHTML = ""; } });
+        let me = null, watchId = null, last = null;
+        const dist = (a, b) => { const R = 6371000, r = Math.PI / 180, dl = (b[1] - a[1]) * r, x = dl * Math.cos((a[0] + b[0]) / 2 * r), y = (b[0] - a[0]) * r; return R * Math.hypot(x, y); };
+        const showMe = (ll, fit) => {
+          last = ll;
+          if (me) me.setLatLng(ll); else me = L.circleMarker(ll, { radius: 8, weight: 3, color: "#1b5fb0", fillColor: "#1b5fb0", fillOpacity: .8 }).addTo(map);
+          const near = stops.map(s => [s, dist(ll, [s[2], s[3]])]).sort((x, y) => x[1] - y[1]);
+          $("#m-blisko").innerHTML = near.slice(0, 8).map(x => `<li><a href="${root}przystanek/${x[0][0]}/">${esc(x[0][1])}</a> <span class="small">${Math.round(x[1])} m</span></li>`).join("");
+          if (fit) { const pts = [ll].concat(near.slice(0, 4).map(x => [x[0][2], x[0][3]])); map.fitBounds(L.latLngBounds(pts), { padding: [30, 30], maxZoom: 16 }); }
+        };
         $("#m-gdzie").addEventListener("click", () => {
           if (!navigator.geolocation) return;
+          if (last && watchId !== null) { showMe(last, true); return; }
           navigator.geolocation.getCurrentPosition(pos => {
-            const ll = [pos.coords.latitude, pos.coords.longitude]; L.circleMarker(ll, { radius: 8, weight: 3, color: "#1b5fb0", fillColor: "#1b5fb0", fillOpacity: .8 }).addTo(map); map.setView(ll, 15);
-            const d = (a, b) => { const R = 6371000, r = Math.PI / 180, dl = (b[1] - a[1]) * r, x = dl * Math.cos((a[0] + b[0]) / 2 * r), y = (b[0] - a[0]) * r; return R * Math.hypot(x, y); };
-            $("#m-blisko").innerHTML = stops.map(s => [s, d(ll, [s[2], s[3]])]).sort((a, b) => a[1] - b[1]).slice(0, 8).map(x => `<li><a href="${root}przystanek/${x[0][0]}/">${esc(x[0][1])}</a> <span class="small">${Math.round(x[1])} m</span></li>`).join("");
-          });
+            showMe([pos.coords.latitude, pos.coords.longitude], true);
+            if (watchId === null) watchId = navigator.geolocation.watchPosition(p => showMe([p.coords.latitude, p.coords.longitude], false), () => {}, { maximumAge: 5000, timeout: 30000 });
+          }, () => {}, { maximumAge: 0, timeout: 20000, enableHighAccuracy: true });
         });
       };
       const css = document.createElement("link"); css.rel = "stylesheet"; css.href = "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css"; document.head.appendChild(css);
@@ -577,4 +604,14 @@
   window.addEventListener("beforeinstallprompt", () => setTimeout(showInstBar, 3000));
   const offBar = document.createElement("div"); offBar.className = "offline-bar"; offBar.setAttribute("role", "status"); offBar.hidden = true; offBar.textContent = "Brak połączenia z internetem – wyświetlane są zapisane dane; mapa i aktualizacje mogą być niedostępne.";
   document.body.prepend(offBar); const sync = () => { offBar.hidden = navigator.onLine !== false; }; window.addEventListener("online", sync); window.addEventListener("offline", () => { offBar.hidden = false; }); sync();
+})();
+
+// ---------- powitanie: nowym użytkownikom rozwinięte, potem zwinięte (można zmienić kliknięciem) ----------
+(() => {
+  const w = document.getElementById("wit"); if (!w) return;
+  let st = null; try { st = localStorage.getItem("qbx-wit"); } catch (e) { /* ignoruj */ }
+  if (st === "z") w.open = false;
+  else if (st === null) { try { localStorage.setItem("qbx-wit", "z"); } catch (e) { /* ignoruj */ } }
+  w.addEventListener("toggle", () => { try { localStorage.setItem("qbx-wit", w.open ? "o" : "z"); } catch (e) { /* ignoruj */ } });
+  if (st === "o") w.open = true;
 })();
