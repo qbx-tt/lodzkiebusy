@@ -1,8 +1,8 @@
-/* Service worker strony (generowany: 46e8eafd-a1db0214). Zapisuje stronę do pracy offline.
+/* Service worker strony (generowany: 62c1f002-83acbf3b). Zapisuje stronę do pracy offline.
    - strony HTML: najpierw sieć, bez sieci kopia z pamięci podręcznej
    - dane (dane/*), CSS, JS, obrazy: kopia z pamięci, w tle odświeżana (stale-while-revalidate)
    - Leaflet z cdnjs: z pamięci; kafelki mapy nie są zapisywane */
-const V = "qbx-46e8eafd-a1db0214", PRE = ["./", "mapa/", "rozklady/", "komunikaty/", "ulubione/", "wiecej/", "faq/", "zasoby/style.css?v=46e8eafd", "zasoby/app.js?v=46e8eafd", "zasoby/logo-znak.png", "zasoby/icon-192.png", "dane/meta.json", "dane/przystanki.json", "dane/kalendarz.json", "dane/komunikaty.json", "dane/swieta.json"], CDN = "qbx-cdn";
+const V = "qbx-62c1f002-83acbf3b", PRE = ["./", "mapa/", "rozklady/", "komunikaty/", "ulubione/", "wiecej/", "faq/", "zasoby/style.css?v=62c1f002", "zasoby/app.js?v=62c1f002", "zasoby/logo-znak.png", "zasoby/icon-192.png", "dane/meta.json", "dane/przystanki.json", "dane/kalendarz.json", "dane/komunikaty.json", "dane/swieta.json"], CDN = "qbx-cdn";
 self.addEventListener("install", e => { e.waitUntil(caches.open(V).then(c => Promise.all(PRE.map(u => c.add(u).catch(() => {})))).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V && k !== CDN).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 const swr = (req, name) => caches.open(name).then(c => c.match(req).then(hit => {

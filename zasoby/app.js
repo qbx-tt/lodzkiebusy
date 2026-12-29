@@ -496,8 +496,16 @@
         L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 18, attribution: "© współtwórcy <a href='https://www.openstreetmap.org/copyright'>OpenStreetMap</a>" }).addTo(map);
         const cl = L.markerClusterGroup ? L.markerClusterGroup({ maxClusterRadius: 45, disableClusteringAtZoom: 15, showCoverageOnHover: false, spiderfyOnMaxZoom: false }).addTo(map) : map;
         stops.forEach(s => { const m = L.circleMarker([s[2], s[3]], { radius: 5, weight: 3, color: cs, fillColor: "#fff", fillOpacity: 1 }).addTo(cl); m.bindPopup(`<b>${esc(s[1])}</b><br><a href="${root}przystanek/${s[0]}/" data-s="${s[0]}">Odjazdy i rozkład</a>`); mk[s[0]] = m; });
+        // po mocnym przybliżeniu zespół rozpada się na osobne słupki (po jednym na kierunek)
+        const slGroups = stops.filter(s => s[5] && s[5].length > 1), slLayer = L.layerGroup(); let slOn = false;
+        const slFill = () => { slLayer.clearLayers(); const bb = map.getBounds().pad(0.3);
+          slGroups.forEach(s => { if (!bb.contains([s[2], s[3]])) return; s[5].forEach(p => L.circleMarker([p[0], p[1]], { radius: 6, weight: 3, color: cs, fillColor: "#EEBB35", fillOpacity: 1 }).addTo(slLayer)
+            .bindPopup(`<b>${esc(s[1])}</b><br><span class="small">${esc(p[2].replace(/^kier\.\s*/, "→ "))}</span><br><a href="${root}przystanek/${s[0]}/" data-s="${s[0]}">Odjazdy i rozkład</a>`)); }); };
+        const slSync = () => { const on = map.getZoom() >= 17; if (on) slFill();
+          if (on === slOn) return; slOn = on; slGroups.forEach(s => { if (on) cl.removeLayer(mk[s[0]]); else cl.addLayer(mk[s[0]]); }); if (on) slLayer.addTo(map); else { slLayer.clearLayers(); map.removeLayer(slLayer); } };
+        map.on("zoomend moveend", slSync);
         map.on("popupopen", e => { const a = e.popup.getElement() && e.popup.getElement().querySelector("a[data-s]"); if (a) a.addEventListener("click", () => { try { sessionStorage.setItem("wstecz", JSON.stringify({ u: "mapa/#p=" + a.dataset.s, t: "Mapa" })); } catch (x) {} }); });
-        const focusStop = slug => { const s = stops.find(x => x[0] === slug); if (!s) return; map.setView([s[2], s[3]], 17); setTimeout(() => mk[slug].openPopup(), 350); history.replaceState(null, "", location.pathname + "#p=" + slug); };
+        const focusStop = slug => { const s = stops.find(x => x[0] === slug); if (!s) return; map.setView([s[2], s[3]], s[5] && s[5].length > 1 ? 16 : 17); setTimeout(() => mk[slug].openPopup(), 350); history.replaceState(null, "", location.pathname + "#p=" + slug); };
         const p = new URLSearchParams((location.hash || "").replace("#", "")).get("p");
         if (p && mk[p]) focusStop(p); else map.fitBounds(L.latLngBounds(stops.map(s => [s[2], s[3]])), { padding: [20, 20] });
         const inp = $("#m-szukaj"), out = $("#m-wyniki");
@@ -506,17 +514,19 @@
           out.innerHTML = stops.filter(s => q.every(w => norm(s[1]).includes(w))).slice(0, 8).map(s => `<li><a href="#p=${s[0]}" data-s="${s[0]}">${esc(s[1])}</a></li>`).join("");
         });
         out.addEventListener("click", e => { const a = e.target.closest("a[data-s]"); if (a) { e.preventDefault(); focusStop(a.dataset.s); out.innerHTML = ""; } });
-        let me = null, watchId = null, last = null;
+        let me = null, watchId = null, last = null, follow = false; map.on("dragstart", () => { follow = false; $("#m-gdzie").classList.remove("on"); });
         const dist = (a, b) => { const R = 6371000, r = Math.PI / 180, dl = (b[1] - a[1]) * r, x = dl * Math.cos((a[0] + b[0]) / 2 * r), y = (b[0] - a[0]) * r; return R * Math.hypot(x, y); };
         const showMe = (ll, fit) => {
           last = ll;
           if (me) me.setLatLng(ll); else me = L.circleMarker(ll, { radius: 8, weight: 3, color: "#1b5fb0", fillColor: "#1b5fb0", fillOpacity: .8 }).addTo(map);
           const near = stops.map(s => [s, dist(ll, [s[2], s[3]])]).sort((x, y) => x[1] - y[1]);
           $("#m-blisko").innerHTML = near.slice(0, 8).map(x => `<li><a href="${root}przystanek/${x[0][0]}/">${esc(x[0][1])}</a> <span class="small">${Math.round(x[1])} m</span></li>`).join("");
+          if (follow && !fit) map.panTo(ll, { animate: true });
           if (fit) { const pts = [ll].concat(near.slice(0, 4).map(x => [x[0][2], x[0][3]])); map.fitBounds(L.latLngBounds(pts), { padding: [30, 30], maxZoom: 16 }); }
         };
         $("#m-gdzie").addEventListener("click", () => {
           if (!navigator.geolocation) return;
+          follow = true; $("#m-gdzie").classList.add("on");
           if (last && watchId !== null) { showMe(last, true); return; }
           navigator.geolocation.getCurrentPosition(pos => {
             showMe([pos.coords.latitude, pos.coords.longitude], true);

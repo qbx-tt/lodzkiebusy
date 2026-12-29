@@ -296,3 +296,4 @@ nav.bottom a,.hd-nav a{position:relative}
 .fs-ok{display:block;width:100%;margin-top:.4rem;background:var(--ac);color:#fff;border-color:var(--ac);font-weight:700}
 #filtr-tlo{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:2050}
 #filtr-tlo[hidden]{display:none}
+#m-gdzie.on{background:var(--ac);color:#fff;border-color:var(--ac)}

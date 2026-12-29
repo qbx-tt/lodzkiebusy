@@ -514,7 +514,12 @@ for gi, c in enumerate(groups_):
         tiles.append({"label": label, "stop_ids": sids, "lines": lines})
     save(f"{DANE}/grupy/{c['slug']}.json", {"slug": c["slug"], "name": c["name"], "display": c["display"], "lat": c["lat"], "lon": c["lon"],
                                            "tiles": tiles, "boards": boards, "near": near[gi]})
-    search.append([c["slug"], c["display"], c["lat"], c["lon"], bool(boards)])
+    _sl = []   # słupki (po jednym na kierunek), pokazywane na mapie dopiero po mocnym przybliżeniu
+    for t_ in c.get("tiles", []):
+        _pt = [pos[s_] for s_ in t_["stop_ids"] if s_ in pos]
+        if _pt: _sl.append([round(sum(p_[0] for p_ in _pt) / len(_pt), 6), round(sum(p_[1] for p_ in _pt) / len(_pt), 6), t_["label"]])
+    if len(_sl) < 2 or max(hav((c["lat"], c["lon"]), (x_[0], x_[1])) for x_ in _sl) < 6: _sl = []
+    search.append([c["slug"], c["display"], c["lat"], c["lon"], bool(boards), _sl])
 
 # ---------- strony linii: przebieg z czasami przejazdu i kształt trasy ----------
 def thin(pts, tol=3.0):
