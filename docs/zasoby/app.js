@@ -114,6 +114,9 @@
   };
 
   // ---------- ulubione (zapisywane tylko w tej przeglądarce) i udostępnianie ----------
+  const geoMsg = err => !err || err.code === 1 ? "Brak zgody na lokalizację. W Chrome dotknij ikony obok adresu strony (lub ⋮ → Informacje → Ustawienia witryny) → Lokalizacja → Zezwalaj, a potem odśwież stronę."
+    : err.code === 2 ? "Telefon nie może ustalić pozycji. Włącz lokalizację (GPS) w szybkich ustawieniach Androida i spróbuj ponownie."
+    : "Ustalenie pozycji trwa zbyt długo. Wyjdź na otwartą przestrzeń i spróbuj jeszcze raz.";
   const FAV = "qbx-ulubione";
   const favGet = () => { try { const f = JSON.parse(localStorage.getItem(FAV) || "null") || {}; return { s: f.s || [], t: f.t || [], l: f.l || [] }; } catch (e) { return { s: [], t: [], l: [] }; } };
   const favSave = f => { try { localStorage.setItem(FAV, JSON.stringify(f)); } catch (e) {} };
@@ -141,12 +144,12 @@
     Promise.all([getJSON("dane/kalendarz.json"), getJSON("dane/linie.json").catch(() => [])]).then(([cal, lines]) => {
       const cache = {}, grp = slug => cache[slug] || (cache[slug] = getJSON("dane/grupy/" + slug + ".json").catch(() => null));
       const draw = async () => {
-        const f = favGet(), n = now(); let html = "";
+        const f = favGet(), n = now(); let html = "", htmlL = "";
         const nextHtml = (g, ok) => { const u = upcoming(g, cal, n, ok, 3); return u.first < 0 ? '<p class="small">Brak kolejnych odjazdów w najbliższym czasie.</p>' : u.items.slice(u.first, u.first + 3).map(i => rowHtml(i, n, i.off, i.lbl)).join(""); };
-        for (const slug of f.s) { const g = await grp(slug); if (g) html += `<section class="ul-karta" data-g="${esc(slug)}"><h2><a href="${root}przystanek/${slug}/">${esc(g.display)}</a></h2>${nextHtml(g, () => true)}<button type="button" class="btn ul-usun" data-t="s" data-g="${esc(slug)}">Usuń z ulubionych</button></section>`; }
-        for (const [gs, bs] of f.t) { const g = await grp(gs); const b = g && g.boards.find(x => x.slug === bs); if (b) html += `<section class="ul-karta" data-g="${esc(gs)}"><h2><a href="${root}przystanek/${gs}/${bs}/">${esc(g.display)}</a></h2><p class="small">${esc(b.routeName)}${b.agency ? " · " + esc(b.agency) : ""} → ${esc(b.headsign)}</p>${nextHtml(g, x => x.slug === bs)}<button type="button" class="btn ul-usun" data-t="t" data-g="${esc(gs)}" data-b="${esc(bs)}">Usuń z ulubionych</button></section>`; }
-        for (const ls of f.l) { const l = lines.find(x => x.slug === ls); if (l) html += `<section class="ul-karta"><h2><a href="${root}linia/${ls}/">${esc(l.name)}</a></h2><p class="small">Linia · ${esc(l.agency)}</p><button type="button" class="btn ul-usun" data-t="l" data-l="${esc(ls)}">Usuń z ulubionych</button></section>`; }
-        ulub.innerHTML = html || '<p>Nie masz jeszcze ulubionych. Otwórz przystanek, tabliczkę lub linię i kliknij „☆ Dodaj do ulubionych”.</p>';
+        for (const slug of f.s) { const g = await grp(slug); if (g) html += `<section class="ul-karta" data-g="${esc(slug)}"><h3><a href="${root}przystanek/${slug}/">${esc(g.display)}</a></h3>${nextHtml(g, () => true)}<button type="button" class="btn ul-usun" data-t="s" data-g="${esc(slug)}">Usuń z ulubionych</button></section>`; }
+        for (const [gs, bs] of f.t) { const g = await grp(gs); const b = g && g.boards.find(x => x.slug === bs); if (b) html += `<section class="ul-karta" data-g="${esc(gs)}"><h3><a href="${root}przystanek/${gs}/${bs}/">${esc(g.display)}</a></h3><p class="small">${esc(b.routeName)}${b.agency ? " · " + esc(b.agency) : ""} → ${esc(b.headsign)}</p>${nextHtml(g, x => x.slug === bs)}<button type="button" class="btn ul-usun" data-t="t" data-g="${esc(gs)}" data-b="${esc(bs)}">Usuń z ulubionych</button></section>`; }
+        for (const ls of f.l) { const l = lines.find(x => x.slug === ls); if (l) htmlL += `<section class="ul-karta"><h3><a href="${root}linia/${ls}/">${esc(l.name)}</a></h3><p class="small">Linia · ${esc(l.agency)}</p><button type="button" class="btn ul-usun" data-t="l" data-l="${esc(ls)}">Usuń z ulubionych</button></section>`; }
+        ulub.innerHTML = (html ? '<h2 class="sekcja">Ulubione przystanki</h2>' + html : "") + (htmlL ? '<h2 class="sekcja">Ulubione linie</h2>' + htmlL : "") || '<p>Nie masz jeszcze ulubionych. Otwórz przystanek, tabliczkę lub linię i kliknij „☆ Dodaj do ulubionych”.</p>';
       };
       ulub.addEventListener("click", e => {
         const r = e.target.closest("[data-tr]"); if (r) { const sec = r.closest("[data-g]"); openTrip(r.dataset.route, r.dataset.tr, { ymd: r.dataset.day, here: sec ? sec.dataset.g : "", group: sec ? sec.dataset.g : "", bslug: r.dataset.b }); return; }
@@ -262,7 +265,7 @@
     const askPos = () => {
       if (!navigator.geolocation) { out.innerHTML = '<li class="small">Ta przeglądarka nie obsługuje lokalizacji.</li>'; return; }
       navigator.geolocation.getCurrentPosition(p => { pos = { lat: p.coords.latitude, lon: p.coords.longitude }; try { localStorage.setItem("qbx-lok", "1"); } catch (e) {} drawBlisko().catch(() => serverMsg(out)); },
-        () => { out.innerHTML = '<li class="small">Nie udało się ustalić lokalizacji. Sprawdź zgodę w ustawieniach przeglądarki albo wyszukaj przystanek po nazwie.</li>'; }, { maximumAge: 10000, timeout: 15000 });
+        err => { out.innerHTML = '<li class="small">' + esc(geoMsg(err)) + ' Możesz też wyszukać przystanek po nazwie.</li>'; }, { maximumAge: 10000, timeout: 15000 });
     };
     $("#blisko").addEventListener("click", askPos);
     document.addEventListener("visibilitychange", () => { if (!document.hidden && pos) askPos(); });
@@ -275,12 +278,16 @@
   // ---------- lista linii: wyszukiwarka (nazwa linii, kierunek, przewoźnik) ----------
   const sl = $("#szukaj-linii");
   if (sl) {
-    const items = $$(".lista-linii li"); let obszar = "";
+    const items = $$("#linie li"); let obszar = ""; const uf = $("#ulub-linie");
+    const drawFav = () => { const fl = favGet().l.map(x => items.find(li => li.dataset.s === x)).filter(Boolean);
+      if (!uf) return; if (!fl.length || sl.value.trim() || obszar) { uf.hidden = true; return; }
+      uf.innerHTML = '<h2 class="sekcja">★ Ulubione linie</h2><ul class="lista-linii">' + fl.map(li => li.outerHTML.replace(/ hidden(="")?/, "")).join("") + "</ul>"; uf.hidden = false; };
     const apply = () => {
       const q = norm(sl.value.trim()).split(/\s+/).filter(Boolean);
       items.forEach(li => { li.hidden = !(q.every(w => norm(li.textContent + " " + li.dataset.ag).includes(w)) && (!obszar || li.dataset.p.split("|").includes(obszar))); });
-      $("#brak-linii").hidden = items.some(li => !li.hidden);
+      $("#brak-linii").hidden = items.some(li => !li.hidden); drawFav();
     };
+    drawFav();
     sl.addEventListener("input", apply);
     const ob = $("#obszary"); if (ob) ob.addEventListener("click", e => { const b = e.target.closest(".chip"); if (!b) return; obszar = b.dataset.v; $$(".chip", ob).forEach(c => c.classList.toggle("on", c === b)); apply(); });
   }
@@ -365,12 +372,16 @@
         $("#wczesniej").hidden = !nxt || empty || start === 0; $("#pozniej").hidden = !nxt || empty; $("#caly").hidden = mode === "day"; $("#inny").hidden = mode === "day"; $("#powrot").hidden = mode === "next";
         $("#caly").textContent = mode === "all" ? "Tylko najbliższe" : "Cały dzień";
         $("#dzien-box").hidden = mode !== "day" && $("#dzien-box").dataset.open !== "1";
+        { const [lo, hi] = lim(), cur = day || lo; $("#d-prev").disabled = cur <= lo; $("#d-next").disabled = cur >= hi; }
       };
       $("#wczesniej").onclick = () => { start = Math.max(0, start - 5); render(); };
       $("#pozniej").onclick = () => { count += 5; render(); };
       $("#caly").onclick = () => { mode = mode === "all" ? "next" : "all"; start = null; count = 6; render(); };
       const lim = () => { const n0 = now().ymd, mx = addMonth(n0); return [n0, mx]; };
       $("#inny").onclick = () => { const [lo, hi] = lim(), i = $("#dzien"); $("#dzien-box").dataset.open = "1"; $("#dzien-box").hidden = false; i.min = iso(lo); i.max = iso(hi); $("#dzien-info").textContent = "Dostępne dni: " + shortZ(lo) + "–" + shortZ(hi) + "." + hi.slice(0, 4); if (!i.value) i.value = iso(lo); i.focus(); };
+      const goDay = d => { const [lo, hi] = lim(); if (d < lo) d = lo; if (d > hi) d = hi; $("#dzien").value = iso(d); day = d; mode = "day"; $("#dzien-box").dataset.open = "1"; render(); };
+      $("#d-prev").onclick = () => goDay(addDays(day || lim()[0], -1));
+      $("#d-next").onclick = () => goDay(addDays(day || lim()[0], 1));
       $("#dzien").onchange = e => { if (e.target.value) { const [lo, hi] = lim(); let d = e.target.value.replace(/-/g, ""); if (d < lo) d = lo; if (d > hi) d = hi; e.target.value = iso(d); day = d; mode = "day"; $("#dzien-box").dataset.open = "1"; render(); } };
       $("#powrot").onclick = () => { mode = "next"; day = null; start = null; count = 6; $("#dzien-box").dataset.open = "0"; render(); };
       render(); setInterval(() => { if (mode === "next") render(); }, 30000);
@@ -497,15 +508,24 @@
         const cl = L.markerClusterGroup ? L.markerClusterGroup({ maxClusterRadius: 45, disableClusteringAtZoom: 15, showCoverageOnHover: false, spiderfyOnMaxZoom: false }).addTo(map) : map;
         stops.forEach(s => { const m = L.circleMarker([s[2], s[3]], { radius: 5, weight: 3, color: cs, fillColor: "#fff", fillOpacity: 1 }).addTo(cl); m.bindPopup(`<b>${esc(s[1])}</b><br><a href="${root}przystanek/${s[0]}/" data-s="${s[0]}">Odjazdy i rozkład</a>`); mk[s[0]] = m; });
         // po mocnym przybliżeniu zespół rozpada się na osobne słupki (po jednym na kierunek)
-        const slGroups = stops.filter(s => s[5] && s[5].length > 1), slLayer = L.layerGroup(); let slOn = false;
+        const slGroups = stops.filter(s => s[5] && s[5].length > 1), slLayer = L.layerGroup(); let slOn = false, favOnly = false, favSet = new Set();
+        const vis = s => !favOnly || favSet.has(s[0]);
         const slFill = () => { slLayer.clearLayers(); const bb = map.getBounds().pad(0.3);
-          slGroups.forEach(s => { if (!bb.contains([s[2], s[3]])) return; s[5].forEach(p => L.circleMarker([p[0], p[1]], { radius: 6, weight: 3, color: cs, fillColor: "#EEBB35", fillOpacity: 1 }).addTo(slLayer)
-            .bindPopup(`<b>${esc(s[1])}</b><br><span class="small">${esc(p[2].replace(/^kier\.\s*/, "→ "))}</span><br><a href="${root}przystanek/${s[0]}/" data-s="${s[0]}">Odjazdy i rozkład</a>`)); }); };
-        const slSync = () => { const on = map.getZoom() >= 17; if (on) slFill();
-          if (on === slOn) return; slOn = on; slGroups.forEach(s => { if (on) cl.removeLayer(mk[s[0]]); else cl.addLayer(mk[s[0]]); }); if (on) slLayer.addTo(map); else { slLayer.clearLayers(); map.removeLayer(slLayer); } };
+          slGroups.forEach(s => { if (!vis(s) || !bb.contains([s[2], s[3]])) return; s[5].forEach(p => L.circleMarker([p[0], p[1]], { radius: 6, weight: 3, color: cs, fillColor: "#EEBB35", fillOpacity: 1 }).addTo(slLayer)
+            .bindPopup(`<b>${esc(s[1])}</b><br><span class="small">${p[2].split(" | ").map(t => esc(t.replace(/^kier\.\s*/, "→ "))).join("<br>")}</span><br><a href="${root}przystanek/${s[0]}/" data-s="${s[0]}">Odjazdy i rozkład</a>`)); }); };
+        const refresh = () => { cl.clearLayers(); stops.forEach(s => { if (vis(s) && !(slOn && s[5] && s[5].length > 1)) cl.addLayer(mk[s[0]]); }); if (slOn) slFill(); };
+        const slSync = () => { const on = map.getZoom() >= 17; if (on === slOn) { if (on) slFill(); return; } slOn = on; refresh(); if (on) slLayer.addTo(map); else { slLayer.clearLayers(); map.removeLayer(slLayer); } };
+        const bu = $("#m-ulub");
+        const setFav = on => { favOnly = on; bu.setAttribute("aria-pressed", String(on)); bu.classList.toggle("on", on); bu.textContent = on ? "★ Tylko ulubione" : "☆ Tylko ulubione"; refresh(); };
+        bu.addEventListener("click", () => {
+          if (favOnly) { setFav(false); return; }
+          const f = favGet(); favSet = new Set(f.s.concat(f.t.map(x => x[0])));
+          if (!favSet.size) { $("#m-blisko").innerHTML = '<li class="small">Nie masz jeszcze ulubionych przystanków. Dodaj je przyciskiem „☆ Dodaj do ulubionych” na stronie przystanku.</li>'; return; }
+          setFav(true); const pts = stops.filter(vis).map(s => [s[2], s[3]]); if (pts.length) map.fitBounds(L.latLngBounds(pts), { padding: [30, 30], maxZoom: 15 });
+        });
         map.on("zoomend moveend", slSync);
         map.on("popupopen", e => { const a = e.popup.getElement() && e.popup.getElement().querySelector("a[data-s]"); if (a) a.addEventListener("click", () => { try { sessionStorage.setItem("wstecz", JSON.stringify({ u: "mapa/#p=" + a.dataset.s, t: "Mapa" })); } catch (x) {} }); });
-        const focusStop = slug => { const s = stops.find(x => x[0] === slug); if (!s) return; map.setView([s[2], s[3]], s[5] && s[5].length > 1 ? 16 : 17); setTimeout(() => mk[slug].openPopup(), 350); history.replaceState(null, "", location.pathname + "#p=" + slug); };
+        const focusStop = slug => { const s = stops.find(x => x[0] === slug); if (!s) return; if (favOnly && !favSet.has(slug)) setFav(false); map.setView([s[2], s[3]], s[5] && s[5].length > 1 ? 16 : 17); setTimeout(() => mk[slug].openPopup(), 350); history.replaceState(null, "", location.pathname + "#p=" + slug); };
         const p = new URLSearchParams((location.hash || "").replace("#", "")).get("p");
         if (p && mk[p]) focusStop(p); else map.fitBounds(L.latLngBounds(stops.map(s => [s[2], s[3]])), { padding: [20, 20] });
         const inp = $("#m-szukaj"), out = $("#m-wyniki");
@@ -531,7 +551,7 @@
           navigator.geolocation.getCurrentPosition(pos => {
             showMe([pos.coords.latitude, pos.coords.longitude], true);
             if (watchId === null) watchId = navigator.geolocation.watchPosition(p => showMe([p.coords.latitude, p.coords.longitude], false), () => {}, { maximumAge: 5000, timeout: 30000 });
-          }, () => {}, { maximumAge: 0, timeout: 20000, enableHighAccuracy: true });
+          }, err => { follow = false; $("#m-gdzie").classList.remove("on"); $("#m-blisko").innerHTML = '<li class="small">' + esc(geoMsg(err)) + "</li>"; }, { maximumAge: 0, timeout: 20000, enableHighAccuracy: true });
         });
       };
       const css = document.createElement("link"); css.rel = "stylesheet"; css.href = "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css"; document.head.appendChild(css);
@@ -624,4 +644,17 @@
   else if (st === null) { try { localStorage.setItem("qbx-wit", "z"); } catch (e) { /* ignoruj */ } }
   w.addEventListener("toggle", () => { try { localStorage.setItem("qbx-wit", w.open ? "o" : "z"); } catch (e) { /* ignoruj */ } });
   if (st === "o") w.open = true;
+})();
+
+// ---------- Więcej → Ustawienia: zgoda na lokalizację ----------
+(() => {
+  const b = document.getElementById("geo-btn"); if (!b) return; const o = document.getElementById("geo-opis");
+  const set = st => { o.textContent = st === "granted" ? "Zgoda udzielona. Lokalizacja służy tylko do pokazania najbliższych przystanków i zostaje w Twojej przeglądarce. Kliknij, aby sprawdzić, czy działa."
+    : st === "denied" ? geoMsg({ code: 1 }) : "Kliknij, aby zezwolić na ustalanie lokalizacji (do pokazania najbliższych przystanków)."; };
+  if (navigator.permissions && navigator.permissions.query) navigator.permissions.query({ name: "geolocation" }).then(p => { set(p.state); p.onchange = () => set(p.state); }).catch(() => set("prompt")); else set("prompt");
+  b.addEventListener("click", () => {
+    if (!navigator.geolocation) { o.textContent = "Ta przeglądarka nie obsługuje lokalizacji."; return; }
+    o.textContent = "Sprawdzam…";
+    navigator.geolocation.getCurrentPosition(() => { o.textContent = "Działa – pozycja została ustalona."; try { localStorage.setItem("qbx-lok", "1"); } catch (e) { /* ignoruj */ } }, err => { o.textContent = geoMsg(err); }, { timeout: 20000, maximumAge: 0 });
+  });
 })();

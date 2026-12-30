@@ -8047,12 +8047,14 @@
   ]
  },
  "zgierz-3-maja-armii-krajowej": {
-  "lat": 51.854719,
-  "lon": 19.407236,
+  "lat": 51.854725,
+  "lon": 19.407215,
   "name": "Zgierz, 3 Maja-Armii Krajowej",
   "stop_ids": [
    "ZGR-006",
-   "ZGR-007"
+   "ZGR-007",
+   "zgierz-3-maja-lodzka01-ejz2q",
+   "zgierz-3-maja-lodzka02-ejgk4"
   ]
  },
  "zgierz-3-maja-lodzka": {
@@ -8062,7 +8064,8 @@
   "stop_ids": [
    "zgierz-3-maja-lodzka01-ejz2q",
    "zgierz-3-maja-lodzka02-ejgk4"
-  ]
+  ],
+  "zniknal": "2026-12-30"
  },
  "zgierz-aleksandrowska-126-129": {
   "lat": 51.846581,

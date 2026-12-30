@@ -465,6 +465,7 @@ for gi, c in enumerate(groups_):
     near[gi] = [[sl, dn, m] for m, sl, dn in ds[:5] if m <= 800]
 
 search = []
+SLUPEK_SCAL_M = 12   # [m] słupki bliżej siebie są na mapie pokazywane jako jedna kropka
 for gi, c in enumerate(groups_):
     tiles_by_label = {}
     for sid, items in sorted(gp[gi].items()):
@@ -518,6 +519,12 @@ for gi, c in enumerate(groups_):
     for t_ in c.get("tiles", []):
         _pt = [pos[s_] for s_ in t_["stop_ids"] if s_ in pos]
         if _pt: _sl.append([round(sum(p_[0] for p_ in _pt) / len(_pt), 6), round(sum(p_[1] for p_ in _pt) / len(_pt), 6), t_["label"]])
+    _m = []                                   # słupki bliższe niż SLUPEK_SCAL_M tworzą jedną kropkę (np. dwa słupki obok siebie po tej samej stronie drogi)
+    for x_ in _sl:
+        for y_ in _m:
+            if hav((x_[0], x_[1]), (y_[0], y_[1])) < SLUPEK_SCAL_M: y_[2] += " | " + x_[2]; break
+        else: _m.append(list(x_))
+    _sl = _m
     if len(_sl) < 2 or max(hav((c["lat"], c["lon"]), (x_[0], x_[1])) for x_ in _sl) < 6: _sl = []
     search.append([c["slug"], c["display"], c["lat"], c["lon"], bool(boards), _sl])
 

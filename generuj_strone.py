@@ -25,7 +25,7 @@ NAME = "Łódzkie Busy"
 ASSET_V = hashlib.md5(b"".join(open(os.path.join(HERE, "zasoby", f), "rb").read() for f in ("style.css", "app.js"))).hexdigest()[:8]
 LSLUG = {l["route"]: l["slug"] for l in lines_idx}
 
-for p in ("przystanek", "zasoby", "faq", "linia", "rozklady"):
+for p in ("przystanek", "zasoby", "faq", "o-stronie", "linia", "rozklady"):
     shutil.rmtree(os.path.join(OUT, p), ignore_errors=True)
 for p in ("index.html", "404.html", "sitemap.xml", "robots.txt", "sw.js", "manifest.webmanifest"):
     if os.path.exists(os.path.join(OUT, p)): os.remove(os.path.join(OUT, p))
@@ -189,7 +189,7 @@ def group_page(g):
 <h2 id="odj-tyt" class="tyt"></h2>
 <p class="small podp">Kliknij w godzinę odjazdu, aby zobaczyć szczegóły kursu.</p>
 <div class="ster"><button id="caly" class="btn" type="button">Cały dzień</button><button id="inny" class="btn" type="button">Wybierz inny dzień</button><button id="powrot" class="btn" type="button" hidden>Najbliższe odjazdy</button></div>
-<div class="ster" id="dzien-box" hidden><label>Dzień <input type="date" id="dzien"></label> <span class="small" id="dzien-info"></span></div>
+<div class="dzien-ster" id="dzien-box" hidden><div class="dzien-rzad"><button type="button" class="btn" id="d-prev" aria-label="Poprzedni dzień">‹<span class="dtx"> Poprzedni</span></button><input type="date" id="dzien" aria-label="Dzień"><button type="button" class="btn" id="d-next" aria-label="Następny dzień"><span class="dtx">Następny </span>›</button></div><p class="small" id="dzien-info"></p></div>
 <div class="ster"><button id="wczesniej" class="btn" type="button" hidden>Wcześniejsze</button></div>
 <div id="lista"><noscript><p class="small">Najbliższe odjazdy wymagają włączonego JavaScriptu. Zobacz zakładkę „Linie”.</p></noscript></div>
 <div class="ster"><button id="pozniej" class="btn" type="button">Późniejsze</button></div>
@@ -270,12 +270,12 @@ _chips = sorted([p for p, c in _cnt.items() if c >= 2], key=lambda p: (p != "Ł�
 chips_html = ('<div id="obszary" class="filtry"><span class="grp"><button type="button" class="chip on" data-v="">Wszystkie</button>' +
               "".join(f'<button type="button" class="chip" data-v="{e(p)}">{e(OBSZAR_ETYKIETY.get(p, p))}</button>' for p in _chips) + "</span></div>")
 sec = '<ul class="lista-linii" id="linie">' + "".join(
-    f'<li data-ag="{e(l["agency"])}" data-p="{e("|".join(l["_p"]))}"><a class="lin" href="../linia/{e(l["slug"])}/"><span class="pill">{e(l["name"])}</span>' + (f'<span class="przew">{e(l["agency"])}</span>' if l["agency"] else "") +
+    f'<li data-s="{e(l["slug"])}" data-ag="{e(l["agency"])}" data-p="{e("|".join(l["_p"]))}"><a class="lin" href="../linia/{e(l["slug"])}/"><span class="pill">{e(l["name"])}</span>' + (f'<span class="przew">{e(l["agency"])}</span>' if l["agency"] else "") +
     f'<span class="kier">{" · ".join("→ " + e(h) for h in l["heads"])}</span></a></li>' for l in sorted(lines_idx, key=lambda x: (_sortkey(x["name"]), x["agency"]))) + "</ul>"
 write("rozklady/index.html", page(f"Linie i rozkłady jazdy – {NAME}", "Wykaz linii autobusowych podmiejskich wokół Łodzi, posortowany alfabetycznie.",
   "<h1>Linie i rozkłady jazdy</h1><p class=\"sub\">Linie posortowane alfabetycznie według nazwy. Wybierz linię, aby zobaczyć jej przebieg i mapę. Rozkład na przystanku znajdziesz przez wyszukiwarkę na stronie głównej.</p>"
   "<p class=\"sub\">Skorzystaj z wyszukiwarki. Wpisując nazwę linii, kierunku lub przewoźnika zawęzisz listę. Możesz też skorzystać z domyślnych filtrów.</p>"
-  "<input id=\"szukaj-linii\" class=\"szukaj\" type=\"search\" autocomplete=\"off\" placeholder=\"Szukaj linii, kierunku lub przewoźnika, np. Łęczyca\">" + chips_html +
+  "<div id=\"ulub-linie\" hidden></div><input id=\"szukaj-linii\" class=\"szukaj\" type=\"search\" autocomplete=\"off\" placeholder=\"Szukaj linii, kierunku lub przewoźnika, np. Łęczyca\">" + chips_html +
   f"<p id=\"brak-linii\" class=\"small\" hidden>Brak linii pasujących do wyszukiwania.</p>{sec}", "../", "rozklady"))
 urls.append("rozklady/")
 
@@ -296,10 +296,11 @@ STAT_HTML = ('<h2 class="sekcja">Dane w liczbach</h2><dl class="stat">' + _st("D
     _st("Linie", meta.get("linii", "")) + _st("Przewoźnicy", meta.get("przewoznikow", "")) + _st("Przystanki (zespoły)", meta.get("zespolow", "")) +
     _st("Słupki przystankowe", meta.get("slupkow", "")) + _st("Kursy w danych", meta.get("kursow", "")) + '</dl>')
 write("wiecej/index.html", page(f"Więcej – {NAME}", "Ulubione, informacje o stronie i pomoc.", '''<h1>Więcej</h1>
-<ul class="lista-linii"><li><a class="lin" href="../faq/"><span class="pill">O stronie i FAQ</span><span class="kier">Informacje na temat strony, charakteru projektu, skąd pochodzą dane i jak je odczytywać oraz kontakt.</span></a></li></ul>
+<ul class="lista-linii"><li><a class="lin" href="../o-stronie/"><span class="pill">O stronie i FAQ</span><span class="kier">Informacje na temat strony, charakteru projektu, skąd pochodzą dane i jak je odczytywać oraz kontakt.</span></a></li></ul>
 <h2 class="sekcja">Ustawienia</h2>
 <ul class="lista-linii"><li><a class="lin" href="../ulubione/"><span class="pill">★ Ulubione</span><span class="kier">Zapisane przystanki, tabliczki i linie z najbliższymi odjazdami</span></a></li>
-<li id="pwa"><button type="button" class="lin" id="pwa-btn" style="width:100%;text-align:left;font:inherit;cursor:pointer;background:none;border:0;padding:.55rem 0"><span class="pill">⬇ Zainstaluj aplikację</span><span class="kier" id="pwa-opis">Dodaj stronę do ekranu głównego – działa jak aplikacja.</span></button></li></ul>''' + STAT_HTML, "../", "wiecej"))
+<li id="pwa"><button type="button" class="lin" id="pwa-btn" style="width:100%;text-align:left;font:inherit;cursor:pointer;background:none;border:0;padding:.55rem 0"><span class="pill">⬇ Zainstaluj aplikację</span><span class="kier" id="pwa-opis">Dodaj stronę do ekranu głównego – działa jak aplikacja.</span></button></li>
+<li id="geo"><button type="button" class="lin" id="geo-btn" style="width:100%;text-align:left;font:inherit;cursor:pointer;background:none;border:0;padding:.55rem 0"><span class="pill">📍 Zgoda na lokalizację</span><span class="kier" id="geo-opis">Sprawdzam stan zgody…</span></button></li></ul>''' + STAT_HTML, "../", "wiecej"))
 urls.append("wiecej/")
 # ---------- PWA: manifest i service worker ----------
 write("manifest.webmanifest", json.dumps({
@@ -311,13 +312,13 @@ write("manifest.webmanifest", json.dumps({
               {"src": "zasoby/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}],
     "shortcuts": [{"name": "Mapa", "url": "mapa/"}, {"name": "Komunikaty", "url": "komunikaty/"}, {"name": "Ulubione", "url": "ulubione/"}]}, ensure_ascii=False, indent=1))
 _dv = hashlib.md5(b"".join(open(os.path.join(OUT, "dane", f), "rb").read() for f in ("meta.json", "przystanki.json", "kalendarz.json", "komunikaty.json", "swieta.json") if os.path.exists(os.path.join(OUT, "dane", f)))).hexdigest()[:8]
-_pre = ["./", "mapa/", "rozklady/", "komunikaty/", "ulubione/", "wiecej/", "faq/", "zasoby/style.css?v=" + ASSET_V, "zasoby/app.js?v=" + ASSET_V,
+_pre = ["./", "mapa/", "rozklady/", "komunikaty/", "ulubione/", "wiecej/", "o-stronie/", "zasoby/style.css?v=" + ASSET_V, "zasoby/app.js?v=" + ASSET_V,
         "zasoby/logo-znak.png", "zasoby/icon-192.png", "dane/meta.json", "dane/przystanki.json", "dane/kalendarz.json", "dane/komunikaty.json", "dane/swieta.json"]
 write("sw.js", open(os.path.join(HERE, "zasoby", "sw-szablon.js"), encoding="utf-8").read().replace("__V__", ASSET_V + "-" + _dv).replace("__PRE__", json.dumps(_pre)))
 write("mapa/index.html", page(f"Mapa przystanków – {NAME}", "Mapa przystanków autobusowych podmiejskich wokół Łodzi z wyszukiwarką i lokalizacją.", '''<h1>Mapa przystanków</h1>
 <input id="m-szukaj" class="szukaj" type="search" autocomplete="off" placeholder="Szukaj przystanku na mapie" aria-controls="m-wyniki">
 <ul id="m-wyniki" class="wyniki"></ul>
-<div class="ster"><button id="m-gdzie" class="btn" type="button">Moja lokalizacja</button></div>
+<div class="ster"><button id="m-gdzie" class="btn" type="button">Moja lokalizacja</button> <button id="m-ulub" class="btn" type="button" aria-pressed="false">☆ Tylko ulubione</button></div>
 <div id="mapa-wsz" class="mapa mapa-duza"><p class="small">Mapa wymaga JavaScriptu i połączenia z internetem.</p></div>
 <ul id="m-blisko" class="blisko"></ul>''', "../", "mapa"))
 urls.append("mapa/")
@@ -329,8 +330,8 @@ write("index.html", page(f"{NAME} – rozkłady jazdy autobusów podmiejskich wo
 <input id="szukaj" class="szukaj" type="search" autocomplete="off" placeholder="np. Tuszyn Chmielna" aria-controls="wyniki">
 <ul id="wyniki" class="wyniki"></ul>
 <p class="centr"><button id="blisko" class="btn" type="button">Przystanki w pobliżu</button> <a class="btn" href="ulubione/">★ Ulubione</a></p></section>
-<div id="w-ulub" hidden></div>
-<div id="w-blisko" hidden></div>
+<div class="widgety"><div id="w-ulub" hidden></div>
+<div id="w-blisko" hidden></div></div>
 <section id="kom-start-blok" hidden><h2 class="sekcja">Komunikaty</h2><div id="kom-start"></div></section>
 <p class="small centr">Nieoficjalny projekt. Dane mają charakter informacyjny, wiążący jest rozkład przewoźnika.{AKT_TXT}</p>''', "", "start"))
 urls.insert(0, "")
@@ -355,8 +356,9 @@ def md(text):
 fq = A.faq if os.path.exists(A.faq) else os.path.join(HERE, A.faq)
 if os.path.exists(fq):
     ft, fb = md(open(fq, encoding="utf-8").read())
-    write("faq/index.html", page(f"{ft} – {NAME}", "Nieoficjalne rozkłady jazdy autobusów podmiejskich. Skąd pochodzą dane i jak zgłaszać błędy.", f'<div class="tekst">{fb}</div>', "../", "wiecej"))
-    urls.append("faq/")
+    write("o-stronie/index.html", page(f"{ft} – {NAME}", "Nieoficjalne rozkłady jazdy autobusów podmiejskich. Skąd pochodzą dane i jak zgłaszać błędy.", f'<div class="tekst">{fb}</div>', "../", "wiecej"))
+    urls.append("o-stronie/")
+    write("faq/index.html", '<!doctype html><html lang="pl"><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=../o-stronie/"><meta name="robots" content="noindex"><title>Przeniesiono</title><p><a href="../o-stronie/">Ta strona została przeniesiona – przejdź do „O stronie”.</a></p></html>')
 write("404.html", page("Nie znaleziono strony", "Taka strona nie istnieje.", f'''<h1>Nie znaleziono strony</h1>
 <p>Ten przystanek lub linia mogły zostać zmienione albo nie są już obsługiwane. Znajdź przystanek w wyszukiwarce na stronie głównej.</p>
 <p><a class="btn" href="{BASE}index.html">Wróć na stronę główną</a></p>''', BASE, noindex=True))
