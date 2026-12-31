@@ -73,7 +73,7 @@
     $("#kurs-tyt").textContent = d.name + " → " + t.h;
     const rows = t.s.map(([name, slug, time, fl]) => `<li class="${run && isToday && mins(time) < n.min ? "past " : ""}${slug && slug === o.here ? "here" : ""}"><time>${time}</time><span class="kor" aria-hidden="true"></span><span class="nm">${esc(name)}${fl === "w" ? " <em>(tylko wysiadanie)</em>" : fl === "z" ? " <em>(tylko wsiadanie)</em>" : ""}</span></li>`).join("");
     const link = `${root}linia/${d.slug}/#` + (t.v ? `v=${encodeURIComponent(t.v)}&` : "") + `d=${t.d}&h=${encodeURIComponent(t.h)}&p=${o.here || ""}`;
-    $("#kurs-przew").textContent = d.agency || ""; const stEl = $("#kurs-st"); stEl.textContent = st; stEl.className = !run ? "nie" : (isToday && n.min >= first && n.min <= last) ? "jedzie" : "";
+    $("#kurs-przew").textContent = t.ag || d.agency || ""; const stEl = $("#kurs-st"); stEl.textContent = st; stEl.className = !run ? "nie" : (isToday && n.min >= first && n.min <= last) ? "jedzie" : "";
     $("#kurs-body").innerHTML = `<ol class="przebieg">${rows}</ol>`; $("#kurs-body").scrollTop = 0;
     $("#kurs-linki").innerHTML = `<a href="${link}">Przebieg linii i mapa trasy</a>${o.bslug ? ` · <a href="${root}przystanek/${o.group}/${o.bslug}/">Pełny rozkład na tym przystanku</a>` : ""}`;
     if (!dlg.open) dlg.showModal(); const h = $(".przebieg .here", dlg); if (h) h.scrollIntoView({ block: "center" });
@@ -105,12 +105,15 @@
     }
     return { items, days, first: items.findIndex(i => i.t + i.off >= n.min) };
   };
+  // przewoźnik obowiązujący w danym dniu (linia może zmienić przewoźnika: b.agencies = okresy od daty "od")
+  const agAt = (b, ymd) => { const ps = b.agencies; if (!ps || ps.length < 2) return b.agency; let c = ps[0]; ps.forEach(p => { if (!p.od || p.od <= ymd) c = p; }); return c.n; };
+  const agNow = b => agAt(b, now().ymd);
   const rowHtml = (i, n, off, dayLbl) => {
     const t = i.t + off, diff = t - n.min;
     const big = off === 0 && dayLbl === null ? (diff < 0 ? i.time : diff === 0 ? "teraz" : diff < 60 ? "za " + diff + " min" : i.time) : i.time;
     const small = (off === 0 && dayLbl === null && diff > 0 && diff < 60 ? i.time : "") + (off > 0 ? " " + (dayLbl || "jutro") : "");
     const past = dayLbl === null && off === 0 && diff < 0, soon = dayLbl === null && off === 0 && diff >= 0 && diff <= 15;
-    return `<button type="button" class="odj ${past ? "past" : ""}${soon ? "soon" : ""}" data-route="${esc(i.b.route)}" data-tr="${esc(i.tids)}" data-day="${i.day}" data-b="${esc(i.b.slug)}"><span><span class="pill">${esc(i.b.routeName)}</span>${i.b.agency ? '<span class="przew">' + esc(i.b.agency) + "</span>" : ""}</span><span class="cz"><b>${big}</b><i>${small}</i></span><span class="kier">→ ${esc(i.head)}</span></button>`;
+    return `<button type="button" class="odj ${past ? "past" : ""}${soon ? "soon" : ""}" data-route="${esc(i.b.route)}" data-tr="${esc(i.tids)}" data-day="${i.day}" data-b="${esc(i.b.slug)}"><span><span class="pill">${esc(i.b.routeName)}</span>${agAt(i.b, i.day) ? '<span class="przew">' + esc(agAt(i.b, i.day)) + "</span>" : ""}</span><span class="cz"><b>${big}</b><i>${small}</i></span><span class="kier">→ ${esc(i.head)}</span></button>`;
   };
 
   // ---------- ulubione (zapisywane tylko w tej przeglądarce) i udostępnianie ----------
@@ -148,7 +151,7 @@
         const nextHtml = (g, ok) => { const u = upcoming(g, cal, n, ok, 3); return u.first < 0 ? '<p class="small">Brak kolejnych odjazdów w najbliższym czasie.</p>' : u.items.slice(u.first, u.first + 3).map(i => rowHtml(i, n, i.off, i.lbl)).join(""); };
         for (const slug of f.s) { const g = await grp(slug); if (g) html += `<section class="ul-karta" data-g="${esc(slug)}"><h3><a href="${root}przystanek/${slug}/">${esc(g.display)}</a></h3>${nextHtml(g, () => true)}<button type="button" class="btn ul-usun" data-t="s" data-g="${esc(slug)}">Usuń z ulubionych</button></section>`; }
         for (const [gs, bs] of f.t) { const g = await grp(gs); const b = g && g.boards.find(x => x.slug === bs); if (b) html += `<section class="ul-karta" data-g="${esc(gs)}"><h3><a href="${root}przystanek/${gs}/${bs}/">${esc(g.display)}</a></h3><p class="small">${esc(b.routeName)}${b.agency ? " · " + esc(b.agency) : ""} → ${esc(b.headsign)}</p>${nextHtml(g, x => x.slug === bs)}<button type="button" class="btn ul-usun" data-t="t" data-g="${esc(gs)}" data-b="${esc(bs)}">Usuń z ulubionych</button></section>`; }
-        for (const ls of f.l) { const l = lines.find(x => x.slug === ls); if (l) htmlL += `<section class="ul-karta"><h3><a href="${root}linia/${ls}/">${esc(l.name)}</a></h3><p class="small">Linia · ${esc(l.agency)}</p><button type="button" class="btn ul-usun" data-t="l" data-l="${esc(ls)}">Usuń z ulubionych</button></section>`; }
+        for (const ls of f.l) { const l = lines.find(x => x.slug === ls); if (l) htmlL += `<section class="ul-karta"><h3><a href="${root}linia/${ls}/">${esc(l.name)}</a></h3><p class="small">Linia · ${esc((l.ags && l.ags.length > 1) ? l.ags.join(" / ") : l.agency)}</p><button type="button" class="btn ul-usun" data-t="l" data-l="${esc(ls)}">Usuń z ulubionych</button></section>`; }
         ulub.innerHTML = (html ? '<h2 class="sekcja">Ulubione przystanki</h2>' + html : "") + (htmlL ? '<h2 class="sekcja">Ulubione linie</h2>' + htmlL : "") || '<p>Nie masz jeszcze ulubionych. Otwórz przystanek, tabliczkę lub linię i kliknij „☆ Dodaj do ulubionych”.</p>';
       };
       ulub.addEventListener("click", e => {
@@ -305,19 +308,19 @@
         const bs0 = g.boards.filter(b => b.route === l && (!d || String(b.dir) === d));
         if (l && bs0.length) { fLine = l; fDir = d || null; if (bs0.every(b => b.tileIdx === bs0[0].tileIdx)) fTile = String(bs0[0].tileIdx); } }
       const fest = festBanner($("#swieta"), $("#swieta-ok"), false);
-      const ags = [...new Set(g.boards.map(b => b.agency).filter(Boolean))].sort();
+      const ags = [...new Set(g.boards.map(agNow).filter(Boolean))].sort();
       const lineIds = [...new Set(g.boards.map(b => b.route))];
       const lineLbl = r => { const b = g.boards.find(x => x.route === r); const n = (b.routeName || r).replace(/\s*\(\s*[^)]{1,6}\)\s*$/, ""); return b.short && !n.includes(b.short) ? b.short + " · " + n : n; };
       const tileLbl = l => l.replace(/^kier\.\s*/, "→ ");
       const fb = $("#filtry"), fbtn = $("#filtr-btn"), fclear = () => { try { history.replaceState(null, "", location.pathname + location.search); } catch (er) {} };
       const paintTiles = () => {
         $$(".kafel").forEach(k => k.hidden = fTile !== null && k.dataset.tile !== fTile);
-        $$(".kafel li").forEach(li => li.hidden = (fAg !== null && li.dataset.ag !== fAg) || (fLine !== null && li.dataset.r !== fLine) || (fDir !== null && li.dataset.d !== fDir));
+        $$(".kafel li").forEach(li => li.hidden = (fAg !== null && !li.dataset.ag.split("|").includes(fAg)) || (fLine !== null && li.dataset.r !== fLine) || (fDir !== null && li.dataset.d !== fDir));
         $$(".kafel").forEach(k => { if (!k.hidden) k.hidden = $$("li:not([hidden])", k).length === 0; });
       };
       // odjazdy dostępne przy bieżących filtrach, z pominięciem jednego z nich (żeby przyciski pokazywały tylko sensowne opcje)
-      const pool = skip => g.boards.filter(b => (skip === "tile" || fTile === null || String(b.tileIdx) === fTile) && (skip === "ln" || fLine === null || b.route === fLine) && (skip === "ag" || fAg === null || b.agency === fAg));
-      const opts = { tile: () => [...new Set(pool("tile").map(b => String(b.tileIdx)))].sort((x, y) => x - y), ln: () => [...new Set(pool("ln").map(b => b.route))], ag: () => [...new Set(pool("ag").map(b => b.agency).filter(Boolean))].sort() };
+      const pool = skip => g.boards.filter(b => (skip === "tile" || fTile === null || String(b.tileIdx) === fTile) && (skip === "ln" || fLine === null || b.route === fLine) && (skip === "ag" || fAg === null || agNow(b) === fAg));
+      const opts = { tile: () => [...new Set(pool("tile").map(b => String(b.tileIdx)))].sort((x, y) => x - y), ln: () => [...new Set(pool("ln").map(b => b.route))], ag: () => [...new Set(pool("ag").map(agNow).filter(Boolean))].sort() };
       const fix = () => { for (let k = 0; k < 2; k++) { if (fTile !== null && !opts.tile().includes(fTile)) fTile = null; if (fLine !== null && !opts.ln().includes(fLine)) fLine = null; if (fAg !== null && !opts.ag().includes(fAg)) fAg = null; } };
       const grpOn = { tile: g.tiles.length > 1, ln: lineIds.length > 1, ag: ags.length > 1 };
       let sheetOpen = false;
@@ -350,7 +353,7 @@
         const tlo = $("#filtr-tlo"); if (tlo) tlo.addEventListener("click", () => { sheetOpen = false; draw(); });
         matchMedia("(max-width:599px)").addEventListener("change", () => { sheetOpen = false; draw(); });
       } else paintTiles();
-      const okB = b => (fTile === null || String(b.tileIdx) === fTile) && (fAg === null || b.agency === fAg) && (fLine === null || b.route === fLine) && (fDir === null || String(b.dir) === fDir);
+      const okB = b => (fTile === null || String(b.tileIdx) === fTile) && (fAg === null || agNow(b) === fAg) && (fLine === null || b.route === fLine) && (fDir === null || String(b.dir) === fDir);
       const itemsFor = ymd => itemsOn(g, ymd, cal, okB), row = rowHtml;
       lista.addEventListener("click", e => { const r = e.target.closest("[data-tr]"); if (r) openTrip(r.dataset.route, r.dataset.tr, { ymd: r.dataset.day, here: g.slug, group: g.slug, bslug: r.dataset.b }); });
       let render = () => {

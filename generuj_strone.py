@@ -99,6 +99,41 @@ def contact_html(b):
     if url: parts.append(f'<a href="{e(url)}" rel="noopener" target="_blank">{e(_lbl(url))}</a>')
     return ('<p class="small kontakt">Kontakt do przewoźnika: ' + " · ".join(parts) + "</p>") if parts else ""
 
+def _od_pl(od): return f"{int(od[6:8])}.{od[4:6]}.{od[:4]}"
+def _day_before(od):
+    import datetime as _dt
+    return (_dt.date(int(od[:4]), int(od[4:6]), int(od[6:8])) - _dt.timedelta(1)).strftime("%Y%m%d")
+
+def ag_names(b):
+    """Nazwy przewoźników (jedna lub kilka, gdy linia zmienia przewoźnika w czasie)."""
+    per = b.get("agencies") or []
+    return " / ".join(dict.fromkeys(p["n"] for p in per if p["n"])) if len(per) > 1 else b.get("agency", "")
+
+def agencies_html(b):
+    """Informacja o zmianie przewoźnika na linii (kolumna kontynuacja_z w arkuszu Routes)."""
+    per = b.get("agencies") or []
+    if len(per) < 2: return ""
+    parts = []
+    for i, p in enumerate(per):
+        nxt = per[i + 1]["od"] if i + 1 < len(per) else ""
+        when = (("od " + _od_pl(p["od"])) if p["od"] else "") + ((" " if p["od"] else "") + "do " + _od_pl(_day_before(nxt)) if nxt else "")
+        parts.append(f'<b>{e(p["n"])}</b>' + (f' ({when})' if when else ""))
+    return '<p class="small przew-zm">Przewoźnik na tej linii: ' + " → ".join(parts) + ".</p>"
+
+def source_all(b):
+    per = b.get("agencies") or []
+    if len(per) < 2: return source_html(b)
+    seen, out = set(), []
+    for p in per:
+        if p["src"] in seen: continue
+        seen.add(p["src"]); out.append(source_html({"source": p["src"], "agencyUrl": p["url"]}))
+    return "<br>".join(x for x in out if x)
+
+def contact_all(b):
+    per = b.get("agencies") or []
+    if len(per) < 2: return contact_html(b)
+    return "".join(contact_html({"agencyPhone": p["phone"], "agencyEmail": p["email"], "agencyUrl": p["url"]}).replace("Kontakt do przewoźnika:", "Kontakt do przewoźnika " + e(p["n"]) + ":") for p in per)
+
 def minutes(deps, hmin, hmax):
     by = {}
     for t, tids, mk, svs, hi in deps: by.setdefault(int(t[:2]), []).append((t, mk, svs, tids))
@@ -112,7 +147,7 @@ def minutes(deps, hmin, hmax):
 def legend_html(items): return "".join(f'<div data-sym="{e(c)}"><b>{e(c)}</b> – {e(t) if str(t).strip() else "(brak opisu w legendzie)"}</div>' for c, t in sorted(items.items()))
 
 def line_label(b, small=True):
-    return f'<span class="pill">{e(b["routeName"])}</span>' + (f'<span class="przew">{e(b["agency"])}</span>' if b.get("agency") else "")
+    return f'<span class="pill">{e(b["routeName"])}</span>' + (f'<span class="przew">{e(ag_names(b))}</span>' if b.get("agency") else "")
 
 FEST = "W okresie świąt, dni wolnych od zajęć szkolnych oraz podczas długich weekendów pojazdy mogą kursować według specjalnego rozkładu jazdy. Wiążące są komunikaty przewoźnika."
 _MG = ["stycznia", "lutego", "marca", "kwietnia", "maja", "czerwca", "lipca", "sierpnia", "września", "października", "listopada", "grudnia"]
@@ -161,8 +196,9 @@ def board_page(g, b):
 <div class="days{" cztery" if sps else ""}" data-board data-route="{e(b["route"])}" data-grupa="{g["slug"]}" data-bslug="{b["slug"]}" data-spec="{" ".join(sorted(set(spec_dates)))}">{blocks}</div>
 <div class="nota" id="o-pelny-info" hidden>Pełny rozkład nie uwzględnia okresów specjalnych (święta, dni wolne od zajęć szkolnych, długie weekendy). W takich okresach wybierz konkretny tydzień powyżej i zapoznaj się z bieżącymi komunikatami przewoźnika.</div>
 <div class="leg wspolna">{shared}</div>
-<p class="zrodlo">{source_html(b)}<br>Opracowanie własne; dane mają charakter informacyjny, wiążący jest rozkład przewoźnika ({e(b["agency"])}).<br>{FEST}</p>
-{contact_html(b)}
+{agencies_html(b)}
+<p class="zrodlo">{source_all(b)}<br>Opracowanie własne; dane mają charakter informacyjny, wiążący jest rozkład przewoźnika ({e(ag_names(b))}).<br>{FEST}</p>
+{contact_all(b)}
 <p class="small">Wyróżnienie najbliższego kursu jest wyliczane z rozkładu jazdy, a nie z pozycji pojazdu.</p>'''
     rel = f'przystanek/{g["slug"]}/{b["slug"]}/index.html'
     write(rel, page(f'{g["display"]} – {b["routeName"]} → {b["headsign"]} – rozkład jazdy',
@@ -173,7 +209,7 @@ def group_page(g):
     bys = {b["slug"]: b for b in g["boards"]}
     tiles = ""
     for ti, t in enumerate(g["tiles"]):
-        lis = "".join(f'<li data-ag="{e(bys[bs]["agency"])}" data-r="{e(bys[bs]["route"])}" data-d="{e(str(bys[bs]["dir"]))}"><a class="lin" href="{bs}/">{line_label(bys[bs])}<span class="kier">→ {e(bys[bs]["headsign"])}</span></a></li>' for _, _, bs in t["lines"])
+        lis = "".join(f'<li data-ag="{e("|".join(dict.fromkeys([bys[bs]["agency"]] + [p["n"] for p in bys[bs].get("agencies", [])])))}" data-r="{e(bys[bs]["route"])}" data-d="{e(str(bys[bs]["dir"]))}"><a class="lin" href="{bs}/">{line_label(bys[bs])}<span class="kier">→ {e(bys[bs]["headsign"])}</span></a></li>' for _, _, bs in t["lines"])
         if lis: tiles += f'<div class="kafel" data-tile="{ti}"><h3>{e(t["label"])}</h3><ul>{lis}</ul></div>'
     near = "".join(f'<li><a href="../{sl}/">{e(dn)}</a> <span class="small">{m} m</span></li>' for sl, dn, m in g.get("near", []))
     body = f'''<p class="crumb"><a id="wstecz" href="../../index.html">← Strona główna</a></p>
@@ -229,11 +265,12 @@ def line_page(ln):
     def lbl(v): return labels[v["key"]]
     btns = "".join(f'<button type="button" class="btn dir{" on" if i == 0 else ""}" data-v="{e(v["key"])}" data-d="{v["dir"]}" data-h="{e(v["headsign"])}">{e(lbl(v))}</button>' for i, v in enumerate(vs))
     lists = "".join(f'<ol class="trasa" data-v="{e(v["key"])}"{"" if i == 0 else " hidden"}>' + "".join(stop_li(nm, sl, off, i_ == 0, i_ + 1, ln["route"], v["dir"]) for i_, (sid, nm, sl, off, la, lo) in enumerate(v["stops"])) + "</ol>" for i, v in enumerate(vs))
-    b = {"source": ln["source"], "agencyUrl": ln["agencyUrl"], "agencyPhone": ln.get("agencyPhone", ""), "agencyEmail": ln.get("agencyEmail", "")}
+    b = {"source": ln["source"], "agencyUrl": ln["agencyUrl"], "agencyPhone": ln.get("agencyPhone", ""), "agencyEmail": ln.get("agencyEmail", ""), "agencies": ln.get("agencies", [])}
     body = f'''<p class="crumb"><a href="../../rozklady/">← Wszystkie linie</a></p>
 <h1>{e(ln["name"])}</h1>
-<p class="sub">{line_label({"routeName": ln["name"], "agency": ln["agency"]})}</p>
-{contact_html(ln)}
+<p class="sub">{line_label({"routeName": ln["name"], "agency": ln["agency"], "agencies": ln.get("agencies", [])})}</p>
+{agencies_html(ln)}
+{contact_all(ln)}
 <div class="akcje"><button type="button" class="btn gw" data-fav="l" data-l="{e(ln["slug"])}">☆ Dodaj do ulubionych</button><button type="button" class="btn udo">Udostępnij</button><span class="small udo-info" role="status"></span></div>
 <div id="kom" data-lines="{e(ln["route"])}"></div>
 <div class="filtry"><div class="grp">{btns}</div></div>
@@ -241,7 +278,7 @@ def line_page(ln):
 <h2>Przystanki i czasy przejazdu</h2>
 {lists}
 <p class="small">Czasy przejazdu liczone od pierwszego przystanku na podstawie najczęstszego kursu w danym wariancie. Szczegóły i godziny: wybierz przystanek.</p>
-<p class="zrodlo">{source_html(b)}</p>'''
+<p class="zrodlo">{source_all(b)}</p>'''
     rel = f'linia/{ln["slug"]}/index.html'
     write(rel, page(f'{ln["name"]} ({ln["agency"]}) – przebieg linii i mapa', f'Przebieg linii {ln["name"]} ({ln["agency"]}): przystanki, czasy przejazdu i mapa trasy.', body, "../../", "rozklady"))
     urls.append(rel[:-10])
@@ -270,7 +307,7 @@ _chips = sorted([p for p, c in _cnt.items() if c >= 2], key=lambda p: (p != "Ł�
 chips_html = ('<div id="obszary" class="filtry"><span class="grp"><button type="button" class="chip on" data-v="">Wszystkie</button>' +
               "".join(f'<button type="button" class="chip" data-v="{e(p)}">{e(OBSZAR_ETYKIETY.get(p, p))}</button>' for p in _chips) + "</span></div>")
 sec = '<ul class="lista-linii" id="linie">' + "".join(
-    f'<li data-s="{e(l["slug"])}" data-ag="{e(l["agency"])}" data-p="{e("|".join(l["_p"]))}"><a class="lin" href="../linia/{e(l["slug"])}/"><span class="pill">{e(l["name"])}</span>' + (f'<span class="przew">{e(l["agency"])}</span>' if l["agency"] else "") +
+    f'<li data-s="{e(l["slug"])}" data-ag="{e(" ".join(dict.fromkeys([l["agency"]] + l.get("ags", []))))}" data-p="{e("|".join(l["_p"]))}"><a class="lin" href="../linia/{e(l["slug"])}/"><span class="pill">{e(l["name"])}</span>' + (f'<span class="przew">{e(" / ".join(l["ags"]) if len(l.get("ags", [])) > 1 else l["agency"])}</span>' if l["agency"] else "") +
     f'<span class="kier">{" · ".join("→ " + e(h) for h in l["heads"])}</span></a></li>' for l in sorted(lines_idx, key=lambda x: (_sortkey(x["name"]), x["agency"]))) + "</ul>"
 write("rozklady/index.html", page(f"Linie i rozkłady jazdy – {NAME}", "Wykaz linii autobusowych podmiejskich wokół Łodzi, posortowany alfabetycznie.",
   "<h1>Linie i rozkłady jazdy</h1><p class=\"sub\">Linie posortowane alfabetycznie według nazwy. Wybierz linię, aby zobaczyć jej przebieg i mapę. Rozkład na przystanku znajdziesz przez wyszukiwarkę na stronie głównej.</p>"

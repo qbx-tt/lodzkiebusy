@@ -314,3 +314,4 @@ nav.bottom a,.hd-nav a{position:relative}
 .dzien-ster .small{margin:.3rem 0 0;text-align:center}
 .okres-ster input[type=date]{font-size:1.05rem;padding:.5rem .6rem;min-height:2.6rem}
 @media(max-width:520px){.dzien-rzad .dtx{display:none}.dzien-rzad .btn{padding:.7rem 1.1rem;font-size:1.4rem;line-height:1}}
+.przew-zm{margin:.2rem 0 .6rem}

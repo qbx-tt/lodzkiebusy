@@ -49,6 +49,22 @@ xtrips = {r["trip_id"]: r for r in sh("Trips")}
 xcal = {r["service_id"]: r for r in sh("Calendar")}
 route_notes = sh("RouteNotes")
 routes_x = {r["route_id"]: r for r in sh("Routes") if r.get("route_id")}
+# ---------- kontynuacja linii (np. zmiana przewoźnika): kolumna "kontynuacja_z" w arkuszu Routes ----------
+# nowa trasa (np. PDD1B) wpisuje w tej kolumnie id trasy poprzedniej (PDD1) – obie są wtedy JEDNĄ linią na stronie (adres i ulubione zostają),
+# a przewoźnik zależy od dnia. Trasy o tej samej nazwie BEZ tej kolumny pozostają osobnymi liniami (konkurencja).
+BASE, CHAIN_WARN = {}, []
+for _rid, _r in routes_x.items():
+    _p = str(_r.get("kontynuacja_z") or "").strip()
+    if not _p: continue
+    if _p not in routes_x: CHAIN_WARN.append(f"{_rid}: kontynuacja_z wskazuje nieistniejącą trasę „{_p}” (zignorowano)"); continue
+    if _p == _rid: CHAIN_WARN.append(f"{_rid}: kontynuacja_z wskazuje samą siebie (zignorowano)"); continue
+    BASE[_rid] = _p
+def _base(r_):
+    seen_ = set()
+    while r_ in BASE and r_ not in seen_: seen_.add(r_); r_ = BASE[r_]
+    return r_
+for _t in trips.values():
+    _t["route_orig"] = _t["route_id"]; _t["route_id"] = _base(_t["route_id"])
 
 # ---------- kalendarz: typ dnia i wyjątki ----------
 def wd(d): return dt.datetime.strptime(d, "%Y%m%d").weekday()
@@ -356,7 +372,7 @@ shapes = defaultdict(list)
 for r in shape_rows:
     if r.get("shape_id"): shapes[r["shape_id"]].append((int(r["shape_pt_sequence"]), float(r["shape_pt_lat"]), float(r["shape_pt_lon"])))
 rnotes = defaultdict(list)
-for n in route_notes: rnotes[n["route_id"]].append(legends.get(n["symbol_id"], ""))
+for n in route_notes: rnotes[_base(n["route_id"])].append(legends.get(n["symbol_id"], ""))
 
 def pdate(v):
     if v in (None, ""): return None
@@ -371,7 +387,7 @@ spec_cfg = defaultdict(list)           # route_id -> [(tytuł, zbiór service_id
 SPEC_ERR = []
 _cal_ci = {k.lower(): k for k in cal}
 for r_ in sh("SpecialTables"):
-    rid_, ttl_ = str(r_.get("route_id") or "").strip(), str(r_.get("title") or "").strip()
+    rid_, ttl_ = _base(str(r_.get("route_id") or "").strip()), str(r_.get("title") or "").strip()
     raw_ = [x.strip() for x in str(r_.get("service_id") or "").replace(";", ",").split(",") if x.strip()]
     svc_ = set()
     for x in raw_:
@@ -405,6 +421,35 @@ def act_set(sv):
     return ACT[sv]
 EXP = {T_: {d for d in WINDOW if date_type(d) == T_} for T_ in ("RB", "SB", "ND")}
 WSET = set(WINDOW)
+TODAY_S = today.strftime("%Y%m%d")
+_mem_sv = defaultdict(set)
+for _t in trips.values(): _mem_sv[_t["route_orig"]].add(_t["service_id"])
+def _first_date(rid):
+    ds = []
+    for sv in _mem_sv.get(rid, ()):
+        a = act_set(sv); ds.append(min(a) if a else (cal.get(sv, {}).get("start_date") or "99999999"))
+    return min(ds) if ds else None
+CHAINS = {}                                     # id linii (trasa bazowa) -> okresy przewoźników [{n,url,phone,email,src,raw,od,route}]
+_members = defaultdict(list)
+for _rid in routes_x: _members[_base(_rid)].append(_rid)
+for _b, _ms in _members.items():
+    _ms = [m for m in _ms if m in _mem_sv]
+    if len(_ms) < 2 and not (len(_ms) == 1 and _ms[0] != _b): continue      # zostaje tylko następca: linia nadal pod adresem poprzedniczki, z jego przewoźnikiem
+    _ms.sort(key=lambda m: (_first_date(m), m)); per_ = []
+    for i_, m_ in enumerate(_ms):
+        rx_ = routes_x[m_]; ag_ = agencies.get(rx_.get("agency_id"), {}); raw_ = rx_.get("timetable_source") or ""
+        per_.append({"n": ag_.get("agency_name", ""), "url": ag_.get("agency_url", ""), "phone": ag_.get("agency_phone", ""), "email": ag_.get("agency_email", ""),
+                     "raw": raw_, "src": raw_.replace("{agency_name}", ag_.get("agency_name", "")), "od": "" if i_ == 0 else _first_date(m_), "route": m_})
+    CHAINS[_b] = per_
+def cur_per(b_):
+    per_ = CHAINS.get(b_)
+    if not per_: return None
+    c_ = per_[0]
+    for p_ in per_:
+        if not p_["od"] or p_["od"] <= TODAY_S: c_ = p_
+    return c_
+def pub_per(b_): return [{k: p_[k] for k in ("n", "url", "phone", "email", "src", "od")} for p_ in CHAINS.get(b_, [])]
+def ag_name_of(rid): return agencies.get(routes_x.get(rid, {}).get("agency_id"), {}).get("agency_name", "")
 AUTO_CAL = {}
 
 DUPV = {}
@@ -483,6 +528,8 @@ for gi, c in enumerate(groups_):
             if bslug in used_b: bslug += "-" + slugify(sids[0])      # ta sama linia i kierunek na drugim słupku zespołu
             used_b.add(bslug); lines.append([r, d, bslug])
             rx = routes_x.get(r, {}); ag = agencies.get(rx.get("agency_id"), {}); secs = {}
+            _cp = cur_per(r)
+            if _cp: ag = {"agency_name": _cp["n"], "agency_url": _cp["url"], "agency_phone": _cp["phone"], "agency_email": _cp["email"]}; rx = dict(rx, timetable_source=_cp["raw"])
             specs = []                                           # dodatkowe tabele (arkusz SpecialTables)
             norm = its
             for si, (ttl, S, TI, od_, do_) in enumerate(spec_cfg.get(r, [])):
@@ -511,7 +558,7 @@ for gi, c in enumerate(groups_):
             boards.append({"slug": bslug, "route": r, "routeName": rx.get("route_long_name") or r, "short": rx.get("route_short_name") or "",
                            "dir": d, "headsign": main_eff, "heads": heads, "tile": label, "tileIdx": ti, "stop_ids": sids,
                            "agency": ag.get("agency_name", ""), "agencyUrl": ag.get("agency_url", ""), "agencyPhone": ag.get("agency_phone", ""), "agencyEmail": ag.get("agency_email", ""),
-                           "source": (rx.get("timetable_source") or "").replace("{agency_name}", ag.get("agency_name", "")), "sections": secs})
+                           "source": (rx.get("timetable_source") or "").replace("{agency_name}", ag.get("agency_name", "")), "agencies": pub_per(r), "sections": secs})
         tiles.append({"label": label, "stop_ids": sids, "lines": lines})
     save(f"{DANE}/grupy/{c['slug']}.json", {"slug": c["slug"], "name": c["name"], "display": c["display"], "lat": c["lat"], "lon": c["lon"],
                                            "tiles": tiles, "boards": boards, "near": near[gi]})
@@ -550,6 +597,8 @@ lreg = json.load(open(lreg_path, encoding="utf-8")) if os.path.exists(lreg_path)
 used_ls = set()
 for r_id in sorted({t["route_id"] for t in trips.values()}):
     rx = routes_x.get(r_id, {}); ag = agencies.get(rx.get("agency_id"), {}); name = rx.get("route_long_name") or r_id
+    _cp = cur_per(r_id)
+    if _cp: ag = {"agency_name": _cp["n"], "agency_url": _cp["url"], "agency_phone": _cp["phone"], "agency_email": _cp["email"]}; rx = dict(rx, timetable_source=_cp["raw"])
     lslug = lreg.get(r_id)
     if not lslug or lslug in used_ls:                      # adres z nazwy relacji; przy powtórzeniu dopisujemy przewoźnika, potem id linii
         lslug = slugify(name)
@@ -584,8 +633,8 @@ for r_id in sorted({t["route_id"] for t in trips.values()}):
         shp = sorted(shapes[max(sorted(pool), key=lambda k_: pool[k_])]) if pool else []
         variants.append({"key": vkey, "dir": d, "headsign": hs, "n": len(tids), "from": stops[seq[0]]["stop_name"], "to": stops[seq[-1]]["stop_name"], "stops": stl, "shape": thin([(a_, b_) for _, a_, b_ in shp]) if shp else []})
     save(f"{DANE}/linie/{r_id}.json", {"route": r_id, "slug": lslug, "name": name, "short": rx.get("route_short_name") or "", "agency": ag.get("agency_name", ""),
-                                       "agencyUrl": ag.get("agency_url", ""), "agencyPhone": ag.get("agency_phone", ""), "agencyEmail": ag.get("agency_email", ""), "source": (rx.get("timetable_source") or "").replace("{agency_name}", ag.get("agency_name", "")), "variants": variants})
-    lines_idx.append({"route": r_id, "slug": lslug, "name": name, "agency": ag.get("agency_name", ""), "heads": list(dict.fromkeys(v["headsign"] for v in variants))})
+                                       "agencyUrl": ag.get("agency_url", ""), "agencyPhone": ag.get("agency_phone", ""), "agencyEmail": ag.get("agency_email", ""), "source": (rx.get("timetable_source") or "").replace("{agency_name}", ag.get("agency_name", "")), "agencies": pub_per(r_id), "variants": variants})
+    lines_idx.append({"route": r_id, "slug": lslug, "name": name, "agency": ag.get("agency_name", ""), "ags": [p_["n"] for p_ in CHAINS.get(r_id, [])], "heads": list(dict.fromkeys(v["headsign"] for v in variants))})
 json.dump(lreg, open(lreg_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
 by_route = defaultdict(dict)
 for tid, rows in st.items():
@@ -594,7 +643,7 @@ for tid, rows in st.items():
         mid = 0 < i < len(rows) - 1
         fl = "w" if mid and x["pickup_type"] == "1" else "z" if mid and x["drop_off_type"] == "1" else ""
         out.append([stops[x["stop_id"]]["stop_name"], slug_of_stop.get(x["stop_id"], ""), x["departure_time"][:5], fl])
-    by_route[t["route_id"]][tid] = {"h": t["trip_headsign"], "d": t["direction_id"], "sv": t["service_id"], "v": trip_vkey.get(tid, ""), "s": out}
+    by_route[t["route_id"]][tid] = {"h": t["trip_headsign"], "d": t["direction_id"], "sv": t["service_id"], "v": trip_vkey.get(tid, ""), "s": out, **({"ag": ag_name_of(t["route_orig"])} if t["route_id"] in CHAINS else {})}
 for li_ in lines_idx:
     save(f"{DANE}/kursy/{li_['route']}.json", {"slug": li_["slug"], "name": li_["name"], "agency": li_["agency"], "trips": by_route[li_["route"]]})
 save(DANE + "/linie.json", sorted(lines_idx, key=lambda x: (x["agency"].lower(), x["name"].lower())))
@@ -626,6 +675,7 @@ def _kat(v, kid):
     KOM_ERR.append((kid, "nieznana kategoria „" + str(v) + "” (użyto: informacja); dozwolone: " + ", ".join(sorted(_KATEG)), "")); return _KATEG["informacja"]
 
 route_ci = {r_.lower(): r_ for r_ in {t_["route_id"] for t_ in trips.values()}}
+for _r in BASE: route_ci.setdefault(_r.lower(), _base(_r))        # komunikat może wskazywać także trasę-kontynuację
 gname_ci = {c_["name"].lower(): c_["slug"] for c_ in groups_}; gslugs = {c_["slug"] for c_ in groups_}
 for r_ in sh("Komunikaty"):
     ttl_, body_ = str(r_.get("tytul") or "").strip(), str(r_.get("tresc") or "").strip()
@@ -674,11 +724,11 @@ for tid_, t_ in sorted(trips.items()):
     px_ = pats.get(xr_.get("pattern_id"))
     if not px_: wsr.append(["NIEZGODNOŚĆ XLSX ↔ ZIP", t_["route_id"], t_["direction_id"], "", tid_, "", tid_, "", f"pattern_id z arkusza Trips ({xr_.get('pattern_id')}) nie istnieje w Patterns"])
     else:
-        if str(px_.get("route_id")) != t_["route_id"] or str(px_.get("direction_id")) != t_["direction_id"] or str(px_.get("trip_headsign")) != t_["trip_headsign"]:
+        if _base(str(px_.get("route_id"))) != t_["route_id"] or str(px_.get("direction_id")) != t_["direction_id"] or str(px_.get("trip_headsign")) != t_["trip_headsign"]:
             wsr.append(["NIEZGODNOŚĆ XLSX ↔ ZIP", t_["route_id"], t_["direction_id"], "", tid_, "", tid_, "", f"wzorzec {xr_.get('pattern_id')} (XLSX: {px_.get('route_id')} / {px_.get('direction_id')} / {px_.get('trip_headsign')}) ≠ kurs w ZIP ({t_['route_id']} / {t_['direction_id']} / {t_['trip_headsign']})"])
 for tid_, x_ in sorted(xtrips.items()):
     px_ = pats.get(x_.get("pattern_id"))
-    if tid_ not in trips and px_ and str(px_.get("route_id")) in zip_routes_: wsr.append(["NIEZGODNOŚĆ XLSX ↔ ZIP", px_.get("route_id"), px_.get("direction_id"), "", tid_, "", tid_, "", "kurs jest w arkuszu Trips, brak w ZIP"])
+    if tid_ not in trips and px_ and _base(str(px_.get("route_id"))) in zip_routes_: wsr.append(["NIEZGODNOŚĆ XLSX ↔ ZIP", px_.get("route_id"), px_.get("direction_id"), "", tid_, "", tid_, "", "kurs jest w arkuszu Trips, brak w ZIP"])
 last_bad, first_bad = defaultdict(list), defaultdict(list)
 for tid_, rows_ in st.items():
     if rows_[-1]["pickup_type"] != "1": last_bad[trips[tid_]["route_id"]].append((tid_, stops[rows_[-1]["stop_id"]]["stop_name"]))
@@ -745,6 +795,9 @@ for c_ in ws5[1]: c_.font = Font(name="Arial", bold=True, color="FFFFFF"); c_.fi
 for col_ in ws5.columns: ws5.column_dimensions[col_[0].column_letter].width = min(max(max((len(str(c.value)) for c in col_ if c.value is not None), default=8) + 2, 10), 60)
 ws5.freeze_panes = "A2"; ws5.auto_filter.ref = ws5.dimensions
 _c5 = Counter(r[0] for r in _rows5)
+for _b, _per in CHAINS.items():
+    print(f"Linia ciągła {_b}: " + " → ".join(f"{p_['n']} ({p_['route']}{', od ' + p_['od'] if p_['od'] else ''})" for p_ in _per))
+for _w in CHAIN_WARN: print("UWAGA kontynuacja_z:", _w)
 print(f"Zespoły 1-słupkowe: {len(_rows5)} z {len(groups_)} (arkusz '5 Zespoły 1-słupkowe' w raporcie):", dict(_c5))
 wbr.save(os.path.join(A.raporty, "raport.xlsx"))
 save(DANE + "/stop-groups.json", [{k: v for k, v in c.items() if k != "_cen"} for c in groups_])
@@ -753,7 +806,7 @@ save(DANE + "/kalendarz.json", {s_: {"d": "".join(cal[s_][x] for x in DAYS), "od
                                      "a": sorted(exc[s_]["1"]), "r": sorted(exc[s_]["2"])} for s_ in cal})
 save(DANE + "/meta.json", {"wersja": finfo.get("feed_version", ""), "od": finfo.get("feed_start_date", ""), "do": finfo.get("feed_end_date", ""),
                            "kontakt": finfo.get("feed_contact_email", ""), "zbudowano": today.isoformat(),
-                           "linii": len(lines_idx), "przewoznikow": len({l_["agency"] for l_ in lines_idx}), "zespolow": len(groups_), "slupkow": len(used), "kursow": len(trips)})
+                           "linii": len(lines_idx), "przewoznikow": len({a_ for l_ in lines_idx for a_ in ([l_["agency"]] + l_.get("ags", []))} - {""}), "zespolow": len(groups_), "slupkow": len(used), "kursow": len(trips)})
 NOTICE = "pojazdy mogą kursować według specjalnego rozkładu jazdy. Wiążące są komunikaty przewoźnika."
 y_lo = min(today.year, int((finfo.get("feed_start_date") or str(today.year))[:4])); y_hi = int(feed_end[:4]) + 1
 notices, covered = {}, set()
