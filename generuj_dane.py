@@ -631,7 +631,8 @@ for r_id in sorted({t["route_id"] for t in trips.values()}):
         same = [tid for tid in tids if tuple(x["stop_id"] for x in st[tid]) == seq and trips[tid].get("shape_id") in shapes]
         pool = Counter(trips[tid]["shape_id"] for tid in (same or [tid for tid in tids if trips[tid].get("shape_id") in shapes]))
         shp = sorted(shapes[max(sorted(pool), key=lambda k_: pool[k_])]) if pool else []
-        variants.append({"key": vkey, "dir": d, "headsign": hs, "n": len(tids), "from": stops[seq[0]]["stop_name"], "to": stops[seq[-1]]["stop_name"], "stops": stl, "shape": thin([(a_, b_) for _, a_, b_ in shp]) if shp else []})
+        _og = Counter(str(pats.get(xtrips.get(tid, {}).get("pattern_id"), {}).get("short_pattern_origin") or "").strip() for tid in tids); _og.pop("", None)   # opis początku skróconej relacji (kolumna short_pattern_origin w Patterns)
+        variants.append({"key": vkey, "dir": d, "headsign": hs, "n": len(tids), "origin": (_og.most_common(1)[0][0] if _og else ""), "from": stops[seq[0]]["stop_name"], "to": stops[seq[-1]]["stop_name"], "stops": stl, "shape": thin([(a_, b_) for _, a_, b_ in shp]) if shp else []})
     save(f"{DANE}/linie/{r_id}.json", {"route": r_id, "slug": lslug, "name": name, "short": rx.get("route_short_name") or "", "agency": ag.get("agency_name", ""),
                                        "agencyUrl": ag.get("agency_url", ""), "agencyPhone": ag.get("agency_phone", ""), "agencyEmail": ag.get("agency_email", ""), "source": (rx.get("timetable_source") or "").replace("{agency_name}", ag.get("agency_name", "")), "agencies": pub_per(r_id), "variants": variants})
     lines_idx.append({"route": r_id, "slug": lslug, "name": name, "agency": ag.get("agency_name", ""), "ags": [p_["n"] for p_ in CHAINS.get(r_id, [])], "heads": list(dict.fromkeys(v["headsign"] for v in variants))})

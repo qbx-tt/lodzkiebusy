@@ -731,6 +731,15 @@
    "DK72-020"
   ]
  },
+ "biernacice-park-dworski": {
+  "lat": 51.969615,
+  "lon": 18.85652,
+  "name": "Biernacice, Park Dworski",
+  "stop_ids": [
+   "DW469-03",
+   "DW469-04"
+  ]
+ },
  "bilska-wola-skrzyzowanie": {
   "lat": 51.278086,
   "lon": 19.858046,
@@ -953,6 +962,24 @@
    "DW713-30"
   ]
  },
+ "bronow-skrzyzowanie": {
+  "lat": 51.969876,
+  "lon": 18.915471,
+  "name": "Bronów-skrzyżowanie",
+  "stop_ids": [
+   "DW469-09",
+   "DW469-10"
+  ]
+ },
+ "bronowek": {
+  "lat": 51.969662,
+  "lon": 18.896479,
+  "name": "Bronówek",
+  "stop_ids": [
+   "WRT-005",
+   "WRT-006"
+  ]
+ },
  "bronowice": {
   "lat": 51.803789,
   "lon": 19.814599,
@@ -978,6 +1005,24 @@
   "stop_ids": [
    "DK14-002-E",
    "DK14-002-W"
+  ]
+ },
+ "brzezinki": {
+  "lat": 51.922483,
+  "lon": 18.980652,
+  "name": "Brzezinki",
+  "stop_ids": [
+   "DW703-11",
+   "DW703-12"
+  ]
+ },
+ "brzeziny": {
+  "lat": 51.997952,
+  "lon": 18.802655,
+  "name": "Brzeziny",
+  "stop_ids": [
+   "DW473-09",
+   "DW473-10"
   ]
  },
  "brzeziny-bohaterow-warszawy": {
@@ -1271,7 +1316,7 @@
  "czarnocin-glowna-134": {
   "lat": 51.590492,
   "lon": 19.681695,
-  "name": "Czarnocin, Główna 134",
+  "name": "Czarnocin, Główna 134/135A",
   "stop_ids": [
    "CZRN-03-E",
    "CZRN-04-W"
@@ -1280,7 +1325,7 @@
  "czarnocin-glowna-158": {
   "lat": 51.601013,
   "lon": 19.68347,
-  "name": "Czarnocin, Główna 158",
+  "name": "Czarnocin, Główna 158/215",
   "stop_ids": [
    "CZRN-01-E",
    "CZRN-02-W"
@@ -1289,7 +1334,7 @@
  "czarnocin-glowna-42": {
   "lat": 51.578009,
   "lon": 19.682816,
-  "name": "Czarnocin, Główna 42",
+  "name": "Czarnocin, Główna 35/42",
   "stop_ids": [
    "CZRN-05-E",
    "CZRN-06-W"
@@ -1302,6 +1347,15 @@
   "stop_ids": [
    "DW485-24",
    "DW485-25"
+  ]
+ },
+ "czepow-gorny": {
+  "lat": 52.039967,
+  "lon": 18.814825,
+  "name": "Czepów Górny",
+  "stop_ids": [
+   "DW473-03",
+   "DW473-04"
   ]
  },
  "czolczyn-i": {
@@ -1328,6 +1382,15 @@
   "name": "Czyżeminek Drugi",
   "stop_ids": [
    "106409E-07"
+  ]
+ },
+ "dabrowa": {
+  "lat": 52.033195,
+  "lon": 18.830469,
+  "name": "Dąbrowa",
+  "stop_ids": [
+   "UNI-053",
+   "UNI-054"
   ]
  },
  "dabrowa-las": {
@@ -1655,6 +1718,24 @@
    "3125"
   ]
  },
+ "felicjanow": {
+  "lat": 51.990175,
+  "lon": 18.827488,
+  "name": "Felicjanów",
+  "stop_ids": [
+   "UNI-058",
+   "UNI-059"
+  ]
+ },
+ "felicjanow-2": {
+  "lat": 51.98984,
+  "lon": 18.841968,
+  "name": "Felicjanów",
+  "stop_ids": [
+   "UNI-060",
+   "UNI-061"
+  ]
+ },
  "feliksow": {
   "lat": 51.311987,
   "lon": 20.083008,
@@ -1942,6 +2023,14 @@
   "stop_ids": [
    "2913E-27-W",
    "DK71-G3-S"
+  ]
+ },
+ "gostkow": {
+  "lat": 51.973287,
+  "lon": 19.016884,
+  "name": "Gostków",
+  "stop_ids": [
+   "DW469-19"
   ]
  },
  "greboszow": {
@@ -2753,6 +2842,23 @@
    "GBN-003"
   ]
  },
+ "klodno-kolonia": {
+  "lat": 51.971135,
+  "lon": 18.965017,
+  "name": "Kłódno Kolonia",
+  "stop_ids": [
+   "DW469-15"
+  ]
+ },
+ "klodno-skrzyzowanie": {
+  "lat": 51.97036,
+  "lon": 18.954244,
+  "name": "Kłódno-skrzyżowanie",
+  "stop_ids": [
+   "DW469-13",
+   "DW469-14"
+  ]
+ },
  "klopotow": {
   "lat": 51.308451,
   "lon": 20.099771,
@@ -3562,6 +3668,14 @@
   "stop_ids": [
    "DK72-241",
    "DK72-242"
+  ]
+ },
+ "lewiny": {
+  "lat": 51.971633,
+  "lon": 18.969793,
+  "name": "Lewiny",
+  "stop_ids": [
+   "DW469-16"
   ]
  },
  "lewkowka": {
@@ -4783,6 +4897,15 @@
    "DW707-40"
   ]
  },
+ "nowy-gostkow": {
+  "lat": 51.973119,
+  "lon": 18.9812,
+  "name": "Nowy Gostków",
+  "stop_ids": [
+   "DW469-17",
+   "DW469-18"
+  ]
+ },
  "nowy-kamien": {
   "lat": 52.360585,
   "lon": 19.726556,
@@ -4806,6 +4929,15 @@
   "name": "Nowy Kawęczyn, sklep",
   "stop_ids": [
    "DW707-44"
+  ]
+ },
+ "orzeszkow": {
+  "lat": 52.012433,
+  "lon": 18.807287,
+  "name": "Orzeszków",
+  "stop_ids": [
+   "DW473-07",
+   "DW473-08"
   ]
  },
  "osiny": {
@@ -5371,6 +5503,14 @@
   "stop_ids": [
    "DK72-231",
    "DK72-232"
+  ]
+ },
+ "poddebice-ul-leczycka-rondo-sklep-biedronka": {
+  "lat": 51.899783,
+  "lon": 18.962529,
+  "name": "Poddębice, ul. Łęczycka-rondo (sklep Biedronka)",
+  "stop_ids": [
+   "DW703-08"
   ]
  },
  "poddebice-ul-leczycka-rondo-sklep-mrowka": {
@@ -6130,6 +6270,15 @@
    "ZGR-610"
   ]
  },
+ "rozniatow": {
+  "lat": 52.04563,
+  "lon": 18.828566,
+  "name": "Różniatów",
+  "stop_ids": [
+   "UNI-051",
+   "UNI-052"
+  ]
+ },
  "rozyca-glowna-104": {
   "lat": 51.729795,
   "lon": 19.766541,
@@ -6607,6 +6756,15 @@
    "DK91-017"
   ]
  },
+ "stanislawow": {
+  "lat": 52.023713,
+  "lon": 18.810914,
+  "name": "Stanisławów",
+  "stop_ids": [
+   "DW473-05",
+   "DW473-06"
+  ]
+ },
  "stanislawow-stary-krancowka": {
   "lat": 51.783026,
   "lon": 19.240184,
@@ -6667,6 +6825,14 @@
   "name": "Starowa Góra, Szeroka-Zagłoby",
   "stop_ids": [
    "3484"
+  ]
+ },
+ "stary-gostkow-rondo": {
+  "lat": 51.972385,
+  "lon": 19.018196,
+  "name": "Stary Gostków/rondo",
+  "stop_ids": [
+   "DW703-17"
   ]
  },
  "stefanow": {
@@ -6859,6 +7025,15 @@
    "DW475-10"
   ]
  },
+ "swiatonia": {
+  "lat": 51.987083,
+  "lon": 18.893194,
+  "name": "Światonia",
+  "stop_ids": [
+   "WRT-002",
+   "WRT-003"
+  ]
+ },
  "swierczyna": {
   "lat": 51.53403,
   "lon": 19.399797,
@@ -6866,6 +7041,15 @@
   "stop_ids": [
    "DW485-18",
    "DW485-19"
+  ]
+ },
+ "sworawa": {
+  "lat": 51.913508,
+  "lon": 18.973383,
+  "name": "Sworawa",
+  "stop_ids": [
+   "DW703-09",
+   "DW703-10"
   ]
  },
  "szczawin-duzy": {
@@ -7171,6 +7355,15 @@
    "DK74-044"
   ]
  },
+ "tur": {
+  "lat": 51.947771,
+  "lon": 19.000426,
+  "name": "Tur",
+  "stop_ids": [
+   "DW703-15",
+   "DW703-16"
+  ]
+ },
  "tuszyn-3-maja-prusa": {
   "lat": 51.615163,
   "lon": 19.516396,
@@ -7424,6 +7617,31 @@
    "DW702-16"
   ]
  },
+ "wartkowice": {
+  "lat": 51.975835,
+  "lon": 19.001838,
+  "name": "Wartkowice",
+  "stop_ids": [
+   "WRT-001"
+  ]
+ },
+ "wielenin": {
+  "lat": 52.010544,
+  "lon": 18.837239,
+  "name": "Wielenin",
+  "stop_ids": [
+   "UNI-057"
+  ]
+ },
+ "wielenin-kolonia": {
+  "lat": 52.018648,
+  "lon": 18.836686,
+  "name": "Wielenin-Kolonia",
+  "stop_ids": [
+   "UNI-055",
+   "UNI-056"
+  ]
+ },
  "wielkopole-skrzyzowanie": {
   "lat": 51.215637,
   "lon": 19.881462,
@@ -7440,6 +7658,15 @@
   "stop_ids": [
    "DK74-213",
    "DK74-214"
+  ]
+ },
+ "wilkowice-skrzyzowanie": {
+  "lat": 51.936509,
+  "lon": 18.991945,
+  "name": "Wilkowice-skrzyżowanie",
+  "stop_ids": [
+   "DW703-13",
+   "DW703-14"
   ]
  },
  "wladyslawow": {
@@ -7549,6 +7776,15 @@
   "name": "Włodzimierzów, pos. nr 80",
   "stop_ids": [
    "DW742-02"
+  ]
+ },
+ "wojciechow": {
+  "lat": 51.969171,
+  "lon": 18.87536,
+  "name": "Wojciechów",
+  "stop_ids": [
+   "DW469-05",
+   "DW469-06"
   ]
  },
  "wojciechowice": {
@@ -7727,7 +7963,7 @@
  "wola-rakowa-pos-nr-69": {
   "lat": 51.678629,
   "lon": 19.598954,
-  "name": "Wola Rakowa, pos. nr 69",
+  "name": "Wola Rakowa, pos. nr 69/80",
   "stop_ids": [
    "DW714-07",
    "DW714-08"
@@ -7921,6 +8157,15 @@
    "DW715-06"
   ]
  },
+ "zalesie-2": {
+  "lat": 51.970633,
+  "lon": 18.940534,
+  "name": "Zalesie",
+  "stop_ids": [
+   "DW469-11",
+   "DW469-12"
+  ]
+ },
  "zalesie-skrzyzowanie-witkowice-rochna": {
   "lat": 51.775507,
   "lon": 19.778647,
@@ -8009,6 +8254,14 @@
   "stop_ids": [
    "1303E_013",
    "1303E_014"
+  ]
+ },
+ "zelgoszcz": {
+  "lat": 51.993338,
+  "lon": 18.895306,
+  "name": "Zelgoszcz",
+  "stop_ids": [
+   "WRT-004"
   ]
  },
  "zgierz-1-maja-lodzka": {

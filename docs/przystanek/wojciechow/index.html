@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pl" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wojciechów – odjazdy i rozkład jazdy</title>
+<meta name="description" content="Najbliższe odjazdy i rozkład jazdy z przystanku Wojciechów. Linie: Poddębice - Uniejów przez Wartkowice.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" sizes="32x32" href="../../zasoby/favicon-32.png">
+<link rel="apple-touch-icon" href="../../zasoby/apple-touch-icon.png">
+<meta name="theme-color" content="#034F9B">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="stylesheet" href="../../zasoby/style.css?v=5ff77464">
+<script defer src="../../zasoby/app.js?v=5ff77464"></script>
+</head>
+<body>
+<header class="top"><div class="hd-in"><a class="brand" href="../../index.html"><img class="lg" src="../../zasoby/logo-znak.png" alt="" width="72" height="72"><span class="bn"><b class="bn1">Łódzkie Busy</b><small class="bn2">rozkłady jazdy · komunikacja podmiejska i regionalna</small></span></a>
+<nav class="hd-nav" aria-label="Menu główne"><a href="../../index.html" class="">Start</a><a href="../../rozklady/" class="">Rozkłady</a><a href="../../mapa/" class="">Mapa</a><a href="../../komunikaty/" class="">Komunikaty</a><a href="../../wiecej/" class="">Więcej</a></nav>
+<div class="hd-czas"><div id="zegar" class="zegar" aria-live="off">--:--</div><div id="data" class="data"></div></div></div></header>
+<main>
+<p class="crumb"><a id="wstecz" href="../../index.html">← Strona główna</a></p>
+<h1>Wojciechów</h1>
+<div class="akcje"><button type="button" class="btn gw" data-fav="s" data-g="wojciechow">☆ Dodaj do ulubionych</button><button type="button" class="btn udo">Udostępnij</button><a class="btn" href="../../mapa/#p=wojciechow">Pokaż na mapie</a><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=walking&amp;destination=51.969171%2C18.87536" target="_blank" rel="noopener">Jak dotrzeć?</a><span class="small udo-info" role="status"></span></div>
+<div id="kom" data-grupa="wojciechow" data-lines="PDD4"></div>
+<div class="komunikat" id="swieta" hidden><span class="txt"></span> <button type="button" class="btn" id="swieta-ok">OK</button></div>
+<button type="button" id="filtr-btn" class="btn fbtn" hidden></button>
+<div id="filtr-tlo" hidden></div>
+<div id="filtry" class="filtry" hidden></div>
+<div class="tabs" role="tablist"><button id="tab-odj" class="on" type="button">Odjazdy</button><button id="tab-lin" type="button">Linie</button></div>
+<section id="p-odj" data-grupa="wojciechow">
+<h2 id="odj-tyt" class="tyt"></h2>
+<p class="small podp">Kliknij w godzinę odjazdu, aby zobaczyć szczegóły kursu.</p>
+<div class="ster"><button id="caly" class="btn" type="button">Cały dzień</button><button id="inny" class="btn" type="button">Wybierz inny dzień</button><button id="powrot" class="btn" type="button" hidden>Najbliższe odjazdy</button></div>
+<div class="dzien-ster" id="dzien-box" hidden><div class="dzien-rzad"><button type="button" class="btn" id="d-prev" aria-label="Poprzedni dzień">‹<span class="dtx"> Poprzedni</span></button><input type="date" id="dzien" aria-label="Dzień"><button type="button" class="btn" id="d-next" aria-label="Następny dzień"><span class="dtx">Następny </span>›</button></div><p class="small" id="dzien-info"></p></div>
+<div class="ster"><button id="wczesniej" class="btn" type="button" hidden>Wcześniejsze</button></div>
+<div id="lista"><noscript><p class="small">Najbliższe odjazdy wymagają włączonego JavaScriptu. Zobacz zakładkę „Linie”.</p></noscript></div>
+<div class="ster"><button id="pozniej" class="btn" type="button">Późniejsze</button></div>
+<p class="small">Czasy są liczone z rozkładu jazdy, a nie z pozycji pojazdów (to nie jest śledzenie na żywo). Rzeczywisty odjazd może się różnić.</p>
+</section>
+<section id="p-lin"><h2>Linie i kierunki</h2><p class="small">Wybierz linię, aby zobaczyć pełny rozkład jazdy dla danego kierunku.</p><div class="kafel" data-tile="0"><h3>kier. Poddębice</h3><ul><li data-ag="Maltrans" data-r="PDD4" data-d="1"><a class="lin" href="pdd4-poddebice/"><span class="pill">Poddębice - Uniejów przez Wartkowice</span><span class="przew">Maltrans</span><span class="kier">→ Poddębice</span></a></li></ul></div><div class="kafel" data-tile="1"><h3>kier. Uniejów</h3><ul><li data-ag="Maltrans" data-r="PDD4" data-d="0"><a class="lin" href="pdd4-uniejow/"><span class="pill">Poddębice - Uniejów przez Wartkowice</span><span class="przew">Maltrans</span><span class="kier">→ Uniejów</span></a></li></ul></div></section>
+
+<dialog id="kurs" class="kurs" aria-labelledby="kurs-tyt"><div class="dh"><div class="dh1"><strong id="kurs-tyt"></strong><button type="button" class="btn" id="kurs-x">Zamknij</button></div><p class="small" id="kurs-przew"></p><p id="kurs-st"></p></div><div id="kurs-body"></div><div class="kurs-stopka"><p class="small">Czasy według rozkładu jazdy, a nie z pozycji pojazdu.</p><p class="kurs-linki" id="kurs-linki"></p></div></dialog>
+</main>
+<nav class="bottom" aria-label="Główne"><a href="../../index.html" class=""><b>⌂</b>Start</a><a href="../../rozklady/" class=""><b>≡</b>Rozkłady</a><a href="../../mapa/" class=""><b>◉</b>Mapa</a><a href="../../komunikaty/" class=""><b>!</b>Komunikaty</a><a href="../../wiecej/" class=""><b>⋯</b>Więcej</a></nav>
+</body>
+</html>

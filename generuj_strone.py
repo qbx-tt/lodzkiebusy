@@ -254,7 +254,7 @@ def line_page(ln):
             if v is full or len(same) == 1:
                 labels[v["key"]] = "→ " + v["headsign"]; continue
             k = v["key"].split("|")
-            labels[v["key"]] = "→ " + v["headsign"] + (" (z: " + v["from"] + ")" if k[2] != fk[2] else "")
+            labels[v["key"]] = "→ " + v["headsign"] + ((" (" + (v.get("origin") or "z: " + v["from"]) + ")") if k[2] != fk[2] else "")
     seen = {}
     for v in vs:
         t = labels[v["key"]]
