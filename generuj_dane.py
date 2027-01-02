@@ -12,8 +12,24 @@ from openpyxl.styles import Font, PatternFill, Alignment
 ap = argparse.ArgumentParser()
 ap.add_argument("zip"); ap.add_argument("xlsx"); ap.add_argument("out")
 ap.add_argument("--rejestr", default="slugi.json"); ap.add_argument("--raporty", default="raporty", help="katalog raportu kontrolnego (poza publikowaną stroną)"); ap.add_argument("--prog", type=float, default=150)
+ap.add_argument("--skroty", default="skroty.txt", help="słownik skrótów nazw miejscowości w etykietach linii (Pełna nazwa = Skrót)")
 ap.add_argument("--prog-przeciwny", type=float, default=400, help="próg dla słupków o rozłącznych kierunkach (przeciwne strony drogi)")
 A = ap.parse_args()
+# słownik skrótów: linie "Pełna nazwa = Skrót", # to komentarz; dłuższe nazwy mają pierwszeństwo
+SKROTY = []
+_sk = A.skroty if os.path.exists(A.skroty) else os.path.join(os.path.dirname(os.path.abspath(__file__)), os.path.basename(A.skroty))
+if os.path.exists(_sk):
+    for _ln in open(_sk, encoding="utf-8-sig"):
+        _ln = _ln.split("#", 1)[0].strip()
+        if "=" in _ln:
+            _a, _b = [x.strip() for x in _ln.split("=", 1)]
+            if _a and _b and _a != _b: SKROTY.append((_a, _b))
+    SKROTY.sort(key=lambda x: -len(x[0]))
+    print("Słownik skrótów: %d pozycji (%s)" % (len(SKROTY), _sk))
+def skrot(n):
+    for _a, _b in SKROTY:
+        n = re.sub(r"(?<!\w)" + re.escape(_a) + r"(?!\w)", _b, n)
+    return n
 TODAY = dt.date.today().isoformat()
 today = dt.date.today(); horizon = today + dt.timedelta(365)
 LO, HI = today.strftime("%Y%m%d"), horizon.strftime("%Y%m%d")
@@ -503,6 +519,24 @@ for tid, rows in st.items():
             eff = (row.get("stop_headsign") or "").strip() or trips[tid]["trip_headsign"]   # stop_headsign ma pierwszeństwo
             gp[gi][row["stop_id"]].append((r, d, row["departure_time"][:5], tid, sv, eff))
 def top(counter): return max(counter, key=lambda h: (counter[h], -len(h)))
+def azim(a, b):
+    p1, p2, dl = math.radians(a[0]), math.radians(b[0]), math.radians(b[1] - a[1])
+    return (math.degrees(math.atan2(math.sin(dl) * math.cos(p2), math.cos(p1) * math.sin(p2) - math.sin(p1) * math.cos(p2) * math.cos(dl))) + 360) % 360
+def angdiff(a, b): return abs((a - b + 180) % 360 - 180)
+def dir_bearing(sid, its):
+    """Kierunek jazdy na przystanku: azymut do przystanku końcowego kursu (dzięki temu działa też na pętlach, gdzie oba kierunki
+    mijają przystanek w tę samą stronę); przy bardzo bliskim końcu – do następnego (innego) przystanku."""
+    sin_s = cos_s = 0.0; n_ = 0
+    for x in its[:6]:
+        rows_ = st[x[3]]; ix = next((i for i, rw in enumerate(rows_) if rw["stop_id"] == sid), None)
+        if ix is None: continue
+        end = pos[rows_[-1]["stop_id"]]; ref = azim(pos[sid], end) if hav(pos[sid], end) > 300 else None
+        if ref is None:
+            for j in range(ix + 1, len(rows_)):
+                if hav(pos[sid], pos[rows_[j]["stop_id"]]) > 15: ref = azim(pos[sid], pos[rows_[j]["stop_id"]]); break
+        if ref is None: continue
+        sin_s += math.sin(math.radians(ref)); cos_s += math.cos(math.radians(ref)); n_ += 1
+    return (math.degrees(math.atan2(sin_s, cos_s)) + 360) % 360 if n_ else None
 
 near = {}
 for gi, c in enumerate(groups_):
@@ -514,13 +548,27 @@ SLUPEK_SCAL_M = 12   # [m] słupki bliżej siebie są na mapie pokazywane jako j
 for gi, c in enumerate(groups_):
     tiles_by_label = {}
     for sid, items in sorted(gp[gi].items()):
-        mains = {}
+        mains, bear_ = {}, {}
         for (r, d), its in itertools.groupby(sorted(items, key=lambda x: (x[0], x[1])), key=lambda x: (x[0], x[1])):
-            mains[(r, d)] = top(Counter(x[5] for x in its))
-        tiles_by_label.setdefault("kier. " + ", ".join(sorted(set(mains.values()))), []).append(sid)
+            its = list(its); mains[(r, d)] = top(Counter(x[5] for x in its)); bear_[(r, d)] = dir_bearing(sid, its)
+        # jeden słupek może obsługiwać oba kierunki jazdy (tak bywa w danych) – wtedy dzielimy go na kierunki wg azymutu do następnego przystanku
+        two_way = any((r, "0") in mains and (r, "1") in mains for r, _ in mains)
+        clusters = []                                              # [azymut wzorcowy, [klucze (linia, kierunek)]]
+        for k in sorted(mains, key=lambda k_: (bear_[k_] is None, bear_[k_] or 0)):
+            if not two_way or bear_[k] is None:
+                cl0 = next((cl for cl in clusters if not any(kk[0] == k[0] for kk in cl[1])), None)
+                if cl0 is None: cl0 = [bear_[k], []]; clusters.append(cl0)
+                cl0[1].append(k); continue
+            for cl in clusters:
+                if any(kk[0] == k[0] for kk in cl[1]): continue   # dwa kierunki tej samej linii nigdy nie trafiają do jednego kafla
+                if cl[0] is not None and angdiff(cl[0], bear_[k]) <= 120: cl[1].append(k); break
+            else: clusters.append([bear_[k], [k]])
+        for _, ks in clusters:
+            tiles_by_label.setdefault("kier. " + ", ".join(sorted({mains[k] for k in ks})), []).append((sid, frozenset(ks)))
     boards, tiles, used_b = [], [], set()
-    for ti, (label, sids) in enumerate(sorted(tiles_by_label.items())):
-        items = [x for sid in sids for x in gp[gi][sid]]; lines = []
+    for ti, (label, ents) in enumerate(sorted(tiles_by_label.items())):
+        sids = list(dict.fromkeys(sid for sid, _ in ents))
+        items = [x for sid, ks in ents for x in gp[gi][sid] if (x[0], x[1]) in ks]; lines = []
         for (r, d), its in itertools.groupby(sorted(items, key=lambda x: (x[0], x[1])), key=lambda x: (x[0], x[1])):
             its = list(its); ec = Counter(x[5] for x in its); main_eff = top(ec)
             heads = sorted(ec, key=lambda h: (h != main_eff, h))
@@ -555,7 +603,7 @@ for gi, c in enumerate(groups_):
             for key, ttl, S, D, Dw, sp_items in specs:
                 cells, leg = merge_cells([(x[2], x[3], x[4], x[5]) for x in sp_items], main_eff, heads, (r, d, key, c["display"]), exp=set(Dw))
                 secs[key] = {"deps": cells, "notes": [], "auto": "", "legend": leg, "title": ttl, "dates": Dw}
-            boards.append({"slug": bslug, "route": r, "routeName": rx.get("route_long_name") or r, "short": rx.get("route_short_name") or "",
+            boards.append({"slug": bslug, "route": r, "routeName": rx.get("route_long_name") or r, "rnS": (skrot(rx.get("route_long_name") or r) if skrot(rx.get("route_long_name") or r) != (rx.get("route_long_name") or r) else ""), "short": rx.get("route_short_name") or "",
                            "dir": d, "headsign": main_eff, "heads": heads, "tile": label, "tileIdx": ti, "stop_ids": sids,
                            "agency": ag.get("agency_name", ""), "agencyUrl": ag.get("agency_url", ""), "agencyPhone": ag.get("agency_phone", ""), "agencyEmail": ag.get("agency_email", ""),
                            "source": (rx.get("timetable_source") or "").replace("{agency_name}", ag.get("agency_name", "")), "agencies": pub_per(r), "sections": secs})

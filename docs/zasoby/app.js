@@ -108,12 +108,15 @@
   // przewoźnik obowiązujący w danym dniu (linia może zmienić przewoźnika: b.agencies = okresy od daty "od")
   const agAt = (b, ymd) => { const ps = b.agencies; if (!ps || ps.length < 2) return b.agency; let c = ps[0]; ps.forEach(p => { if (!p.od || p.od <= ymd) c = p; }); return c.n; };
   const agNow = b => agAt(b, now().ymd);
+  // skrócona nazwa linii (słownik skrótów z generatora) tylko gdy pełna jest dłuższa niż mieści etykieta przy tej szerokości ekranu
+  const pillMax = () => Math.floor((Math.min(window.innerWidth, 720) - 150) / 9);
+  const pillName = b => b.rnS && b.routeName.length > pillMax() ? b.rnS : b.routeName;
   const rowHtml = (i, n, off, dayLbl) => {
     const t = i.t + off, diff = t - n.min;
     const big = off === 0 && dayLbl === null ? (diff < 0 ? i.time : diff === 0 ? "teraz" : diff < 60 ? "za " + diff + " min" : i.time) : i.time;
     const small = (off === 0 && dayLbl === null && diff > 0 && diff < 60 ? i.time : "") + (off > 0 ? " " + (dayLbl || "jutro") : "");
     const past = dayLbl === null && off === 0 && diff < 0, soon = dayLbl === null && off === 0 && diff >= 0 && diff <= 15;
-    return `<button type="button" class="odj ${past ? "past" : ""}${soon ? "soon" : ""}" data-route="${esc(i.b.route)}" data-tr="${esc(i.tids)}" data-day="${i.day}" data-b="${esc(i.b.slug)}"><span><span class="pill">${esc(i.b.routeName)}</span>${agAt(i.b, i.day) ? '<span class="przew">' + esc(agAt(i.b, i.day)) + "</span>" : ""}</span><span class="cz"><b>${big}</b><i>${small}</i></span><span class="kier">→ ${esc(i.head)}</span></button>`;
+    return `<button type="button" class="odj ${past ? "past" : ""}${soon ? "soon" : ""}" data-route="${esc(i.b.route)}" data-tr="${esc(i.tids)}" data-day="${i.day}" data-b="${esc(i.b.slug)}"><span><span class="pill">${esc(pillName(i.b))}</span>${agAt(i.b, i.day) ? '<span class="przew">' + esc(agAt(i.b, i.day)) + "</span>" : ""}</span><span class="cz"><b>${big}</b><i>${small}</i></span><span class="kier">→ ${esc(i.head)}</span></button>`;
   };
 
   // ---------- ulubione (zapisywane tylko w tej przeglądarce) i udostępnianie ----------
@@ -304,23 +307,25 @@
     tabs.forEach(b => b.addEventListener("click", () => { tabs.forEach(x => x.classList.toggle("on", x === b)); const odj = b.id === "tab-odj"; pOdj.hidden = !odj; pLin.hidden = odj; }));
     Promise.all([getJSON("dane/grupy/" + pOdj.dataset.grupa + ".json"), getJSON("dane/kalendarz.json"), getJSON("dane/swieta.json").catch(() => [])]).then(([g, cal, sw]) => {
       let mode = "next", start = null, count = 6, day = null, fTile = null, fAg = null, fLine = null, fDir = null;
+      // filtr „Linia”: linie o tej samej nazwie (np. konkurujący przewoźnicy) to jedna opcja; przewoźników wybiera się osobnym filtrem
+      const lineKey = b => { const n = (b.routeName || b.route).replace(/\s*\(\s*[^)]{1,6}\)\s*$/, ""); return b.short && !n.includes(b.short) ? b.short + " · " + n : n; };
+      const routeKey = {}; g.boards.forEach(b => { routeKey[b.route] = lineKey(b); });
       { const hp = new URLSearchParams(location.hash.slice(1)), l = hp.get("l"), d = hp.get("d");   // wejście z widoku linii: #l=<linia>&d=<kierunek>
         const bs0 = g.boards.filter(b => b.route === l && (!d || String(b.dir) === d));
-        if (l && bs0.length) { fLine = l; fDir = d || null; if (bs0.every(b => b.tileIdx === bs0[0].tileIdx)) fTile = String(bs0[0].tileIdx); } }
+        if (l && bs0.length) { fLine = lineKey(bs0[0]); fDir = d || null; if (bs0.every(b => b.tileIdx === bs0[0].tileIdx)) fTile = String(bs0[0].tileIdx); } }
       const fest = festBanner($("#swieta"), $("#swieta-ok"), false);
       const ags = [...new Set(g.boards.map(agNow).filter(Boolean))].sort();
-      const lineIds = [...new Set(g.boards.map(b => b.route))];
-      const lineLbl = r => { const b = g.boards.find(x => x.route === r); const n = (b.routeName || r).replace(/\s*\(\s*[^)]{1,6}\)\s*$/, ""); return b.short && !n.includes(b.short) ? b.short + " · " + n : n; };
+      const lineIds = [...new Set(g.boards.map(lineKey))];
       const tileLbl = l => l.replace(/^kier\.\s*/, "→ ");
       const fb = $("#filtry"), fbtn = $("#filtr-btn"), fclear = () => { try { history.replaceState(null, "", location.pathname + location.search); } catch (er) {} };
       const paintTiles = () => {
         $$(".kafel").forEach(k => k.hidden = fTile !== null && k.dataset.tile !== fTile);
-        $$(".kafel li").forEach(li => li.hidden = (fAg !== null && !li.dataset.ag.split("|").includes(fAg)) || (fLine !== null && li.dataset.r !== fLine) || (fDir !== null && li.dataset.d !== fDir));
+        $$(".kafel li").forEach(li => li.hidden = (fAg !== null && !li.dataset.ag.split("|").includes(fAg)) || (fLine !== null && routeKey[li.dataset.r] !== fLine) || (fDir !== null && li.dataset.d !== fDir));
         $$(".kafel").forEach(k => { if (!k.hidden) k.hidden = $$("li:not([hidden])", k).length === 0; });
       };
       // odjazdy dostępne przy bieżących filtrach, z pominięciem jednego z nich (żeby przyciski pokazywały tylko sensowne opcje)
-      const pool = skip => g.boards.filter(b => (skip === "tile" || fTile === null || String(b.tileIdx) === fTile) && (skip === "ln" || fLine === null || b.route === fLine) && (skip === "ag" || fAg === null || agNow(b) === fAg));
-      const opts = { tile: () => [...new Set(pool("tile").map(b => String(b.tileIdx)))].sort((x, y) => x - y), ln: () => [...new Set(pool("ln").map(b => b.route))], ag: () => [...new Set(pool("ag").map(agNow).filter(Boolean))].sort() };
+      const pool = skip => g.boards.filter(b => (skip === "tile" || fTile === null || String(b.tileIdx) === fTile) && (skip === "ln" || fLine === null || lineKey(b) === fLine) && (skip === "ag" || fAg === null || agNow(b) === fAg));
+      const opts = { tile: () => [...new Set(pool("tile").map(b => String(b.tileIdx)))].sort((x, y) => x - y), ln: () => [...new Set(pool("ln").map(lineKey))], ag: () => [...new Set(pool("ag").map(agNow).filter(Boolean))].sort() };
       const fix = () => { for (let k = 0; k < 2; k++) { if (fTile !== null && !opts.tile().includes(fTile)) fTile = null; if (fLine !== null && !opts.ln().includes(fLine)) fLine = null; if (fAg !== null && !opts.ag().includes(fAg)) fAg = null; } };
       const grpOn = { tile: g.tiles.length > 1, ln: lineIds.length > 1, ag: ags.length > 1 };
       let sheetOpen = false;
@@ -330,14 +335,14 @@
         const tl = opts.tile(), ll = opts.ln(), al = opts.ag();
         const parts = [];
         if (grpOn.tile) parts.push(grp("tile", "Wszystkie kierunki", tl.map(i => [i, tileLbl(g.tiles[Number(i)].label)]), fTile));
-        if (grpOn.ln) parts.push(grp("ln", "Wszystkie linie", ll.map(r => [r, lineLbl(r)]), fLine));
+        if (grpOn.ln) parts.push(grp("ln", "Wszystkie linie", ll.map(k => [k, k]), fLine));
         if (grpOn.ag) parts.push(grp("ag", "Wszyscy przewoźnicy", al.map(x => [x, x]), fAg));
         const total = (grpOn.tile ? tl.length : 0) + (grpOn.ln ? ll.length : 0) + (grpOn.ag ? al.length : 0);
         const sheet = matchMedia("(max-width:599px)").matches && total > 4;
         fb.classList.toggle("fs", sheet); fb.classList.toggle("fs-open", sheet && sheetOpen);
         const tlo = $("#filtr-tlo"); if (tlo) tlo.hidden = !(sheet && sheetOpen);
         fb.innerHTML = parts.join("") + (sheet ? '<button type="button" class="btn fs-ok" data-ok="1">OK</button>' : "");
-        const act = [fTile !== null ? tileLbl(g.tiles[Number(fTile)].label) : "", fLine !== null ? lineLbl(fLine) : "", fAg !== null ? fAg : ""].filter(Boolean);
+        const act = [fTile !== null ? tileLbl(g.tiles[Number(fTile)].label) : "", fLine !== null ? fLine : "", fAg !== null ? fAg : ""].filter(Boolean);
         fbtn.hidden = !sheet; fbtn.innerHTML = "⚙ Filtry: <b>" + esc(act.length ? act.join(" · ") : "wszystkie") + "</b>";
         paintTiles();
       };
@@ -353,7 +358,7 @@
         const tlo = $("#filtr-tlo"); if (tlo) tlo.addEventListener("click", () => { sheetOpen = false; draw(); });
         matchMedia("(max-width:599px)").addEventListener("change", () => { sheetOpen = false; draw(); });
       } else paintTiles();
-      const okB = b => (fTile === null || String(b.tileIdx) === fTile) && (fAg === null || agNow(b) === fAg) && (fLine === null || b.route === fLine) && (fDir === null || String(b.dir) === fDir);
+      const okB = b => (fTile === null || String(b.tileIdx) === fTile) && (fAg === null || agNow(b) === fAg) && (fLine === null || lineKey(b) === fLine) && (fDir === null || String(b.dir) === fDir);
       const itemsFor = ymd => itemsOn(g, ymd, cal, okB), row = rowHtml;
       lista.addEventListener("click", e => { const r = e.target.closest("[data-tr]"); if (r) openTrip(r.dataset.route, r.dataset.tr, { ymd: r.dataset.day, here: g.slug, group: g.slug, bslug: r.dataset.b }); });
       let render = () => {

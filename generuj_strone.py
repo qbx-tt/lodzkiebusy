@@ -55,7 +55,7 @@ def page(title, desc, body, root, active="", noindex=False):
 <link rel="apple-touch-icon" href="{root}zasoby/apple-touch-icon.png">
 <meta name="theme-color" content="#034F9B">
 <link rel="manifest" href="{root}manifest.webmanifest">
-<link rel="stylesheet" href="{root}zasoby/style.css?v={ASSET_V}">
+<link rel="preload" href="{root}zasoby/fonts/roboto-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="{root}zasoby/fonts/roboto-700.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="{root}zasoby/fonts/roboto-condensed-700.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="{root}zasoby/fonts/poppins-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{root}zasoby/style.css?v={ASSET_V}">
 <script defer src="{root}zasoby/app.js?v={ASSET_V}"></script>
 </head>
 <body>
@@ -268,9 +268,8 @@ def line_page(ln):
     b = {"source": ln["source"], "agencyUrl": ln["agencyUrl"], "agencyPhone": ln.get("agencyPhone", ""), "agencyEmail": ln.get("agencyEmail", ""), "agencies": ln.get("agencies", [])}
     body = f'''<p class="crumb"><a href="../../rozklady/">← Wszystkie linie</a></p>
 <h1>{e(ln["name"])}</h1>
-<p class="sub">{line_label({"routeName": ln["name"], "agency": ln["agency"], "agencies": ln.get("agencies", [])})}</p>
+<p class="sub sub-l">{'<span class="przew">' + e(ag_names({"agency": ln["agency"], "agencies": ln.get("agencies", [])})) + '</span>' if ln.get("agency") else ""}</p>
 {agencies_html(ln)}
-{contact_all(ln)}
 <div class="akcje"><button type="button" class="btn gw" data-fav="l" data-l="{e(ln["slug"])}">☆ Dodaj do ulubionych</button><button type="button" class="btn udo">Udostępnij</button><span class="small udo-info" role="status"></span></div>
 <div id="kom" data-lines="{e(ln["route"])}"></div>
 <div class="filtry"><div class="grp">{btns}</div></div>
@@ -278,7 +277,8 @@ def line_page(ln):
 <h2>Przystanki i czasy przejazdu</h2>
 {lists}
 <p class="small">Czasy przejazdu liczone od pierwszego przystanku na podstawie najczęstszego kursu w danym wariancie. Szczegóły i godziny: wybierz przystanek.</p>
-<p class="zrodlo">{source_all(b)}</p>'''
+<p class="zrodlo">{source_all(b)}</p>
+{contact_all(ln)}'''
     rel = f'linia/{ln["slug"]}/index.html'
     write(rel, page(f'{ln["name"]} ({ln["agency"]}) – przebieg linii i mapa', f'Przebieg linii {ln["name"]} ({ln["agency"]}): przystanki, czasy przejazdu i mapa trasy.', body, "../../", "rozklady"))
     urls.append(rel[:-10])
@@ -350,7 +350,7 @@ write("manifest.webmanifest", json.dumps({
     "shortcuts": [{"name": "Mapa", "url": "mapa/"}, {"name": "Komunikaty", "url": "komunikaty/"}, {"name": "Ulubione", "url": "ulubione/"}]}, ensure_ascii=False, indent=1))
 _dv = hashlib.md5(b"".join(open(os.path.join(OUT, "dane", f), "rb").read() for f in ("meta.json", "przystanki.json", "kalendarz.json", "komunikaty.json", "swieta.json") if os.path.exists(os.path.join(OUT, "dane", f)))).hexdigest()[:8]
 _pre = ["./", "mapa/", "rozklady/", "komunikaty/", "ulubione/", "wiecej/", "o-stronie/", "zasoby/style.css?v=" + ASSET_V, "zasoby/app.js?v=" + ASSET_V,
-        "zasoby/logo-znak.png", "zasoby/icon-192.png", "dane/meta.json", "dane/przystanki.json", "dane/kalendarz.json", "dane/komunikaty.json", "dane/swieta.json"]
+        "zasoby/logo-znak.png", "zasoby/icon-192.png", "zasoby/fonts/roboto-400.woff2", "zasoby/fonts/roboto-500.woff2", "zasoby/fonts/roboto-700.woff2", "zasoby/fonts/roboto-condensed-700.woff2", "zasoby/fonts/poppins-700.woff2", "dane/meta.json", "dane/przystanki.json", "dane/kalendarz.json", "dane/komunikaty.json", "dane/swieta.json"]
 write("sw.js", open(os.path.join(HERE, "zasoby", "sw-szablon.js"), encoding="utf-8").read().replace("__V__", ASSET_V + "-" + _dv).replace("__PRE__", json.dumps(_pre)))
 write("mapa/index.html", page(f"Mapa przystanków – {NAME}", "Mapa przystanków autobusowych podmiejskich wokół Łodzi z wyszukiwarką i lokalizacją.", '''<h1>Mapa przystanków</h1>
 <input id="m-szukaj" class="szukaj" type="search" autocomplete="off" placeholder="Szukaj przystanku na mapie" aria-controls="m-wyniki">

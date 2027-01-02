@@ -5506,10 +5506,11 @@
   ]
  },
  "poddebice-ul-leczycka-rondo-sklep-biedronka": {
-  "lat": 51.899783,
-  "lon": 18.962529,
-  "name": "Poddębice, ul. Łęczycka-rondo (sklep Biedronka)",
+  "lat": 51.899021,
+  "lon": 18.96175,
+  "name": "Poddębice, Łęczycka-rondo",
   "stop_ids": [
+   "DW703-07",
    "DW703-08"
   ]
  },
@@ -5519,7 +5520,8 @@
   "name": "Poddębice, ul. Łęczycka-rondo (sklep Mrówka)",
   "stop_ids": [
    "DW703-07"
-  ]
+  ],
+  "zniknal": "2027-01-01"
  },
  "poddebice-zielona-polna": {
   "lat": 51.888459,
@@ -5787,11 +5789,12 @@
   ]
  },
  "przyglow-las": {
-  "lat": 51.363391,
-  "lon": 19.856219,
+  "lat": 51.371721,
+  "lon": 19.831646,
   "name": "Przygłów Las",
   "stop_ids": [
-   "DK74-009"
+   "DK74-009",
+   "DK74-010"
   ]
  },
  "przyglow-las-2": {
@@ -5800,7 +5803,8 @@
   "name": "Przygłów Las",
   "stop_ids": [
    "DK74-010"
-  ]
+  ],
+  "zniknal": "2027-01-01"
  },
  "przyglow-rolnicza": {
   "lat": 51.381546,
@@ -6034,11 +6038,12 @@
   ]
  },
  "reczno-nr-115a": {
-  "lat": 51.190313,
-  "lon": 19.833542,
+  "lat": 51.190385,
+  "lon": 19.833436,
   "name": "Ręczno nr 115A",
   "stop_ids": [
-   "RECN-19"
+   "RECN-19",
+   "RECN-20"
   ]
  },
  "reczno-nr-115a-2": {
@@ -6047,7 +6052,8 @@
   "name": "Ręczno nr 115A",
   "stop_ids": [
    "RECN-20"
-  ]
+  ],
+  "zniknal": "2027-01-01"
  },
  "reczno-nr-25": {
   "lat": 51.190113,
@@ -7358,7 +7364,7 @@
  "tur": {
   "lat": 51.947771,
   "lon": 19.000426,
-  "name": "Tur",
+  "name": "Truskawiec",
   "stop_ids": [
    "DW703-15",
    "DW703-16"
@@ -7663,7 +7669,7 @@
  "wilkowice-skrzyzowanie": {
   "lat": 51.936509,
   "lon": 18.991945,
-  "name": "Wilkowice-skrzyżowanie",
+  "name": "Tur",
   "stop_ids": [
    "DW703-13",
    "DW703-14"
